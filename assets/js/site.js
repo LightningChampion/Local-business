@@ -1,0 +1,347 @@
+/* Uğur Mermer – etkileşimler (bağımlılık yok) */
+(() => {
+  'use strict';
+
+  const root = document.documentElement;
+  const $ = (sel, ctx = document) => ctx.querySelector(sel);
+  const $$ = (sel, ctx = document) => Array.from(ctx.querySelectorAll(sel));
+  const store = {
+    get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* gizli mod */ } },
+  };
+  const fill = (s, vars) => s.replace(/\{(\w+)\}/g, (_, k) => (vars[k] ?? ''));
+  const isRtl = () => root.dir === 'rtl';
+  const mq = (q) => window.matchMedia(q);
+
+  /* ---------- Üst bar: kaydırınca dolgun arka plan ---------- */
+  const header = $('[data-header]');
+  if (header) {
+    const onScroll = () => header.classList.toggle('is-solid', window.scrollY > 24);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+  }
+
+  /* ---------- Mobil menü ---------- */
+  const toggle = $('.menu-toggle');
+  const nav = $('#site-nav');
+  if (toggle && nav && header) {
+    const outside = () => $$('main, .site-footer, .action-bar, .wa-float');
+    const setMenu = (open, { focus = true } = {}) => {
+      header.classList.toggle('menu-open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+      root.classList.toggle('menu-locked', open);
+      outside().forEach((el) => { el.inert = open; });
+      if (open && focus) $('a', nav)?.focus();
+      if (!open && focus) toggle.focus();
+    };
+    toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
+    nav.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false, { focus: false }); });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') setMenu(false);
+    });
+    mq('(min-width: 48rem)').addEventListener('change', (e) => { if (e.matches) setMenu(false, { focus: false }); });
+  }
+
+  /* ---------- Dil menüsü ---------- */
+  $$('[data-lang-menu]').forEach((d) => {
+    document.addEventListener('click', (e) => { if (d.open && !d.contains(e.target)) d.open = false; });
+    d.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && d.open) { d.open = false; $('summary', d).focus(); }
+    });
+  });
+  // Dil değişince aynı sayfanın o dildeki karşılığına, aynı bölüme gidilir (#onarim, #m41 gibi).
+  // Bölüm adları bütün dillerde aynıdır.
+  $$('a[data-lang]').forEach((a) => a.addEventListener('click', () => {
+    store.set('siteLanguage', a.dataset.lang);
+    if (!a.hash && /^#[\w-]+$/.test(location.hash)) a.hash = location.hash;
+  }));
+
+  /* ---------- Açık / kapalı bilgisi (İstanbul saatiyle) ---------- */
+  const statuses = $$('[data-open-status]');
+  if (statuses.length) {
+    const minutes = (hhmm) => { const [h, m] = hhmm.split(':').map(Number); return h * 60 + m; };
+    const update = () => {
+      statuses.forEach((el) => {
+        let now;
+        try {
+          const parts = new Intl.DateTimeFormat('en-GB', { timeZone: el.dataset.tz, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date());
+          const get = (type) => Number(parts.find((p) => p.type === type).value);
+          now = get('hour') * 60 + get('minute');
+        } catch (e) { return; }
+        const opens = minutes(el.dataset.opens);
+        const closes = minutes(el.dataset.closes);
+        const open = now >= opens && now < closes;
+        el.classList.toggle('is-open', open);
+        el.classList.toggle('is-closed', !open);
+        el.textContent = open ? el.dataset.textOpen : (now < opens ? el.dataset.textBefore : el.dataset.textAfter);
+      });
+    };
+    update();
+    window.setInterval(update, 60 * 1000);
+  }
+
+  /* ---------- Mobil iletişim çubuğu ve WhatsApp düğmesi ---------- */
+  const bar = $('[data-action-bar]');
+  const float = $('[data-wa-float]');
+  const top = $('.hero, .page-hero');
+  if ((bar || float) && top && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(([entry]) => {
+      const show = !entry.isIntersecting;
+      bar?.classList.toggle('is-visible', show);
+      float?.classList.toggle('is-visible', show);
+    }, { rootMargin: '-64px 0px 0px 0px' });
+    io.observe(top);
+  } else {
+    bar?.classList.add('is-visible');
+    float?.classList.add('is-visible');
+  }
+
+  /* ---------- Galeri: süzgeç, daha fazla, görüntüleyici ---------- */
+  const grid = $('[data-gallery]');
+  if (grid) {
+    const items = $$('li', grid);
+    const pageSize = Number(grid.dataset.pageSize) || 24;
+    const status = $('[data-gallery-status]');
+    const more = $('[data-more]');
+    const buttons = $$('[data-filter]');
+    let filter = 'all';
+    let limit = pageSize;
+
+    const matching = () => items.filter((li) => filter === 'all' || li.dataset.cat === filter);
+    const render = () => {
+      const list = matching();
+      items.forEach((li) => li.classList.add('is-hidden'));
+      list.slice(0, limit).forEach((li) => li.classList.remove('is-hidden'));
+      const shown = Math.min(limit, list.length);
+      if (status) status.textContent = fill(grid.dataset.shown, { shown, total: list.length });
+      if (more) more.hidden = shown >= list.length;
+    };
+    const setFilter = (f, { scroll = false } = {}) => {
+      if (!buttons.some((b) => b.dataset.filter === f)) f = 'all';
+      filter = f;
+      limit = pageSize;
+      buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.filter === f)));
+      render();
+      if (scroll) grid.closest('section')?.scrollIntoView({ block: 'start' });
+    };
+    buttons.forEach((b) => b.addEventListener('click', () => {
+      setFilter(b.dataset.filter);
+      history.replaceState(history.state, '', b.dataset.filter === 'all' ? location.pathname + location.search : `#${b.dataset.filter}`);
+    }));
+    more?.addEventListener('click', () => {
+      const firstNew = matching()[limit];
+      limit += pageSize;
+      render();
+      firstNew?.querySelector('a')?.focus({ preventScroll: true });
+    });
+
+    /* Görüntüleyici */
+    const dlg = $('[data-lightbox]');
+    if (dlg && typeof dlg.showModal === 'function') {
+      const img = $('[data-lb-img]', dlg);
+      const srcAvif = $('[data-lb-avif]', dlg);
+      const srcWebp = $('[data-lb-webp]', dlg);
+      const counter = $('[data-lb-counter]', dlg);
+      const caption = $('[data-lb-caption]', dlg);
+      const model = $('[data-lb-model]', dlg);
+      const ask = $('[data-lb-ask]', dlg);
+      const stage = $('[data-lb-stage]', dlg);
+      let list = [];
+      let index = 0;
+      let opener = null;
+
+      const linkOf = (li) => $('a', li);
+      const setsOf = (a) => {
+        const [av, wb] = $$('source', a);
+        return { avif: av ? av.srcset : '', webp: wb ? wb.srcset : '' };
+      };
+      const pre = document.createElement('div');
+      pre.hidden = true;
+      pre.innerHTML = '<picture><source type="image/avif" sizes="100vw"><source type="image/webp" sizes="100vw"><img alt=""></picture>'.repeat(2);
+      dlg.append(pre);
+      const slots = $$('picture', pre);
+      const preload = (li, slot) => {
+        if (!li) return;
+        const a = linkOf(li);
+        const [av, wb] = $$('source', slots[slot]);
+        const sets = setsOf(a);
+        av.srcset = sets.avif;
+        wb.srcset = sets.webp;
+        $('img', slots[slot]).src = a.getAttribute('href');
+      };
+      const show = (i) => {
+        index = (i + list.length) % list.length;
+        const a = linkOf(list[index]);
+        const sets = setsOf(a);
+        srcAvif.srcset = sets.avif;
+        srcWebp.srcset = sets.webp;
+        img.removeAttribute('src');
+        img.width = Number(a.dataset.w);
+        img.height = Number(a.dataset.h);
+        img.src = a.getAttribute('href');
+        img.alt = `${a.dataset.caption} (${fill(dlg.dataset.model, { id: a.dataset.id })})`;
+        caption.textContent = a.dataset.caption;
+        model.textContent = fill(dlg.dataset.model, { id: a.dataset.id });
+        counter.textContent = fill(dlg.dataset.counter, { i: index + 1, n: list.length });
+        ask.href = `${dlg.dataset.ask}?text=${encodeURIComponent(fill(dlg.dataset.askText, { id: a.dataset.id }))}`;
+        preload(list[(index + 1) % list.length], 0);
+        preload(list[(index - 1 + list.length) % list.length], 1);
+        const hash = `#m${a.dataset.id}`;
+        if (location.hash !== hash) history.replaceState({ lb: true }, '', hash);
+      };
+      const open = (li, { push = true } = {}) => {
+        list = matching();
+        if (!list.includes(li)) { setFilter('all'); list = matching(); }
+        opener = linkOf(li);
+        if (push) history.pushState({ lb: true }, '', `#m${linkOf(li).dataset.id}`);
+        show(list.indexOf(li));
+        if (!dlg.open) { dlg.showModal(); dlg.focus(); }
+      };
+      const close = () => {
+        if (!dlg.open) return;
+        dlg.close();
+      };
+      dlg.addEventListener('close', () => {
+        if (history.state && history.state.lb) history.back();
+        else if (/^#m\d+$/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search);
+        // en son bakılan fotoğrafın küçük resmine dön (gerekirse görünür yap)
+        const li = list[index] || (opener && opener.closest('li'));
+        if (li) {
+          if (li.classList.contains('is-hidden')) { limit = Math.max(limit, matching().indexOf(li) + 1); render(); }
+          linkOf(li).focus();
+        }
+      });
+      window.addEventListener('popstate', () => {
+        const m = /^#m(\d+)$/.exec(location.hash);
+        if (!m && dlg.open) { history.replaceState(null, '', location.href); dlg.close(); }
+      });
+      items.forEach((li) => linkOf(li).addEventListener('click', (e) => {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
+        e.preventDefault();
+        open(li);
+      }));
+      $('[data-lb-close]', dlg).addEventListener('click', close);
+      $('[data-lb-prev]', dlg).addEventListener('click', () => show(index - 1));
+      $('[data-lb-next]', dlg).addEventListener('click', () => show(index + 1));
+      dlg.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowLeft') { e.preventDefault(); show(index + (isRtl() ? 1 : -1)); }
+        if (e.key === 'ArrowRight') { e.preventDefault(); show(index + (isRtl() ? -1 : 1)); }
+      });
+      // boş alana dokununca kapat
+      stage.addEventListener('click', (e) => { if (e.target === stage) close(); });
+      // kaydırma hareketi
+      let sx = null; let sy = null;
+      stage.addEventListener('pointerdown', (e) => { if (e.pointerType !== 'mouse') { sx = e.clientX; sy = e.clientY; } });
+      stage.addEventListener('pointerup', (e) => {
+        if (sx === null) return;
+        const dx = e.clientX - sx; const dy = e.clientY - sy;
+        sx = null;
+        if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.3) show(index + ((dx < 0) !== isRtl() ? 1 : -1));
+      });
+      stage.addEventListener('pointercancel', () => { sx = null; });
+
+      // Bağlantıyla gelen model (#m41) ya da kategori (#renovation)
+      const fromHash = () => {
+        const m = /^#m(\d+)$/.exec(location.hash);
+        if (m) {
+          const li = items.find((x) => linkOf(x).dataset.id === m[1]);
+          if (li) { history.replaceState(null, '', location.pathname + location.search); open(li); }
+          return;
+        }
+        const f = location.hash.slice(1);
+        if (f && buttons.some((b) => b.dataset.filter === f)) setFilter(f);
+      };
+      fromHash();
+      window.addEventListener('hashchange', () => { if (!dlg.open) fromHash(); });
+    } else {
+      const f = location.hash.slice(1);
+      if (f) setFilter(f);
+    }
+    render();
+  }
+
+  /* ---------- WhatsApp mesaj hazırlayıcı ---------- */
+  const form = $('[data-composer]');
+  if (form) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const d = form.dataset;
+      const val = (id) => ($(`#${id}`, form)?.value || '').trim();
+      const name = val('f-name');
+      const topic = val('f-topic');
+      const cemetery = val('f-cem');
+      const msg = val('f-msg');
+      const lines = [d.greeting];
+      if (name) lines.push(fill(d.nameLine, { name }));
+      if (topic) lines.push(fill(d.topicLine, { topic }));
+      if (cemetery) lines.push(fill(d.cemeteryLine, { cemetery }));
+      if (msg) lines.push('', msg);
+      const link = document.createElement('a');
+      link.href = `${d.wa}?text=${encodeURIComponent(lines.join('\n'))}`;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      document.body.append(link);
+      link.click();
+      link.remove();
+    });
+  }
+
+  /* ---------- Harita: tıklanınca yüklenir ---------- */
+  const map = $('[data-map]');
+  if (map) {
+    $('[data-map-load]', map)?.addEventListener('click', () => {
+      const frame = document.createElement('iframe');
+      frame.src = map.dataset.src;
+      frame.title = map.dataset.title;
+      frame.loading = 'eager';
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      frame.allowFullscreen = true;
+      map.replaceChildren(frame);
+      frame.focus();
+    });
+  }
+
+  /* ---------- Dil önerisi ---------- */
+  const SUGGEST = {
+    tr: ['Bu site Türkçe olarak da görüntülenebilir.', 'Türkçeye geç', 'Kapat'],
+    en: ['This site is also available in English.', 'Switch to English', 'Close'],
+    ar: ['هذا الموقع متاح أيضاً باللغة العربية.', 'التحويل إلى العربية', 'إغلاق'],
+    de: ['Diese Website gibt es auch auf Deutsch.', 'Auf Deutsch ansehen', 'Schließen'],
+    ru: ['Этот сайт доступен и на русском языке.', 'Перейти на русский', 'Закрыть'],
+    zh: ['本网站也提供简体中文版。', '切换到中文', '关闭'],
+  };
+  const current = root.dataset.lang;
+  if (SUGGEST[current] && !store.get('siteLanguage') && !store.get('langHintDone')) {
+    const wanted = (navigator.languages || [navigator.language || ''])
+      .map((l) => String(l).toLowerCase().split('-')[0])
+      .find((l) => SUGGEST[l]);
+    // Sayfadaki dil menüsü bağlantısı göreli olduğu için site bir alt klasörde yayınlansa da doğru adrese gider
+    const alt = wanted && wanted !== current && $(`.lang-menu a[data-lang="${wanted}"]`);
+    if (alt) {
+      const [text, action, dismiss] = SUGGEST[wanted];
+      const box = document.createElement('div');
+      box.className = 'lang-toast';
+      box.setAttribute('role', 'region');
+      box.setAttribute('aria-label', text);
+      box.lang = wanted === 'zh' ? 'zh-Hans' : wanted;
+      box.dir = wanted === 'ar' ? 'rtl' : 'ltr';
+      const p = document.createElement('p');
+      p.textContent = `${text} `;
+      const a = document.createElement('a');
+      a.href = alt.href.split('#')[0] + location.hash;
+      a.textContent = action;
+      a.addEventListener('click', () => store.set('siteLanguage', wanted));
+      p.append(a);
+      const x = document.createElement('button');
+      x.type = 'button';
+      x.setAttribute('aria-label', dismiss);
+      x.innerHTML = '<svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>';
+      x.addEventListener('click', () => { store.set('langHintDone', '1'); box.remove(); });
+      box.append(p, x);
+      window.setTimeout(() => document.body.append(box), 1200);
+    }
+  }
+
+  /* ---------- Yıl ---------- */
+  $$('[data-year]').forEach((el) => { el.textContent = String(new Date().getFullYear()); });
+})();

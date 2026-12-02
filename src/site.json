@@ -1,0 +1,190 @@
+{
+  "_info": "İşletme bilgileri. Telefon, adres, saat veya harita değişirse yalnızca burayı güncelleyip 'npm run build' çalıştırın. Metinlerde önemli bir değişiklik yaptığınızda 'updated' tarihini de güncelleyin (site haritası ve 'Son güncelleme' satırları bunu kullanır). Sayfa adresleri (slug) dile göre verilebilir: { \"tr\": \"...\", \"de\": \"...\", \"*\": \"diğer diller\" }. Yayındaki bir adresi değiştirmeyin; eski bağlantılar kırılır.",
+  "domain": "https://mermerugur.com.tr",
+  "name": "Uğur Mermer",
+  "founded": 1969,
+  "updated": "2026-12-02",
+  "phoneE164": "+905426952150",
+  "phoneIntl": "+90 542 695 21 50",
+  "whatsapp": "905426952150",
+  "address": {
+    "street": "Zeynep Kamil Mah., Nuhkuyusu Cad. No:25",
+    "district": "Üsküdar",
+    "city": "İstanbul",
+    "postalCode": "34668",
+    "country": "TR"
+  },
+  "geo": {
+    "lat": 41.0132304,
+    "lng": 29.0222005
+  },
+  "hours": {
+    "opens": "08:00",
+    "closes": "18:00",
+    "timeZone": "Europe/Istanbul"
+  },
+  "maps": {
+    "place": "https://www.google.com/maps/place/U%C4%9Fur+Mermer/@41.0132344,29.0196256,17z/data=!3m1!4b1!4m6!3m5!1s0x14cab7a7f7967f29:0x558d44e6e1e3ac49!8m2!3d41.0132304!4d29.0222005!16s%2Fg%2F1ptxcj9y8",
+    "directions": "https://www.google.com/maps/dir/?api=1&destination=41.0132304%2C29.0222005",
+    "embed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.3093316403107!2d29.0222005!3d41.0132304!2m3!1f0!2f0!3f0!2m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cab7a7f7967f29%3A0x558d44e6e1e3ac49!2sU%C4%9Fur%20Mermer!5e0!3m2!1str!2str!4v1702470000000"
+  },
+  "cemetery": {
+    "name": "Karacaahmet Mezarlığı",
+    "alternateName": "Karacaahmet Cemetery",
+    "district": "Üsküdar",
+    "city": "İstanbul",
+    "sameAs": [
+      "https://tr.wikipedia.org/wiki/Karacaahmet_Mezarl%C4%B1%C4%9F%C4%B1",
+      "https://en.wikipedia.org/wiki/Karacaahmet_Cemetery"
+    ]
+  },
+  "languages": [
+    "tr",
+    "en",
+    "ar",
+    "de",
+    "ru",
+    "zh"
+  ],
+  "defaultLanguage": "tr",
+  "pages": {
+    "faq": {
+      "slug": {
+        "tr": "sss.html",
+        "*": "faq.html"
+      }
+    },
+    "prices": {
+      "slug": {
+        "tr": "mezar-fiyatlari.html",
+        "de": "grabkosten.html",
+        "*": "grave-prices.html"
+      },
+      "photos": []
+    },
+    "karacaahmet": {
+      "slug": {
+        "tr": "karacaahmet-mezar-yapimi.html",
+        "de": "karacaahmet-friedhof.html",
+        "*": "karacaahmet-cemetery.html"
+      },
+      "photos": [
+        41,
+        7,
+        106,
+        75,
+        19,
+        122
+      ]
+    }
+  },
+  "services": {
+    "mezar-tasi": {
+      "slug": {
+        "tr": "mezar-tasi-yapimi.html",
+        "de": "grabsteine.html",
+        "*": "headstones.html"
+      },
+      "image": 55,
+      "photos": [
+        55,
+        87,
+        88,
+        115,
+        74,
+        59
+      ]
+    },
+    "komple-mezar": {
+      "slug": {
+        "tr": "komple-mezar-yapimi.html",
+        "de": "grabanlagen.html",
+        "*": "grave-construction.html"
+      },
+      "image": 47,
+      "photos": [
+        41,
+        106,
+        19,
+        75,
+        82,
+        123
+      ]
+    },
+    "onarim": {
+      "slug": {
+        "tr": "mezar-onarimi.html",
+        "de": "grabreparatur.html",
+        "*": "grave-repair.html"
+      },
+      "image": 8,
+      "photos": [
+        8,
+        49,
+        50,
+        51,
+        52,
+        5
+      ]
+    },
+    "temizlik": {
+      "slug": {
+        "tr": "mezar-temizligi.html",
+        "de": "grabreinigung.html",
+        "*": "grave-cleaning.html"
+      },
+      "image": 5,
+      "photos": [
+        5,
+        51,
+        49
+      ]
+    },
+    "lahit": {
+      "slug": {
+        "tr": "lahit-yapimi.html",
+        "de": "grabkammer.html",
+        "*": "burial-vault.html"
+      },
+      "image": null,
+      "photos": []
+    },
+    "cesme": {
+      "slug": {
+        "tr": "hayrat-cesme-yapimi.html",
+        "de": "gedenkbrunnen.html",
+        "*": "memorial-fountain.html"
+      },
+      "image": 10,
+      "photos": [
+        122,
+        124,
+        125,
+        10,
+        24,
+        121
+      ]
+    }
+  },
+  "aboutImage": 119,
+  "materialImages": [
+    106,
+    19
+  ],
+  "aiBots": [
+    "OAI-SearchBot",
+    "ChatGPT-User",
+    "GPTBot",
+    "Claude-SearchBot",
+    "Claude-User",
+    "ClaudeBot",
+    "PerplexityBot",
+    "Perplexity-User",
+    "Google-Extended",
+    "Applebot-Extended",
+    "Amazonbot",
+    "DuckAssistBot",
+    "meta-externalagent",
+    "MistralAI-User"
+  ]
+}

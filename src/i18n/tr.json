@@ -1,0 +1,1139 @@
+{
+  "lang": "tr",
+  "hreflang": "tr",
+  "locale": "tr_TR",
+  "dir": "ltr",
+  "name": "Türkçe",
+  "code": "TR",
+  "brand": "Uğur Mermer",
+  "phone": "0542 695 21 50",
+  "waText": "Merhaba, web sitenizden ulaşıyorum. Bilgi almak istiyorum.",
+  "summary": "Uğur Mermer, 1969'dan beri mezar ve mermer işleri yapan bir işletmedir; merkezi İstanbul Üsküdar'da, Karacaahmet'tedir. Mezar taşı yapımı, komple mezar yapımı, mezar içi lahit, mezar bakımı, onarımı ve temizliği ile hayrat çeşme işlerini mermer ve granitle yapar.",
+  "knowsAbout": [
+    "Mezar yapımı",
+    "Mezar taşı",
+    "Mermer mezar",
+    "Granit mezar",
+    "Aile mezarı",
+    "Mezar onarımı",
+    "Mezar temizliği",
+    "Mezar içi lahit",
+    "Hayrat çeşme",
+    "Karacaahmet Mezarlığı"
+  ],
+  "llms": {
+    "area": "İstanbul'daki mezarlıklar; merkezimiz Karacaahmet'te olduğu için en sık Karacaahmet Mezarlığı ve Üsküdar"
+  },
+  "meta": {
+    "home": {
+      "title": "Mezar Yapımı, Mezar Taşı ve Onarımı İstanbul | Uğur Mermer",
+      "description": "1969'dan beri mermer ve granit mezar taşı, komple mezar, lahit, mezar bakımı, onarımı ve temizliği. Merkezimiz Karacaahmet, Üsküdar; her gün 08:00–18:00."
+    },
+    "gallery": {
+      "title": "Mezar Modelleri ve Örnek İşler | Galeri | Uğur Mermer",
+      "description": "Mermer ve granit mezar, mezar taşı, hayrat çeşme ve mezar yenileme örneklerimiz. Beğendiğiniz modeli numarasıyla WhatsApp'tan sorun."
+    },
+    "services": {
+      "title": "Mezar Taşı, Komple Mezar, Lahit ve Onarım | Uğur Mermer",
+      "description": "Mezar taşı yapımı, komple mezar, mezar içi lahit, mezar bakımı, onarımı ve temizliği, hayrat çeşme. Mermer ve granit; İstanbul'daki mezarlıklarda."
+    },
+    "contact": {
+      "title": "İletişim ve Yol Tarifi | Uğur Mermer, Karacaahmet Üsküdar",
+      "description": "Uğur Mermer: 0542 695 21 50. Zeynep Kamil Mah., Nuhkuyusu Cad. No:25, Üsküdar / İstanbul. Her gün 08:00–18:00. WhatsApp'tan yazın veya yol tarifi alın."
+    },
+    "notFound": {
+      "title": "Sayfa bulunamadı | Uğur Mermer",
+      "description": "Aradığınız sayfa taşınmış ya da kaldırılmış olabilir."
+    },
+    "ogAlt": "Uğur Mermer – 1969'dan beri mezar yapımı ve mermer işleri, Karacaahmet, İstanbul"
+  },
+  "ui": {
+    "skip": "İçeriğe geç",
+    "mainNav": "Ana menü",
+    "menu": "Menü",
+    "chooseLanguage": "Dil seçin",
+    "homeLabel": "Uğur Mermer – Ana sayfa",
+    "breadcrumb": "Sayfa konumu",
+    "call": "Arayın",
+    "whatsapp": "WhatsApp",
+    "writeWhatsapp": "WhatsApp'tan yazın",
+    "whatsappFloat": "WhatsApp'tan yazın",
+    "directions": "Yol tarifi al",
+    "openMaps": "Haritada göster",
+    "quickContact": "Hızlı iletişim",
+    "updated": "Son güncelleme:",
+    "detailsFor": "{service} hakkında ayrıntılar",
+    "related": "Diğer hizmetler ve bilgiler",
+    "photos": "Bu hizmetten örnekler",
+    "photosText": "Fotoğraflar yaptığımız işlerden. Tıkladığınız fotoğraf galeride büyük olarak açılır.",
+    "allPhotos": "Galerinin tamamını görün",
+    "questions": "Sık sorulanlar",
+    "onThisPage": "Bu sayfada"
+  },
+  "nav": {
+    "home": "Ana sayfa",
+    "gallery": "Galeri",
+    "services": "Hizmetler",
+    "faq": "SSS",
+    "contact": "İletişim"
+  },
+  "facts": {
+    "hours": "Her gün 08:00–18:00",
+    "place": "Karacaahmet, Üsküdar",
+    "stone": "Mermer ve granit"
+  },
+  "address": {
+    "label": "Adres",
+    "lines": [
+      "Karacaahmet, Zeynep Kamil",
+      "Nuhkuyusu Caddesi No:25",
+      "Üsküdar / İstanbul"
+    ]
+  },
+  "hours": {
+    "label": "Çalışma saatleri",
+    "value": "Her gün 08:00–18:00",
+    "open": "Şu an açık",
+    "closed": "Şu an kapalı",
+    "closesAt": "18:00'de kapanır",
+    "opensAt": "08:00'de açılır",
+    "opensTomorrow": "yarın 08:00'de açılır",
+    "sep": ", "
+  },
+  "home": {
+    "hero": {
+      "kicker": "1969'dan beri mezar ve mermer işleri",
+      "title": "Mezar Yapımı, Bakımı, Onarımı ve Mermer İşlerinde Kaliteli ve Güvenilir Hizmet",
+      "lead": [
+        "Karacaahmet merkezli işletmemiz, mezar taşı yapımı, komple mezar yapımı, lahit uygulamaları, mermer işleri, bakım, onarım ve temizlik hizmetlerinde kaliteli işçilik ve titiz uygulama anlayışıyla hizmet vermektedir.",
+        "Her çalışmamızda dayanıklılığı, estetiği ve özeni ön planda tutarak sevdiklerinizin hatırasına yakışır, uzun ömürlü ve kusursuz çözümler sunuyoruz."
+      ],
+      "imageAlt": "Ağaçlar arasında beyaz mermerden yapılmış bir mezar"
+    },
+    "work": {
+      "title": "Yaptığımız işlerden örnekler",
+      "text": "Mermer ve granit mezarlar, mezar taşları, hayrat çeşmeler ve yenilediğimiz eski mezarlar.",
+      "more": "Galerinin tamamını görün",
+      "count": "{n} fotoğraf"
+    },
+    "services": {
+      "title": "Hizmetlerimiz",
+      "text": "Yeni mezar yapımından eski mezarın onarımına kadar yaptığımız işler. Her hizmetin ayrı sayfasında süreç ve seçenekler anlatılıyor.",
+      "more": "Tüm hizmetler"
+    },
+    "about": {
+      "title": "Uğur Mermer hakkında",
+      "paragraphs": [
+        "Uğur Mermer, 1969'dan beri mezar ve mermer işleri yapıyor. Merkezimiz Üsküdar'da, Karacaahmet'te, Nuhkuyusu Caddesi No:25'tedir ve her gün 08:00–18:00 arası açıktır. İstanbul'daki mezarlıklarda çalışıyoruz.",
+        "Mezar taşı, komple mezar, mezar onarımı ve temizliği, mezar içi lahit ve hayrat çeşme yapıyoruz. Mermer ve granitle çalışıyor, iki taşın birlikte kullanıldığı mezarlar da yapıyoruz.",
+        "İşe başlamadan önce model, ölçü, taş ve yazıyı sizinle birlikte belirliyoruz; fiyatı bu seçimlere göre veriyoruz. Fiyatın nasıl belirlendiğini [mezar fiyatları](@prices) sayfasında anlattık."
+      ],
+      "points": [
+        {
+          "title": "Açık bilgi",
+          "text": "Model, taş, süreç ve fiyat hakkında işe başlamadan önce bilgi veriyoruz."
+        },
+        {
+          "title": "Kolay ulaşım",
+          "text": "Karacaahmet'teki işyerimize gelebilir ya da telefon ve WhatsApp'tan ulaşabilirsiniz."
+        },
+        {
+          "title": "Temiz teslim",
+          "text": "Mezar yerinde kurulduktan sonra çevresi temizlenerek teslim edilir."
+        }
+      ],
+      "imageAlt": "Hat yazısıyla işlenmiş beyaz mermer mezar taşı"
+    },
+    "process": {
+      "title": "Süreç nasıl ilerler?",
+      "steps": [
+        {
+          "title": "Bize ulaşın",
+          "text": "Arayın ya da WhatsApp'tan yazın. Mezarlığı ve ne yaptırmak istediğinizi bildirin; varsa mezarın fotoğrafını gönderin."
+        },
+        {
+          "title": "Model, taş ve fiyat",
+          "text": "Örnekler üzerinden model, ölçü ve taşı birlikte seçiyoruz. Fiyatı bu seçimlere göre veriyoruz."
+        },
+        {
+          "title": "Yazı ve izin",
+          "text": "Taşa yazılacak metni onaylıyorsunuz. Mezarlık müdürlüğünden alınacak yapım izni için gereken belgeleri size söylüyoruz."
+        },
+        {
+          "title": "Yapım ve teslim",
+          "text": "Taş işçiliği tamamlanınca mezar yerinde kurulur ve çevresi temizlenerek teslim edilir."
+        }
+      ]
+    }
+  },
+  "contactBand": {
+    "title": "Bilgi almak için bize ulaşın",
+    "text": "Fiyat, model ya da süreçle ilgili sorularınız için arayın veya WhatsApp'tan yazın.",
+    "phoneLabel": "Telefon",
+    "waLabel": "WhatsApp",
+    "waAction": "Mesaj gönderin"
+  },
+  "serviceList": [
+    {
+      "id": "mezar-tasi",
+      "title": "Mezar taşı yapımı",
+      "short": "Mermer ya da granitten; ad, tarih, dua, hat yazısı ve fotoğraflı mezar taşı.",
+      "text": "İstediğiniz ölçü ve modelde, mermer ya da granitten mezar taşı yapıyoruz. Ad, tarih ve duanın yanında hat yazısı, sembol ve fotoğraf da taşa işlenebilir.",
+      "points": [
+        "Ölçüye ve modele göre yapım",
+        "Ad, tarih, dua ve hat yazısı",
+        "Yaldızlı yazı, sembol ve fotoğraf"
+      ],
+      "imageAlt": "Yazısı işlenmiş beyaz mermer mezar taşı"
+    },
+    {
+      "id": "komple-mezar",
+      "title": "Komple mezar yapımı",
+      "short": "Çerçevesi, baş taşı ve üst kısmıyla mezarın tamamını mermer ve granitten yapıyoruz.",
+      "text": "Mezarın çerçevesini, baş taşını ve üst kısmını birlikte planlayıp yapıyoruz. Mermer, granit ya da ikisi bir arada kullanılabilir; açık (çiçeklikli) ve kapalı modeller yapıyoruz.",
+      "points": [
+        "Mermer, granit ya da karma",
+        "Açık, kapalı ve yarı kapalı modeller",
+        "Tek kişilik ve aile mezarları"
+      ],
+      "imageAlt": "Beyaz mermer ve siyah granitten komple mezar"
+    },
+    {
+      "id": "onarim",
+      "title": "Mezar onarımı",
+      "short": "Kırılan, çatlayan, kayan ya da çöken mezarları onarıp yeniliyoruz.",
+      "text": "Kırılan ve çatlayan parçaları değiştiriyor, kayan ya da çöken taşları yeniden yerine oturtuyor, solan yazıları tazeliyoruz.",
+      "points": [
+        "Kırık ve çatlak parçaların değişimi",
+        "Kayan ve çöken taşların düzeltilmesi",
+        "Yazı yenileme ve yüzey temizliği"
+      ],
+      "imageAlt": "Yenilenen bir mezarın önceki ve sonraki hâli"
+    },
+    {
+      "id": "temizlik",
+      "title": "Mezar temizliği",
+      "short": "Kararan, yosun tutan ve lekelenen mezarları taşa uygun yöntemlerle temizliyoruz.",
+      "text": "Zamanla kararan, yosun tutan ve lekelenen mermer ve granit mezarları temizliyor; gerektiğinde mermer yüzeyi silip parlatıyoruz.",
+      "points": [
+        "Taş yüzey temizliği",
+        "Yosun, leke ve kir temizliği",
+        "Gerekirse silim ve parlatma"
+      ],
+      "imageAlt": "Temizlenen kemerli mezar taşının önceki ve sonraki hâli"
+    },
+    {
+      "id": "lahit",
+      "title": "Mezar içi lahit yapımı",
+      "short": "Mezarın içine, ölçüsüne uygun tek ya da çift katlı lahit yapıyoruz.",
+      "text": "Mezarın içine, mezar yerinin ölçüsüne uygun lahit yapıyoruz. Aile mezarlarında aynı mezar yerine ileride ikinci bir defin yapılabilmesi için çift katlı lahit tercih edilir.",
+      "points": [
+        "Tek ve çift katlı lahit",
+        "Mezar yerine uygun ölçü",
+        "Üzerine mezar yapımına hazır"
+      ],
+      "imageAlt": "Mezarın altında yer alan lahdi gösteren kesit çizimi"
+    },
+    {
+      "id": "cesme",
+      "title": "Hayrat çeşme yapımı",
+      "short": "Bir yakınınız adına yaptırılan hayrat çeşmeleri mermer ve granitten yapıyoruz.",
+      "text": "Mezarlığa ya da izin alınan başka bir yere yaptırılacak hayrat çeşmeleri mermer ve granitten yapıyoruz. Çeşmenin kitabesine kimin adına yaptırıldığı yazılır.",
+      "points": [
+        "Sade ya da süslemeli modeller",
+        "Mermer, granit ya da karma",
+        "Kitabe yazısı"
+      ],
+      "imageAlt": "Siyah granit kitabeli, beyaz mermer hayrat çeşme"
+    }
+  ],
+  "services": {
+    "title": "Mezar yapımı, mezar taşı, onarım ve temizlik hizmetleri",
+    "lead": "Üsküdar Karacaahmet'teki işyerimizden İstanbul'daki mezarlıklara hizmet veriyoruz. Bütün işlerde mermer ve granitle çalışıyoruz. Her hizmetin ayrıntılı sayfasında süreç, seçenekler ve sık sorulan sorular yer alıyor.",
+    "jump": "Sayfadaki hizmetler",
+    "beforeAfter": "Önce ve sonra",
+    "ask": "Bu hizmet için bilgi alın",
+    "askText": "Merhaba, web sitenizden ulaşıyorum. {service} hakkında bilgi almak istiyorum.",
+    "materials": {
+      "title": "Mermer mi, granit mi?",
+      "text": "İki taş da mezar yapımında yaygın olarak kullanılır ve birçok mezarda birlikte yer alır.",
+      "items": [
+        {
+          "name": "Mermer",
+          "text": "Beyaz ve açık tonlarda, klasik bir görünüm verir. Granite göre yumuşak olduğu için yazı, oyma ve kabartma işçiliğine uygundur. Açık havada zamanla matlaşabilir; düzenli temizlik ister."
+        },
+        {
+          "name": "Granit",
+          "text": "Mermerden daha sert ve dayanıklı bir taştır. Yağmurdan ve kirden daha az etkilenir, cilasını uzun süre korur. Mezarlarda en çok siyah ve gri tonları kullanılır."
+        }
+      ]
+    }
+  },
+  "faqTeaser": {
+    "title": "Sık sorulan sorular",
+    "text": "Fiyat, izin, malzeme ve süreçle ilgili en çok sorulan soruların kısa cevapları.",
+    "more": "Tüm soruları görün",
+    "ids": [
+      "fiyat-nasil-belirlenir",
+      "izin-gerekir-mi",
+      "mermer-mi-granit-mi",
+      "uzaktan"
+    ]
+  },
+  "faqPage": {
+    "meta": {
+      "title": "Mezar Yapımı Hakkında Sık Sorulan Sorular | Uğur Mermer",
+      "description": "Mezar fiyatı, yapım süresi, İstanbul'da mezar izni ve belgeler, mermer mi granit mi, mezar taşı yazısı, onarım ve lahit hakkında sık sorulan sorular."
+    },
+    "crumb": "Sık sorulan sorular",
+    "title": "Mezar yapımı hakkında sık sorulan sorular",
+    "lead": "Fiyat, süre, izin, malzeme, yazı, onarım ve lahit hakkında en çok sorulan soruları cevapladık. Cevabını bulamadığınız sorular için bize telefon ya da WhatsApp'tan ulaşabilirsiniz.",
+    "jump": "Konular",
+    "groups": [
+      {
+        "id": "fiyat",
+        "title": "Fiyat",
+        "items": [
+          {
+            "id": "fiyat-nasil-belirlenir",
+            "q": "Mezar yapımı fiyatı nasıl belirlenir?",
+            "a": [
+              "Fiyatı dört şey belirler: **taşın türü** (mermer, granit ya da ikisi birlikte), **mezarın ölçüsü ve modeli**, **yazı ve süsleme** (yaldız, hat yazısı, fotoğraf) ve **ek işler** (lahit, eski mezarın sökülmesi gibi).",
+              "Mezarlığın adını, mezarın fotoğrafını ve istediğiniz modeli WhatsApp'tan gönderirseniz size fiyat bilgisi veririz. Ayrıntılar [mezar fiyatları](@prices) sayfasında."
+            ]
+          },
+          {
+            "id": "mermer-granit-fiyat",
+            "q": "Mermer mezar mı granit mezar mı daha pahalı?",
+            "a": "Aynı ölçü ve modelde granit mezar genellikle mermerden daha pahalıdır. Granit daha sert bir taş olduğu için kesimi, cilası ve yazısı daha fazla işçilik ister. Mermer ve granitin birlikte kullanıldığı mezarlarda fiyat, granitin kullanıldığı bölümlere göre değişir."
+          },
+          {
+            "id": "mezar-yeri-ucreti",
+            "q": "Mezar yeri ücreti mezar yapım fiyatına dahil mi?",
+            "a": "Hayır. İstanbul'da mezar yeri ve mezar yeri kullanma belgesi işlemleri İstanbul Büyükşehir Belediyesi'ne (İBB) aittir. İBB'nin standart defin için gösterdiği yerler ücretsizdir; ailenin seçtiği ya da önceden aldığı yerler İBB tarifesine göre ücretlendirilir. Mezar yapım izni (ruhsat) için de belediyeye harç ödenir. Bu ücretler mezarın yapım fiyatından ayrıdır."
+          }
+        ]
+      },
+      {
+        "id": "sure",
+        "title": "Süre ve zamanlama",
+        "items": [
+          {
+            "id": "kac-gunde",
+            "q": "Mezar yapımı kaç günde tamamlanır?",
+            "a": "Süre; taşın türüne, modele, yazı ayrıntısına ve yapım izninin ne zaman alındığına göre değişir. Granit ve süslemeli işler, düz mermer işlere göre daha uzun sürer. Model, taş ve yazı kesinleştiğinde size teslim tarihini bildiriyoruz."
+          },
+          {
+            "id": "defin-sonrasi",
+            "q": "Defin sonrası mezar ne zaman yapılabilir?",
+            "a": "Önce mezar yeri kullanma belgesinin alınması ve mezarlık müdürlüğünden yapım izni çıkarılması gerekir. Yeni defin yapılmış mezarlarda toprağın oturması da beklenir; bu süre toprağın durumuna ve mevsime göre değişir. Mezarın durumuna bakarak ne zaman başlanabileceğini size söylüyoruz."
+          }
+        ]
+      },
+      {
+        "id": "izin",
+        "title": "İzin ve belgeler",
+        "items": [
+          {
+            "id": "izin-gerekir-mi",
+            "q": "İstanbul'da mezar yaptırmak için izin gerekir mi?",
+            "a": "Evet. İBB'ye bağlı mezarlıklarda mezar yapmak için mezarın bağlı olduğu mezarlık müdürlüğünden **mezar inşaat ruhsatı** alınır. Mezarlıklarda izinsiz yapım yapılamaz. Onarım ve yenileme işlerinde izin gerekip gerekmediği yapılacak işe göre değişir; bunu işe başlamadan önce netleştiriyoruz."
+          },
+          {
+            "id": "hangi-belgeler",
+            "q": "Mezar inşaat ruhsatı için hangi belgeler gerekir?",
+            "a": [
+              "Genellikle şu belgeler istenir: **mezar yeri kullanma belgesi** (halk arasında mezar tapusu), mezarı yapacak mermerciyle yapılan **sözleşme** ve başvuruyu yapan kişinin **kimliği**.",
+              "Başvuru, mezarın bağlı olduğu mezarlık müdürlüğüne yapılır ve ruhsat harcı ödenir. Ruhsat, yapım süresince mermercide bulunur. Belge listesi değişebileceği için başvurudan önce müdürlükten teyit etmenizi öneririz."
+            ]
+          },
+          {
+            "id": "mezar-tapusu",
+            "q": "Mezar yeri kullanma belgesi (mezar tapusu) nedir, nereden alınır?",
+            "a": "Mezar yeri kullanma belgesi, bir mezar yerini kimin kullanabileceğini gösteren belgedir. Tapu değildir; mezar yeri kişiler arasında alınıp satılamaz. İstanbul'da bu belge İBB Mezarlıklar Daire Başkanlığı'na bağlı müdürlüklerden alınır. Başvuruyu genellikle vefat eden kişinin birinci derece yakınları yapar."
+          },
+          {
+            "id": "olculer",
+            "q": "Mezar ölçüleri serbest mi?",
+            "a": "Hayır. Mezarın ölçüsünü mezar yerinin büyüklüğü ve mezarlığın kuralları belirler; mezar yan mezarlara ve yola taşmamalıdır. Aile mezarı ya da katlı lahit gibi yapılar mezarlık müdürlüğünün iznine bağlıdır. Ölçüyü mezarın yerinde alarak modeli buna göre planlıyoruz."
+          }
+        ]
+      },
+      {
+        "id": "malzeme",
+        "title": "Malzeme ve model",
+        "items": [
+          {
+            "id": "mermer-mi-granit-mi",
+            "q": "Mermer mi granit mi daha dayanıklı?",
+            "a": [
+              "Granit daha dayanıklıdır. Mermerden sert olduğu için çizilmeye karşı dirençlidir; yağmurdan ve temizlik maddelerinden daha az etkilenir ve cilasını uzun süre korur.",
+              "Mermer daha yumuşak bir taştır; açık havada zamanla matlaşabilir ve sararabilir, düzenli temizlikle uzun yıllar kullanılır. Birçok mezarda iki taş birlikte kullanılır: gövde beyaz mermer, kenarlar ve baş taşı granit gibi."
+            ]
+          },
+          {
+            "id": "renkler",
+            "q": "Hangi taş ve renk seçenekleri var?",
+            "a": "En çok beyaz mermer, siyah granit ve gri granit kullanıyoruz. Beyaz mermerle siyah granitin birlikte kullanıldığı mezarlar da sık yapılıyor. [Galerideki](@gallery) örneklerden beğendiğiniz modelin numarasını bize yazabilirsiniz."
+          },
+          {
+            "id": "aile-mezari",
+            "q": "Aile mezarı yapıyor musunuz?",
+            "a": "Evet. Aile mezarlarında birden fazla isim aynı baş taşına ya da ayrı taşlara yazılabilir ve mezarın içine katlı lahit yapılabilir. Mezarın büyüklüğünü mezar yerinin ölçüsü ve mezarlığın kuralları belirler. Aile mezarı örneklerini [galeride](@gallery) görebilirsiniz."
+          }
+        ]
+      },
+      {
+        "id": "yazi",
+        "title": "Yazı ve süsleme",
+        "items": [
+          {
+            "id": "neler-yazilir",
+            "q": "Mezar taşına neler yazılabilir?",
+            "a": "Genellikle ad soyad, doğum ve vefat tarihleri ile “Ruhuna Fatiha” gibi kısa bir dua yazılır. İsterseniz ayet, hat (Arapça) yazı, aile adı, sembol ve fotoğraf da eklenebilir. Yazının düzeni uygulamadan önce sizinle birlikte netleştirilir."
+          },
+          {
+            "id": "yaldiz",
+            "q": "Mezar taşı yazısı nasıl yapılır, yaldız silinir mi?",
+            "a": "Yazı taşa oyularak ya da kabartma olarak işlenir; harfler istenirse yaldızla (altın rengi) boyanır. Açık havada kalan yaldız yıllar içinde solabilir veya dökülebilir. Solan yazılar yeniden boyanarak tazelenebilir; bu iş için de bize ulaşabilirsiniz."
+          },
+          {
+            "id": "fotograf",
+            "q": "Mezar taşına fotoğraf konulabilir mi?",
+            "a": "Evet, mezar taşına fotoğraf eklenebilir. Sonucu en çok fotoğrafın netliği etkiler. Kullanmak istediğiniz fotoğrafı WhatsApp'tan gönderirseniz uygun olup olmadığını söyleriz."
+          }
+        ]
+      },
+      {
+        "id": "bakim",
+        "title": "Onarım, temizlik ve bakım",
+        "items": [
+          {
+            "id": "mezar-bakimi",
+            "q": "Mezar bakımı neleri kapsar?",
+            "a": "Mezar bakımı; taşın temizlenmesini, yosun, leke ve kireç izlerinin giderilmesini, derzlerdeki kir ve otların temizlenmesini ve toprak bölümünün düzeltilmesini kapsar. Gerekirse mermer yüzey silinip parlatılır, solan yazılar yeniden boyanır; kırılan, çatlayan ya da çöken bölümler varsa onarılır. Ayrıntılar [mezar temizliği ve bakımı](@svc-temizlik) ile [mezar onarımı](@svc-onarim) sayfalarında."
+          },
+          {
+            "id": "eski-mezar-onarim",
+            "q": "Çöken veya çatlayan eski bir mezar onarılabilir mi?",
+            "a": "Çoğu durumda evet. Kırılan ya da çatlayan parçalar değiştirilir, kayan veya çöken taşlar sökülüp yeniden yerine oturtulur, derzler doldurulur ve yüzey temizlenir. Hasar çok büyükse mezarı yeniden yapmak daha doğru olabilir. Mezarın fotoğrafını gönderirseniz hangisinin uygun olduğunu söyleriz. Ayrıntılar [mezar onarımı](@svc-onarim) sayfasında."
+          },
+          {
+            "id": "temizlik-sikligi",
+            "q": "Mezar temizliği ne sıklıkla yapılmalı?",
+            "a": "Çoğu mezar için yılda bir ya da iki temizlik yeterlidir; ağaç altındaki ve beyaz mermer mezarlar daha sık kirlenir. Mermerde tuz ruhu gibi asitli temizlik maddeleri kullanılmamalıdır, çünkü taşın yüzeyini aşındırır. Ayrıntılar [mezar temizliği](@svc-temizlik) sayfasında."
+          }
+        ]
+      },
+      {
+        "id": "lahit-cesme",
+        "title": "Lahit ve hayrat çeşme",
+        "items": [
+          {
+            "id": "lahit-nedir",
+            "q": "Mezar içi lahit nedir, ne işe yarar?",
+            "a": "Lahit, mezarın içine yapılan ve cenazenin konulduğu kapalı bölümdür; kenarları örülür, üstü kapaklarla kapatılır. Toprağın doğrudan cenazenin üzerine çökmesini önler ve mezarın düzgün kalmasına yardımcı olur. İstanbul'da tek katlı ve çift katlı lahit yapılabilir; çift katlı lahit, aynı mezar yerine ileride ikinci bir aile üyesinin defnedilebilmesi için yapılır. Ayrıntılar [lahit yapımı](@svc-lahit) sayfasında."
+          },
+          {
+            "id": "hayrat-cesme",
+            "q": "Hayrat çeşme yaptırmak mümkün mü?",
+            "a": "Evet. Mermer ve granitten hayrat çeşme yapıyoruz; çeşmenin kitabesine kimin adına yaptırıldığı yazılır. Çeşmenin konulacağı yer için o yerin yönetiminden (mezarlık müdürlüğü, belediye, cami derneği gibi) izin alınması ve su bağlantısının önceden planlanması gerekir. Ayrıntılar [hayrat çeşme](@svc-cesme) sayfasında."
+          }
+        ]
+      },
+      {
+        "id": "bolge",
+        "title": "Bölge, ulaşım ve uzaktan süreç",
+        "items": [
+          {
+            "id": "hangi-mezarliklar",
+            "q": "Hangi mezarlıklarda çalışıyorsunuz?",
+            "a": "İstanbul'daki mezarlıklarda çalışıyoruz. Merkezimiz Karacaahmet'te olduğu için en sık Karacaahmet Mezarlığı'nda ve Üsküdar'daki mezarlıklarda iş yapıyoruz; diğer mezarlıklar için mezarlığın adını bize yazmanız yeterli. Karacaahmet için ayrıntılı bilgi [Karacaahmet'te mezar yapımı](@karacaahmet) sayfasında."
+          },
+          {
+            "id": "uzaktan",
+            "q": "Yurt dışında ya da başka bir şehirde yaşıyorum; mezar işini uzaktan yaptırabilir miyim?",
+            "a": "Görüşmelerin büyük bölümünü telefon ve WhatsApp üzerinden yürütebiliriz. Mezarın yerini (mezarlık, ada ve parsel) ve varsa fotoğrafını gönderin; model, taş ve yazıyı yazışarak netleştirebiliriz. Yapım izni mezar yeri kullanma belgesinin sahibi adına alınır; başvurunun nasıl yapılacağını size anlatırız."
+          },
+          {
+            "id": "mezar-yeri-bulma",
+            "q": "Mezarın yerini bilmiyorum, nasıl bulabilirim?",
+            "a": "Mezarın ada ve parsel bilgisi mezar yeri kullanma belgesinde yazar. Belge elinizde değilse mezarın bağlı olduğu mezarlık müdürlüğünden, vefat eden kişinin bilgileriyle öğrenebilirsiniz."
+          },
+          {
+            "id": "calisma-saatleri",
+            "q": "Ne zaman açıksınız, işyeriniz nerede?",
+            "a": "Her gün 08:00–18:00 arası açığız. Adresimiz: Zeynep Kamil Mah., Nuhkuyusu Cad. No:25, Karacaahmet, Üsküdar / İstanbul. Gelmeden önce [0542 695 21 50](tel:+905426952150) numarasını arayabilir ya da WhatsApp'tan yazabilirsiniz. [Yol tarifi ve harita](@contact) iletişim sayfasında."
+          }
+        ]
+      }
+    ]
+  },
+  "pricePage": {
+    "meta": {
+      "title": "Mezar Fiyatları 2026: Fiyatı Neler Belirler? | Uğur Mermer",
+      "description": "Mermer ve granit mezar fiyatını belirleyen etkenler: taş, ölçü, model, yazı ve lahit. Fiyata dahil olmayan resmî ücretler ve fiyat almak için gerekenler."
+    },
+    "crumb": "Mezar fiyatları",
+    "title": "Mezar fiyatları nasıl belirlenir?",
+    "lead": "Mezar yapım fiyatı; taşın türüne, mezarın ölçüsüne ve modeline, yazı ve süslemeye göre değişir. Mezarın fotoğrafını ve istediğiniz modeli WhatsApp'tan gönderirseniz size fiyat bilgisi veririz.",
+    "sections": [
+      {
+        "id": "etkenler",
+        "h": "Mezar fiyatını belirleyen etkenler",
+        "p": "Aşağıdaki tablo, bir mezarın fiyatını hangi seçimlerin nasıl etkilediğini gösteriyor.",
+        "table": {
+          "caption": "Mezar fiyatını etkileyen etkenler",
+          "head": [
+            "Etken",
+            "Fiyata etkisi"
+          ],
+          "rows": [
+            [
+              "Taş türü",
+              "Aynı ölçüde granit, mermerden genellikle daha pahalıdır. Karma mezarlarda fiyat, granitin kullanıldığı bölümlere göre değişir."
+            ],
+            [
+              "Taşın kalınlığı",
+              "Kalın taş daha pahalıdır ve daha uzun ömürlüdür."
+            ],
+            [
+              "Ölçü",
+              "Mezar büyüdükçe kullanılan taş ve işçilik artar. Aile mezarları tek kişilik mezarlardan daha pahalıdır."
+            ],
+            [
+              "Model",
+              "Açık (çiçeklikli) mezar, kapalı mezara göre daha az taş gerektirir. Oyma, kabartma ve sütun gibi süslemeler fiyatı artırır."
+            ],
+            [
+              "Yazı ve süsleme",
+              "Yazının uzunluğu, hat yazısı, yaldız, sembol ve fotoğraf fiyatı etkiler."
+            ],
+            [
+              "Lahit",
+              "Mezarın içine lahit yapılacaksa ayrıca fiyatlandırılır; çift katlı lahit tek katlıdan pahalıdır."
+            ],
+            [
+              "Eski mezarın sökülmesi",
+              "Yerinde eski bir mezar varsa sökülmesi ve taşınması ek iş gerektirir."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "resmi-ucretler",
+        "h": "Fiyata dahil olmayan resmî ücretler",
+        "p": [
+          "Mezar yeri ve mezar yeri kullanma belgesi işlemleri İstanbul Büyükşehir Belediyesi'ne (İBB) aittir. İBB'nin standart defin için gösterdiği yerler ücretsizdir; ailenin seçtiği ya da önceden aldığı yerlerin ücretini İBB Meclisi her yıl belirler.",
+          "Mezar inşaat ruhsatı için de belediyeye harç ödenir. Bu ücretler mezarın yapım fiyatından ayrıdır."
+        ]
+      },
+      {
+        "id": "mermer-granit",
+        "h": "Mermer mezar mı granit mezar mı daha uygun fiyatlı?",
+        "p": [
+          "Aynı ölçü ve modelde mermer mezar genellikle daha uygun fiyatlıdır. Granit daha sert olduğu için işlenmesi daha uzun sürer ve fiyatı daha yüksektir; buna karşılık daha az bakım ister ve görünümünü daha uzun korur.",
+          "Bütçeyi dengelemek için gövdesi beyaz mermer, baş taşı ve kenarları granit olan karma modeller de sık tercih edilir. Taşların farkları [mermer mi granit mi](@faq#mermer-mi-granit-mi) sorusunda anlatılıyor."
+        ]
+      },
+      {
+        "id": "fiyat-almak",
+        "h": "Fiyat almak için ne göndermelisiniz?",
+        "ol": [
+          "Mezarlığın adı ve mezarın yeri (ada, parsel)",
+          "Mezarın şu anki hâlinin fotoğrafı (varsa)",
+          "Beğendiğiniz modelin [galerideki](@gallery) numarası ya da örnek fotoğrafı",
+          "Tercih ettiğiniz taş: mermer, granit ya da karma",
+          "Taşa yazılacak metin"
+        ],
+        "after": "Bu bilgileri [WhatsApp'tan](https://wa.me/905426952150) gönderebilir ya da [0542 695 21 50](tel:+905426952150) numarasını arayabilirsiniz. Gerekirse mezarın yerinde ölçü alarak fiyatı kesinleştiriyoruz."
+      },
+      {
+        "id": "sabit-liste",
+        "h": "Neden sabit bir fiyat listesi yok?",
+        "p": "Her mezar yerinin ölçüsü ve zemini farklıdır; aileler de farklı model, taş ve yazı seçer. Aynı model bile taşın türüne ve yazıya göre farklı fiyatlanır. Bu yüzden genel bir liste yerine, mezarınıza ve seçimlerinize göre fiyat veriyoruz."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Fiyat almak için işyerinize gelmem gerekir mi?",
+        "a": "Hayır. Fotoğraf ve bilgileri WhatsApp'tan göndererek fiyat bilgisi alabilirsiniz. İsterseniz her gün 08:00–18:00 arası Karacaahmet'teki işyerimize gelip görüşebilirsiniz."
+      },
+      {
+        "q": "Mezar taşı tek başına yaptırılabilir mi?",
+        "a": "Evet. Mezarın geri kalanı sağlamsa yalnızca baş taşını yaptırabilirsiniz; bu, komple mezara göre daha düşük bir maliyettir. Ayrıntılar [mezar taşı yapımı](@svc-mezar-tasi) sayfasında."
+      },
+      {
+        "q": "Eski mezarı onarmak mı yeniden yapmak mı daha ekonomik?",
+        "a": "Taşların çoğu sağlamsa onarım daha ekonomiktir. Taşların büyük bölümü kırılmışsa ya da zemin ciddi şekilde çökmüşse yeniden yapmak daha doğru olabilir. Ayrıntılar [mezar onarımı](@svc-onarim) sayfasında."
+      }
+    ]
+  },
+  "karacaahmetPage": {
+    "meta": {
+      "title": "Karacaahmet'te Mezar Yapımı: İzin, Belgeler, Süreç | Uğur Mermer",
+      "description": "Karacaahmet Mezarlığı'nda mezar yaptırmak için gereken izinler, belgeler ve süreç. Uğur Mermer: Nuhkuyusu Cad. No:25, Üsküdar. Her gün 08:00–18:00."
+    },
+    "crumb": "Karacaahmet'te mezar yapımı",
+    "title": "Karacaahmet Mezarlığı'nda mezar yapımı",
+    "lead": "Uğur Mermer 1969'dan beri mezar yapıyor; işyerimiz Karacaahmet'te, Nuhkuyusu Caddesi No:25'tedir. Bu sayfada Karacaahmet Mezarlığı'nda mezar yaptırmak için gereken izinleri, belgeleri ve süreci özetledik.",
+    "sections": [
+      {
+        "id": "nerede",
+        "h": "Karacaahmet Mezarlığı nerede?",
+        "p": [
+          "Karacaahmet Mezarlığı, İstanbul'un Anadolu yakasında, Üsküdar ilçesindedir. İstanbul'un en eski ve en büyük mezarlıklarından biridir ve yaklaşık 700 yıllık bir geçmişe sahiptir. Mezarlık İstanbul Büyükşehir Belediyesi'ne (İBB) aittir ve İBB Mezarlıklar Daire Başkanlığı tarafından yönetilir.",
+          "Uğur Mermer'in işyeri mezarlığa yakın, Zeynep Kamil Mahallesi'nde Nuhkuyusu Caddesi No:25'tedir."
+        ]
+      },
+      {
+        "id": "izin",
+        "h": "Karacaahmet'te mezar yaptırmak için hangi izinler gerekir?",
+        "p": "Karacaahmet İBB'ye bağlı bir mezarlık olduğu için mezar yapımı İBB kurallarına tabidir. Süreç genellikle şöyle ilerler:",
+        "ol": [
+          "**Mezar yeri kullanma belgesi:** Mezar yerini kimin kullanabileceğini gösterir. Belge yoksa önce bu belge alınır.",
+          "**Sözleşme:** Mezarı yapacak mermerciyle yazılı sözleşme yapılır.",
+          "**Mezar inşaat ruhsatı:** Belge, sözleşme ve kimlikle mezarlık müdürlüğüne başvurulur, harç ödenir ve ruhsat alınır.",
+          "**Yapım:** Mermerci, ruhsatla birlikte mezarı yapar ve yerine kurar."
+        ],
+        "after": "Belge listesi ve ücretler değişebildiği için başvurudan önce mezarlık müdürlüğünden teyit etmenizi öneririz. Belgeler hakkında daha fazla bilgi [sık sorulan sorular](@faq#izin) sayfasında."
+      },
+      {
+        "id": "mezar-yeri-ucreti",
+        "h": "Karacaahmet'te mezar yeri ücreti ne kadar?",
+        "p": [
+          "Mezar yeri ücretlerini İBB Meclisi her yıl belirler. İBB'nin standart defin için gösterdiği yerler ücretsizdir; ailenin seçtiği ya da önceden aldığı yerler ücretlidir.",
+          "Karacaahmet, İBB tarifesinde birinci grup mezarlıklar arasında yer alır. 2026 tarifesinde bu gruptaki boş mezar yeri bedeli 334.896 TL olarak belirlendi. Bu ücret İBB'ye ödenir ve mezarın yapım fiyatından ayrıdır."
+        ]
+      },
+      {
+        "id": "isler",
+        "h": "Karacaahmet'te hangi işleri yapıyoruz?",
+        "ul": [
+          "[Mezar taşı yapımı](@svc-mezar-tasi): mermer ve granit baş taşı, yazı, yaldız ve fotoğraf",
+          "[Komple mezar yapımı](@svc-komple-mezar): mermer, granit ve karma; tek kişilik ve aile mezarları",
+          "[Mezar onarımı](@svc-onarim): çöken, kırılan ve kayan mezarların onarımı",
+          "[Mezar temizliği](@svc-temizlik): kararan ve yosun tutan mezarların temizliği",
+          "[Mezar içi lahit](@svc-lahit): tek ve çift katlı lahit",
+          "[Hayrat çeşme](@svc-cesme): mermer ve granit, kitabeli çeşmeler"
+        ]
+      },
+      {
+        "id": "ulasim",
+        "h": "Uğur Mermer'e nasıl ulaşılır?",
+        "p": "Adresimiz Zeynep Kamil Mah., Nuhkuyusu Cad. No:25, Üsküdar / İstanbul. Her gün 08:00–18:00 arası açığız. Gelmeden önce [0542 695 21 50](tel:+905426952150) numarasını arayabilir ya da [WhatsApp'tan](https://wa.me/905426952150) yazabilirsiniz. Harita ve yol tarifi [iletişim](@contact) sayfasında."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Karacaahmet'teki eski bir aile mezarını yeniletebilir miyim?",
+        "a": "Evet. Mezar yeri kullanma belgesi sizde ya da ailenizdeyse eski mezar onarılabilir ya da yeniden yapılabilir. Mezarın fotoğrafını gönderirseniz hangisinin uygun olduğunu söyleriz."
+      },
+      {
+        "q": "Mezarın Karacaahmet'teki yerini nasıl bulurum?",
+        "a": "Mezarın ada ve parsel bilgisi mezar yeri kullanma belgesinde yazar. Belge elinizde değilse mezarlık müdürlüğünden, vefat eden kişinin bilgileriyle öğrenebilirsiniz."
+      },
+      {
+        "q": "İşyerinize gelmeden fiyat alabilir miyim?",
+        "a": "Evet. Mezarın yerini, fotoğrafını ve istediğiniz modeli WhatsApp'tan gönderirseniz fiyat bilgisi veririz. Fiyatın nasıl belirlendiği [mezar fiyatları](@prices) sayfasında anlatılıyor."
+      }
+    ],
+    "photosTitle": "Yaptığımız işlerden örnekler"
+  },
+  "servicePages": {
+    "mezar-tasi": {
+      "meta": {
+        "title": "Mezar Taşı Yapımı: Mermer ve Granit | Uğur Mermer, Karacaahmet",
+        "description": "Mermer ve granit mezar taşı yapımı; ad, tarih, dua, hat yazısı, yaldız ve fotoğraf. 1969'dan beri Karacaahmet, Üsküdar'da. Bilgi için 0542 695 21 50."
+      },
+      "crumb": "Mezar taşı yapımı",
+      "title": "Mezar taşı yapımı (mermer ve granit)",
+      "lead": "Uğur Mermer, 1969'dan beri mermer ve granit mezar taşı yapıyor; merkezimiz Karacaahmet'tedir. Taşa ad soyad, doğum ve vefat tarihi, dua, hat yazısı, sembol ve fotoğraf işlenebilir; yazının düzeni uygulamadan önce sizinle birlikte belirlenir.",
+      "sections": [
+        {
+          "id": "nedir",
+          "h": "Mezar taşı nedir?",
+          "p": "Mezar taşı, mezarın baş tarafına konulan ve üzerinde vefat eden kişinin bilgilerinin yazılı olduğu taştır; halk arasında baş taşı ya da kitabe de denir. Bazı mezarlarda ayak ucuna da daha küçük bir taş konur. Mezar taşı tek başına yapılabileceği gibi [komple mezarın](@svc-komple-mezar) bir parçası olarak da yapılır."
+        },
+        {
+          "id": "tas",
+          "h": "Mezar taşı hangi taştan yapılır?",
+          "p": "En çok beyaz mermer ile siyah ve gri granit kullanılır.",
+          "ul": [
+            "**Beyaz mermer:** Klasik ve aydınlık görünür. Oyma ve kabartma süslemeye uygundur. Açık havada zamanla matlaşabilir; düzenli temizlik ister.",
+            "**Siyah granit:** Sert ve dayanıklıdır, cilası uzun süre kalır. Yaldızlı yazı ve fotoğraf koyu zeminde belirgin görünür.",
+            "**Gri granit:** Granitin dayanıklılığını daha açık bir renkte sunar; beyaz mermerle birlikte sık kullanılır."
+          ]
+        },
+        {
+          "id": "yazi",
+          "h": "Mezar taşına neler yazılır?",
+          "p": "Taşa yazılacak metni siz belirlersiniz. Sık kullanılan bilgiler şunlardır:",
+          "ul": [
+            "Ad ve soyad",
+            "Doğum ve vefat tarihleri (gün, ay ve yıl ya da yalnızca yıl)",
+            "“Ruhuna Fatiha” gibi kısa bir dua",
+            "Ayet ve dua; istenirse hat (Arapça) yazıyla",
+            "Aile adı ya da “Sevgili annemiz” gibi kısa bir ifade",
+            "Sembol, süsleme ve fotoğraf"
+          ],
+          "after": "Yazının harf tipi, büyüklüğü ve satır düzeni uygulamadan önce sizinle birlikte kararlaştırılır. Yazım hatası olmaması için ad, soyad ve tarihleri WhatsApp'tan yazılı olarak göndermenizi öneririz."
+        },
+        {
+          "id": "isleme",
+          "h": "Yazı taşa nasıl işlenir?",
+          "p": "Yazı taşa oyularak ya da kabartma olarak işlenir. Harfler istenirse yaldızla (altın rengi) boyanır; beyaz mermerde siyah ya da yaldızlı yazı, siyah granitte ise genellikle yaldızlı ya da beyaz yazı tercih edilir. Açık havada yaldız yıllar içinde solabilir; solan yazılar yeniden boyanarak tazelenebilir."
+        },
+        {
+          "id": "surec",
+          "h": "Mezar taşı yapımı nasıl ilerler?",
+          "ol": [
+            "Mezarlığın adını ve varsa mezarın fotoğrafını bize gönderin.",
+            "Taşı, modeli ve ölçüyü birlikte seçelim; fiyatı bu seçimlere göre verelim.",
+            "Yazının metnini ve düzenini onaylayın.",
+            "Gerekiyorsa mezarlık müdürlüğünden yapım izni alınır; hangi belgelerin gerektiğini size söyleriz.",
+            "Taş hazırlanır ve mezarın başına kurulur."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Eski mezar taşını yenisiyle değiştirebilir misiniz?",
+          "a": "Evet. Kırılan, yazısı okunmaz hâle gelen ya da eskiyen baş taşları sökülüp yerine yeni taş konabilir. Mezarın geri kalanı sağlamsa yalnızca baş taşının değiştirilmesi yeterli olabilir."
+        },
+        {
+          "q": "Mezar taşına Arapça (hat) yazı yazılabilir mi?",
+          "a": "Evet. Ayet, dua ve isimler hat yazısıyla işlenebilir. Hat yazılı mermer mezar taşı örneklerini [galeride](@gallery) görebilirsiniz."
+        },
+        {
+          "q": "Aile mezarında eşin adı da şimdiden taşa yazılabilir mi?",
+          "a": "Evet, aile mezarlarında bu sık yapılır. Ad ve doğum yılı yazılır, ikinci tarih için yer bırakılır; tarih daha sonra eklenir."
+        }
+      ]
+    },
+    "komple-mezar": {
+      "meta": {
+        "title": "Komple Mezar Yapımı: Mermer, Granit ve Karma | Uğur Mermer",
+        "description": "Mermer, granit ve karma komple mezar yapımı: çerçeve, baş taşı, çiçeklik, kapak ve lahit. Model, ölçü ve fiyat bilgisi için WhatsApp: 0542 695 21 50."
+      },
+      "crumb": "Komple mezar yapımı",
+      "title": "Komple mezar yapımı: mermer, granit ve karma mezarlar",
+      "lead": "Komple mezar; mezarın çerçevesinin, baş taşının ve üst kısmının birlikte planlanıp yapılmasıdır. Uğur Mermer, 1969'dan beri mermer, granit ve iki taşın birlikte kullanıldığı mezarlar yapıyor.",
+      "sections": [
+        {
+          "id": "parcalar",
+          "h": "Komple mezar hangi parçalardan oluşur?",
+          "ul": [
+            "**Kaide ve çerçeve:** Mezarın yere oturan alt kısmı ve dört kenarı.",
+            "**Baş taşı (kitabe):** Ad, tarih ve duanın yazıldığı taş.",
+            "**Üst kısım:** Toprak ve çiçek için açık bırakılan bölüm (çiçeklik) ya da taşla kapatılan kapak.",
+            "**İsteğe bağlı parçalar:** Ayak taşı ve mezar içi lahit."
+          ]
+        },
+        {
+          "id": "acik-kapali",
+          "h": "Açık mezar mı, kapalı mezar mı?",
+          "p": "**Açık mezarda** üst kısım toprakla doldurulur; çiçek ve bitki ekilebilir. **Kapalı mezarda** üst kısım taş kapakla örtülür; toprak ve ot temizliği gerektirmediği için bakımı daha kolaydır. İkisini birleştiren yarı kapalı modeller de yapılır."
+        },
+        {
+          "id": "karsilastirma",
+          "h": "Mermer, granit ve karma mezarın farkları nelerdir?",
+          "table": {
+            "caption": "Mermer, granit ve karma mezar karşılaştırması",
+            "head": [
+              "",
+              "Mermer mezar",
+              "Granit mezar",
+              "Karma (mermer ve granit)"
+            ],
+            "rows": [
+              [
+                "Görünüm",
+                "Beyaz, aydınlık, klasik",
+                "Siyah ya da gri, parlak",
+                "Beyaz gövde, koyu kenar ve baş taşı"
+              ],
+              [
+                "Dayanıklılık",
+                "İyi; zamanla matlaşabilir",
+                "Çok iyi; cilasını uzun süre korur",
+                "Granit bölümler daha dayanıklıdır"
+              ],
+              [
+                "Bakım",
+                "Düzenli temizlik ister",
+                "Az bakım ister",
+                "Mermer bölümler temizlik ister"
+              ],
+              [
+                "Fiyat",
+                "Genellikle daha uygun",
+                "Genellikle daha yüksek",
+                "Granitin kullanıldığı bölümlere göre değişir"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "olcu",
+          "h": "Mezar ölçüsü nasıl belirlenir?",
+          "p": "Mezarın ölçüsünü mezar yerinin büyüklüğü ve mezarlığın kuralları belirler; mezar yan mezarlara ve yola taşmamalıdır. Ölçüyü mezarın yerinde alarak modeli buna göre planlıyoruz. Aile mezarlarında birden fazla mezar yeri aynı çerçeve içinde düzenlenebilir; bunun için mezarlık müdürlüğünün izni gerekir."
+        },
+        {
+          "id": "surec",
+          "h": "Komple mezar yapımı nasıl ilerler?",
+          "ol": [
+            "Mezarlığın adını, mezarın yerini ve varsa fotoğrafını gönderin.",
+            "[Galeriden](@gallery) ya da örneklerimizden modeli seçin; taşı ve ölçüyü birlikte belirleyelim.",
+            "Fiyatı ve teslim tarihini netleştirelim; yazıyı onaylayın.",
+            "Mezar yeri kullanma belgesi ve sözleşmeyle mezarlık müdürlüğünden mezar inşaat ruhsatı alınır.",
+            "Taşlar hazırlanır, mezar yerinde kurulur ve çevresi temizlenerek teslim edilir."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Galerideki bir modelin aynısını yaptırabilir miyim?",
+          "a": "Evet. Galerideki her fotoğrafın bir model numarası var. Beğendiğiniz modelin numarasını WhatsApp'tan yazın; mezar yerinin ölçüsüne göre aynısını ya da benzerini yapabiliriz."
+        },
+        {
+          "q": "Mezara çiçek ekilebilir mi?",
+          "a": "Evet. Açık (çiçeklikli) mezarlarda üst kısım toprakla doldurulur ve çiçek ekilebilir. Yarı kapalı modellerde de çiçek için bir bölüm bırakılır."
+        },
+        {
+          "q": "Mezarın zamanla çökmemesi için ne yapılır?",
+          "a": "Taşların sağlam bir zemine oturması gerekir. Yeni defin yapılmış mezarlarda toprağın oturması beklenir ve mezar zemin hazırlandıktan sonra kurulur. Mezarın içine yapılan [lahit](@svc-lahit) de toprağın çökmesini önler."
+        }
+      ]
+    },
+    "onarim": {
+      "meta": {
+        "title": "Mezar Onarımı ve Yenileme: Çöken, Kırılan Mezar | Uğur Mermer",
+        "description": "Çöken, kırılan ya da çatlayan mezarların onarımı; baş taşı değişimi, yazı yenileme ve mermer parlatma. Mezarın fotoğrafını gönderin, size bilgi verelim."
+      },
+      "crumb": "Mezar onarımı",
+      "title": "Mezar onarımı ve yenileme",
+      "lead": "Zamanla kırılan, çatlayan, kayan ya da çöken mezarları onarıyoruz. Mezarın fotoğrafını WhatsApp'tan gönderirseniz onarımın mı yoksa yeniden yapımın mı uygun olduğunu söyleriz.",
+      "sections": [
+        {
+          "id": "hasarlar",
+          "h": "Hangi hasarlar onarılabilir?",
+          "ul": [
+            "Kırılan ya da çatlayan kenar taşları ve kapaklar",
+            "Yerinden kayan veya öne eğilen baş taşı",
+            "Toprağın oturmasıyla çöken ya da açılan mezar çerçevesi",
+            "Aralarındaki derzleri açılmış taşlar",
+            "Solan, dökülen ya da okunmaz hâle gelen yazılar",
+            "Kararmış, lekelenmiş ya da matlaşmış taş yüzeyleri"
+          ]
+        },
+        {
+          "id": "nasil",
+          "h": "Mezar onarımı nasıl yapılır?",
+          "p": "Önce mezarın durumuna bakılır ve hangi taşların kullanılabileceği belirlenir. Sağlam taşlar sökülüp temizlenir, gerekiyorsa zemin düzeltilir ve taşlar yeniden yerine oturtulur. Kırık parçalar aynı ya da uyumlu taşla değiştirilir. Son olarak derzler doldurulur, yazılar tazelenir ve yüzey temizlenir ya da silinip parlatılır."
+        },
+        {
+          "id": "onarim-mi-yeniden-mi",
+          "h": "Onarım mı, yeniden yapım mı?",
+          "p": "Taşların çoğu sağlamsa onarım daha ekonomiktir. Taşların büyük bölümü kırılmışsa, zemin ciddi şekilde çökmüşse ya da mezar tamamen eskimişse yeniden yapmak daha doğru olabilir. Bu kararı mezarın durumuna göre sizinle birlikte veriyoruz."
+        },
+        {
+          "id": "izin",
+          "h": "Onarım için izin gerekir mi?",
+          "p": "İzin gerekip gerekmediği yapılacak işin kapsamına göre değişir. Mezarın sökülüp yeniden kurulduğu işlerde mezarlık müdürlüğünden izin istenebilir. İşe başlamadan önce neye ihtiyaç olduğunu size söylüyoruz."
+        },
+        {
+          "id": "ornekler",
+          "h": "Önce ve sonra örnekleri",
+          "p": "Onardığımız ve yenilediğimiz mezarların önceki ve sonraki hâllerini [galerinin Yenileme bölümünde](@gallery#renovation) görebilirsiniz."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Mezarlar neden çöker?",
+          "a": "En sık neden, defin sonrası toprağın zamanla oturmasıdır. Yağmur suyunun zemine sızması, ağaç kökleri ve zayıf zemin de taşların kaymasına ve çökmesine yol açabilir."
+        },
+        {
+          "q": "Yalnızca baş taşı değiştirilebilir mi?",
+          "a": "Evet. Mezarın geri kalanı sağlamsa yalnızca baş taşı yenilenebilir. Yeni taş, mezarın diğer taşlarıyla uyumlu seçilir. Ayrıntılar [mezar taşı yapımı](@svc-mezar-tasi) sayfasında."
+        },
+        {
+          "q": "Matlaşan mermer mezar parlatılabilir mi?",
+          "a": "Evet. Matlaşan mermer yüzeyler silim ve cila ile yeniden parlatılabilir. Taşın içine işlemiş lekeler ve sararma ise her zaman tamamen çıkmayabilir; mezarı gördükten sonra ne kadar düzelebileceğini söyleriz."
+        }
+      ],
+      "photosTitle": "Önce ve sonra: yenilediğimiz mezarlar"
+    },
+    "temizlik": {
+      "meta": {
+        "title": "Mezar Temizliği ve Bakımı: Mermer ve Granit | Uğur Mermer",
+        "description": "Kararan, yosun tutan ve lekelenen mezarların temizliği; mermer silim ve parlatma, yazı tazeleme. Mezarı kendiniz temizlerken dikkat edilecekler."
+      },
+      "crumb": "Mezar temizliği",
+      "title": "Mezar temizliği ve bakımı",
+      "lead": "Kararan, yosun tutan ve lekelenen mezarları taşa uygun yöntemlerle temizliyoruz. Mermer ve granit mezarlarda yüzey temizliği, gerektiğinde silim ve parlatma ile yazı tazeleme yapıyoruz.",
+      "sections": [
+        {
+          "id": "neden",
+          "h": "Mezarlar neden kirlenir ve kararır?",
+          "p": "Açık havadaki taş; yağmur, toz, yosun, ağaç reçinesi ve kuş pisliği nedeniyle zamanla kararır. Ağaç altındaki ve gölgede kalan mezarlarda yosun daha hızlı oluşur. Beyaz mermerde kararma ve sararma daha belirgin görünür; granit kiri daha az tutar."
+        },
+        {
+          "id": "neler",
+          "h": "Mezar temizliğinde neler yapılır?",
+          "ul": [
+            "Taş yüzeyinin suyla ve taşa uygun temizlik maddeleriyle temizlenmesi",
+            "Yosun, leke ve kireç izlerinin giderilmesi",
+            "Derzlerdeki kir ve otların temizlenmesi",
+            "Toprak bölümünün düzeltilmesi",
+            "Gerekirse mermer yüzeyin silinip parlatılması",
+            "Solan yazıların yeniden boyanması"
+          ]
+        },
+        {
+          "id": "siklik",
+          "h": "Mezar temizliği ne sıklıkla yapılmalı?",
+          "p": "Çoğu mezar için yılda bir ya da iki temizlik yeterlidir. Ağaç altındaki mezarlar ve beyaz mermer mezarlar daha sık temizlik isteyebilir. Bayram ve özel günlerden önce yoğunluk olduğu için temizliği önceden planlamanızı öneririz."
+        },
+        {
+          "id": "dikkat",
+          "h": "Mezarı kendiniz temizlerken nelere dikkat etmelisiniz?",
+          "ul": [
+            "Mermerde tuz ruhu, kireç çözücü ve çamaşır suyu gibi asitli ya da sert kimyasallar kullanmayın; taşın yüzeyini aşındırır ve leke bırakabilir.",
+            "Tel fırça ve sert ovma süngeri yerine yumuşak fırça kullanın.",
+            "Temizlikten sonra taşı bol suyla durulayın.",
+            "Yaldızlı yazıların üzerini sert ovmayın; yaldız dökülebilir."
+          ]
+        },
+        {
+          "id": "uzaktan",
+          "h": "Uzakta yaşıyorsanız",
+          "p": "Başka bir şehirde ya da yurt dışında yaşıyorsanız mezarın yerini (mezarlık, ada ve parsel) ve varsa fotoğrafını WhatsApp'tan gönderin. Temizlik ve bakım işini telefon ve WhatsApp üzerinden konuşarak planlayabiliriz."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Granit mezar temizliği mermerden farklı mı?",
+          "a": "Evet. Granit daha sert ve kiri daha az tutan bir taş olduğu için daha kolay temizlenir. Mermer daha hassastır; asitli maddelerle temizlenmemelidir."
+        },
+        {
+          "q": "Sararmış mermer eski rengine döner mi?",
+          "a": "Yüzeydeki kir ve lekeler çoğu zaman temizlik ve silimle çıkar. Taşın içine işlemiş sararma ise tamamen geçmeyebilir. Mezarın fotoğrafını gönderirseniz ne kadar düzelebileceğini söyleriz."
+        },
+        {
+          "q": "Temizlikle birlikte yazılar da yenilenebilir mi?",
+          "a": "Evet. Solan ya da dökülen yaldızlı yazılar temizlikten sonra yeniden boyanabilir."
+        }
+      ],
+      "photosTitle": "Önce ve sonra: temizlik ve yenileme"
+    },
+    "lahit": {
+      "meta": {
+        "title": "Mezar İçi Lahit Yapımı: Tek ve Çift Katlı Lahit | Uğur Mermer",
+        "description": "Mezar içi lahit nedir, ne zaman yapılır? Tek ve çift katlı lahit farkı, izin ve süreç hakkında bilgi. Uğur Mermer, Karacaahmet, Üsküdar: 0542 695 21 50."
+      },
+      "crumb": "Lahit yapımı",
+      "title": "Mezar içi lahit yapımı",
+      "lead": "Lahit, mezarın içine yapılan ve cenazenin konulduğu kapalı bölümdür. Toprağın cenazenin üzerine doğrudan çökmesini önler ve mezarın uzun süre düzgün kalmasına yardımcı olur.",
+      "sections": [
+        {
+          "id": "nedir",
+          "h": "Lahit nedir?",
+          "p": "Lahit; kenarları örülen, üstü kapaklarla kapatılan bir mezar bölümüdür. Toprak altında kalır, dışarıdan görünmez. Lahdin üzerine mezarın taş kısmı (çerçeve, baş taşı, kapak ya da çiçeklik) yapılır.",
+          "figure": "vault",
+          "figcaption": "Kesit çizimi: mezarın taş kısmı üstte, lahit toprak altında."
+        },
+        {
+          "id": "ne-zaman",
+          "h": "Lahit ne zaman yapılır?",
+          "ul": [
+            "Toprağın çökmesini ve mezarın zamanla bozulmasını önlemek istendiğinde",
+            "Aynı mezar yerine ileride başka bir aile üyesinin defnedilmesi düşünüldüğünde (çift katlı lahit)"
+          ],
+          "after": "Lahit en kolay, mezar yeri boşken ya da defin sırasında yapılır. Defin yapılmış bir mezara sonradan lahit yapılması her zaman mümkün olmayabilir. Aile mezarı planlıyorsanız lahdi baştan düşünmenizi öneririz."
+        },
+        {
+          "id": "tek-cift",
+          "h": "Tek katlı ve çift katlı lahit arasındaki fark nedir?",
+          "p": "**Tek katlı lahit** bir cenaze içindir. **Çift katlı lahitte** iki bölüm üst üste yapılır ve bölümler birbirinden kapak ve toprak tabakasıyla ayrılır. Böylece aynı mezar yerine farklı zamanlarda iki aile üyesi defnedilebilir. İstanbul'da tek ve çift katlı lahit mezarlar İBB tarifesinde ayrı kalemler olarak yer alır."
+        },
+        {
+          "id": "izin",
+          "h": "Lahit için izin gerekir mi?",
+          "p": "Evet. Lahit mezarın yapısının bir parçası olduğu için mezarlık müdürlüğünün iznine bağlıdır; katlı lahitler için belediye ayrıca ücret alır. Başvuruyu mezar yeri kullanma belgesinin sahibi yapar. Gereken belgeler [sık sorulan sorular](@faq#hangi-belgeler) sayfasında."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Lahit dışarıdan görünür mü?",
+          "a": "Hayır. Lahit toprak altında kalır; üzerine mezarın taş kısmı yapılır."
+        },
+        {
+          "q": "Lahit hangi malzemeden yapılır?",
+          "a": "Lahdin kenarları genellikle beton ya da briketle örülür, üstü beton veya taş kapaklarla kapatılır. Mezarın görünen taş kısmı mermer ya da granitten yapılır."
+        },
+        {
+          "q": "Lahdin ölçüsü nasıl belirlenir?",
+          "a": "Lahdin ölçüsü mezar yerinin büyüklüğüne ve kaç katlı yapılacağına göre belirlenir; mezarlığın kurallarına uygun olmalıdır."
+        }
+      ]
+    },
+    "cesme": {
+      "meta": {
+        "title": "Hayrat Çeşme Yapımı: Mermer ve Granit Çeşme | Uğur Mermer",
+        "description": "Mermer ve granit hayrat çeşme yapımı: kitabeli, sade ya da süslemeli modeller. Yer izni, kitabe metni ve su bağlantısı hakkında bilmeniz gerekenler."
+      },
+      "crumb": "Hayrat çeşme yapımı",
+      "title": "Hayrat çeşme ve mezar çeşmesi yapımı",
+      "lead": "Hayrat çeşme, bir kişinin adına yaptırılan ve herkesin kullanımına açık olan çeşmedir. Uğur Mermer, mermer ve granitten sade ya da süslemeli hayrat çeşmeler yapıyor.",
+      "sections": [
+        {
+          "id": "nedir",
+          "h": "Hayrat çeşme nedir?",
+          "p": "“Hayrat”, hayır amacıyla yaptırılan eser demektir. Hayrat çeşmeler genellikle vefat eden bir yakının adına; mezarlık, cami avlusu, köy meydanı ya da yol kenarı gibi yerlere yaptırılır. Çeşmenin kitabesine kimin adına yaptırıldığı yazılır."
+        },
+        {
+          "id": "modeller",
+          "h": "Hangi modeller yapılır?",
+          "ul": [
+            "**Mermer çeşme:** Beyaz mermerden; kemerli, sütunlu ya da oymalı modeller.",
+            "**Granit çeşme:** Siyah ya da gri granitten; sade ve dayanıklı.",
+            "**Karma çeşme:** Mermer gövde ve granit kitabe gibi iki taşın birlikte kullanıldığı modeller."
+          ]
+        },
+        {
+          "id": "kitabe",
+          "h": "Çeşmenin kitabesine ne yazılır?",
+          "p": "Kitabede genellikle çeşmenin kimin adına yaptırıldığı ve “Ruhuna Fatiha” gibi bir dua yer alır. Örneğin: “Merhum … hayratıdır. Ruhuna Fatiha.” İstenirse ayet, tarih ve hat yazısı da eklenebilir."
+        },
+        {
+          "id": "dikkat",
+          "h": "Çeşme yaptırmadan önce nelere dikkat edilmeli?",
+          "ul": [
+            "**Yer izni:** Çeşmenin konulacağı yerin yönetiminden (mezarlık müdürlüğü, belediye, cami derneği gibi) izin alınmalıdır.",
+            "**Su bağlantısı:** Çeşmeye suyun nereden geleceği ve atık suyun nereye gideceği önceden planlanmalıdır.",
+            "**Ölçü:** Çeşmenin büyüklüğü, konulacağı yere göre belirlenir."
+          ]
+        },
+        {
+          "id": "mezarlik",
+          "h": "Mezarlığa çeşme yaptırılabilir mi?",
+          "p": "Evet, ancak mezarlıklara yapılacak çeşmeler için mezarlık müdürlüğünün izni gerekir. İzin alındıktan sonra çeşmeyi mermer ya da granitten yapıp yerine kuruyoruz."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Galerideki çeşme modellerinden birini yaptırabilir miyim?",
+          "a": "Evet. [Galerinin Çeşmeler bölümündeki](@gallery#fountain) modellerin numarasını WhatsApp'tan yazın; yerin ölçüsüne göre aynısını ya da benzerini yapabiliriz."
+        },
+        {
+          "q": "Hayrat çeşme kimin adına yaptırılabilir?",
+          "a": "Vefat etmiş bir yakınınızın adına yaptırılabileceği gibi, hayattaki bir kişi ya da aile adına da yaptırılabilir. Kitabeye yazılacak metni siz belirlersiniz."
+        }
+      ],
+      "photosTitle": "Yaptığımız hayrat çeşmelerden örnekler"
+    }
+  },
+  "gallery": {
+    "title": "Mezar modelleri ve tamamlanan işler",
+    "lead": "Mermer ve granit mezar, mezar taşı ve hayrat çeşme örneklerimizi inceleyin. Beğendiğiniz modeli, fotoğrafın üzerindeki numarayla WhatsApp'tan sorabilirsiniz.",
+    "about": [
+      "Galeride {n} fotoğraf var: mermer, granit ve karma mezarlar, mezar taşları, hayrat çeşmeler ve önce-sonra yenileme örnekleri. Her fotoğrafın bir model numarası var; beğendiğiniz modeli bu numarayla sorabilirsiniz.",
+      "Modeller ve seçenekler hakkında bilgi için [komple mezar yapımı](@svc-komple-mezar), [mezar taşı yapımı](@svc-mezar-tasi) ve [hayrat çeşme yapımı](@svc-cesme) sayfalarına bakabilirsiniz."
+    ],
+    "filterLabel": "Fotoğrafları süz",
+    "filters": {
+      "all": "Tümü",
+      "grave": "Mezarlar",
+      "headstone": "Mezar taşları",
+      "renovation": "Yenileme",
+      "fountain": "Çeşmeler"
+    },
+    "loadMore": "Daha fazla göster",
+    "shown": "{shown} / {total} fotoğraf",
+    "model": "Model {id}",
+    "open": "Büyüt: {caption}, model {id}",
+    "lightbox": {
+      "label": "Fotoğraf görüntüleyici",
+      "close": "Kapat",
+      "prev": "Önceki fotoğraf",
+      "next": "Sonraki fotoğraf",
+      "ask": "Bu modeli WhatsApp'tan sorun",
+      "askText": "Merhaba, web sitenizdeki galeride model {id} ile ilgili bilgi almak istiyorum.",
+      "counter": "{i} / {n}"
+    }
+  },
+  "captions": {
+    "grave": {
+      "marble": "Mermer mezar",
+      "granite": "Granit mezar",
+      "mixed": "Mermer ve granit mezar"
+    },
+    "headstone": {
+      "marble": "Mermer mezar taşı",
+      "granite": "Granit mezar taşı",
+      "mixed": "Mezar taşları"
+    },
+    "fountain": {
+      "marble": "Mermer hayrat çeşme",
+      "granite": "Granit hayrat çeşme",
+      "mixed": "Mermer ve granit hayrat çeşme"
+    },
+    "renovation": {
+      "marble": "Mezar yenileme: önce ve sonra",
+      "granite": "Mezar yenileme: önce ve sonra",
+      "mixed": "Mezar yenileme: önce ve sonra"
+    }
+  },
+  "contact": {
+    "title": "İletişim ve yol tarifi: Karacaahmet, Üsküdar",
+    "lead": "Bilgi almak, fiyat sormak ya da işyerimize gelmek için aşağıdaki yollardan birini seçin.",
+    "phone": {
+      "label": "Telefon",
+      "action": "Hemen arayın"
+    },
+    "whatsapp": {
+      "label": "WhatsApp",
+      "action": "Mesaj gönderin"
+    },
+    "composer": {
+      "title": "WhatsApp mesajınızı hazırlayın",
+      "text": "Bilgileri doldurun; mesajınız WhatsApp'ta hazır olarak açılır. Siz göndermeden hiçbir şey iletilmez.",
+      "name": "Adınız",
+      "optional": "isteğe bağlı",
+      "topic": "Konu",
+      "topicOther": "Diğer",
+      "cemetery": "Mezarlık",
+      "cemeteryPlaceholder": "Örn. Karacaahmet Mezarlığı",
+      "message": "Mesajınız",
+      "messagePlaceholder": "Ölçü, model, yazı ya da mezarın durumu hakkında kısaca bilgi verin.",
+      "submit": "WhatsApp'ta aç",
+      "greeting": "Merhaba,",
+      "nameLine": "Ben {name}.",
+      "topicLine": "{topic} hakkında bilgi almak istiyorum.",
+      "cemeteryLine": "Mezarlık: {cemetery}"
+    },
+    "map": {
+      "title": "Konum",
+      "text": "Karacaahmet'te, Nuhkuyusu Caddesi üzerindeyiz. Karacaahmet Mezarlığı'nda mezar yaptırma süreci için [Karacaahmet'te mezar yapımı](@karacaahmet) sayfasına bakabilirsiniz.",
+      "load": "Haritayı göster",
+      "note": "Harita Google Haritalar'dan yüklenir.",
+      "frameTitle": "Uğur Mermer'in konumu, Google Haritalar"
+    }
+  },
+  "footer": {
+    "tagline": "1969'dan beri mezar yapımı, mezar taşı ve mermer işleri.",
+    "pages": "Sayfalar",
+    "services": "Hizmetler",
+    "contact": "İletişim",
+    "languages": "Diller",
+    "rights": "Tüm hakları saklıdır."
+  },
+  "notFound": {
+    "title": "Bu sayfa bulunamadı",
+    "text": "Aradığınız sayfa taşınmış ya da kaldırılmış olabilir.",
+    "home": "Ana sayfaya dönün",
+    "gallery": "Galeriyi görün",
+    "contact": "Bize ulaşın"
+  }
+}

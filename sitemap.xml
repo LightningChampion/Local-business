@@ -1,19 +1,1021 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mermerugur.com.tr/</loc>
-    <priority>1.0</priority>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/"/>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/41-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/7-982.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/122-464.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/52-1006.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/75-657.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/en/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ar/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/de/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ru/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/zh/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/"/>
   </url>
   <url>
     <loc>https://mermerugur.com.tr/gallery.html</loc>
-    <priority>0.8</priority>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/gallery.html"/>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/41-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/7-982.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/106-983.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/75-657.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/122-464.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/47-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/38-536.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/5-1042.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/69-900.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/11-486.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/86-604.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/3-1035.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/19-971.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/124-485.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/81-639.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/97-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/1-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/119-980.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/94-1028.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/8-644.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/21-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/125-588.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/77-678.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/55-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/4-900.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/6-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/9-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/10-626.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/12-806.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/14-545.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/15-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/16-827.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/17-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/18-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/20-632.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/22-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/23-489.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/24-614.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/26-482.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/27-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/29-936.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/30-574.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/32-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/33-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/34-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/35-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/36-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/37-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/39-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/40-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/42-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/43-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/44-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/45-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/46-803.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/48-1053.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/49-694.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/50-858.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/51-1014.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/52-1006.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/53-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/54-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/56-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/57-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/58-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/59-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/60-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/61-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/62-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/63-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/64-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/65-1076.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/66-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/67-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/68-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/70-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/71-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/72-428.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/73-833.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/74-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/76-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/78-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/79-874.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/80-549.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/82-553.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/83-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/84-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/87-404.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/88-765.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/89-697.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/90-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/91-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/92-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/95-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/96-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/98-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/99-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/100-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/101-574.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/102-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/103-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/104-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/105-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/107-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/108-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/109-765.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/110-574.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/111-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/112-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/113-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/114-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/115-765.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/116-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/117-1039.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/118-573.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/121-383.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/123-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/126-574.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/127-574.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/128-574.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/129-574.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/en/gallery.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/gallery.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ar/gallery.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/gallery.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/de/gallery.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/gallery.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ru/gallery.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/gallery.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/zh/gallery.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/gallery.html"/>
   </url>
   <url>
     <loc>https://mermerugur.com.tr/services.html</loc>
-    <priority>0.8</priority>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/services.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/services.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/services.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/services.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/en/services.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/services.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/services.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/services.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/services.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ar/services.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/services.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/services.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/services.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/services.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/de/services.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/services.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/services.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/services.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/services.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ru/services.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/services.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/services.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/services.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/services.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/zh/services.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/services.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/services.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/services.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/services.html"/>
   </url>
   <url>
     <loc>https://mermerugur.com.tr/contact.html</loc>
-    <priority>0.8</priority>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/contact.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/en/contact.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/contact.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ar/contact.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/contact.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/de/contact.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/contact.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ru/contact.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/contact.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/zh/contact.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/contact.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/sss.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/sss.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/sss.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/en/faq.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/sss.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/sss.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ar/faq.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/sss.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/sss.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/de/faq.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/sss.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/sss.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ru/faq.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/sss.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/sss.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/zh/faq.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/sss.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/sss.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/mezar-fiyatlari.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/mezar-fiyatlari.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/grave-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/grave-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabkosten.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/grave-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/grave-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/mezar-fiyatlari.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/en/grave-prices.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/mezar-fiyatlari.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/grave-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/grave-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabkosten.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/grave-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/grave-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/mezar-fiyatlari.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ar/grave-prices.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/mezar-fiyatlari.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/grave-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/grave-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabkosten.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/grave-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/grave-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/mezar-fiyatlari.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/de/grabkosten.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/mezar-fiyatlari.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/grave-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/grave-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabkosten.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/grave-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/grave-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/mezar-fiyatlari.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ru/grave-prices.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/mezar-fiyatlari.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/grave-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/grave-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabkosten.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/grave-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/grave-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/mezar-fiyatlari.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/zh/grave-prices.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/mezar-fiyatlari.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/grave-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/grave-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabkosten.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/grave-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/grave-prices.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/mezar-fiyatlari.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/karacaahmet-mezar-yapimi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/karacaahmet-mezar-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/karacaahmet-cemetery.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/karacaahmet-cemetery.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/karacaahmet-friedhof.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/karacaahmet-cemetery.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/karacaahmet-cemetery.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/karacaahmet-mezar-yapimi.html"/>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/41-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/7-982.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/106-983.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/75-657.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/19-971.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/122-464.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/en/karacaahmet-cemetery.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/karacaahmet-mezar-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/karacaahmet-cemetery.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/karacaahmet-cemetery.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/karacaahmet-friedhof.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/karacaahmet-cemetery.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/karacaahmet-cemetery.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/karacaahmet-mezar-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ar/karacaahmet-cemetery.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/karacaahmet-mezar-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/karacaahmet-cemetery.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/karacaahmet-cemetery.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/karacaahmet-friedhof.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/karacaahmet-cemetery.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/karacaahmet-cemetery.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/karacaahmet-mezar-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/de/karacaahmet-friedhof.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/karacaahmet-mezar-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/karacaahmet-cemetery.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/karacaahmet-cemetery.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/karacaahmet-friedhof.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/karacaahmet-cemetery.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/karacaahmet-cemetery.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/karacaahmet-mezar-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ru/karacaahmet-cemetery.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/karacaahmet-mezar-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/karacaahmet-cemetery.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/karacaahmet-cemetery.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/karacaahmet-friedhof.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/karacaahmet-cemetery.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/karacaahmet-cemetery.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/karacaahmet-mezar-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/zh/karacaahmet-cemetery.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/karacaahmet-mezar-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/karacaahmet-cemetery.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/karacaahmet-cemetery.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/karacaahmet-friedhof.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/karacaahmet-cemetery.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/karacaahmet-cemetery.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/karacaahmet-mezar-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/mezar-tasi-yapimi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/mezar-tasi-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/headstones.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/headstones.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabsteine.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/headstones.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/headstones.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/mezar-tasi-yapimi.html"/>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/55-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/87-404.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/88-765.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/115-765.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/74-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/59-720.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/en/headstones.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/mezar-tasi-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/headstones.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/headstones.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabsteine.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/headstones.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/headstones.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/mezar-tasi-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ar/headstones.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/mezar-tasi-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/headstones.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/headstones.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabsteine.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/headstones.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/headstones.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/mezar-tasi-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/de/grabsteine.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/mezar-tasi-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/headstones.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/headstones.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabsteine.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/headstones.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/headstones.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/mezar-tasi-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ru/headstones.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/mezar-tasi-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/headstones.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/headstones.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabsteine.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/headstones.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/headstones.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/mezar-tasi-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/zh/headstones.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/mezar-tasi-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/headstones.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/headstones.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabsteine.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/headstones.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/headstones.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/mezar-tasi-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/komple-mezar-yapimi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/komple-mezar-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/grave-construction.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/grave-construction.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabanlagen.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/grave-construction.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/grave-construction.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/komple-mezar-yapimi.html"/>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/47-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/41-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/106-983.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/19-971.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/75-657.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/82-553.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/123-720.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/en/grave-construction.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/komple-mezar-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/grave-construction.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/grave-construction.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabanlagen.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/grave-construction.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/grave-construction.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/komple-mezar-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ar/grave-construction.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/komple-mezar-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/grave-construction.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/grave-construction.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabanlagen.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/grave-construction.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/grave-construction.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/komple-mezar-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/de/grabanlagen.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/komple-mezar-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/grave-construction.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/grave-construction.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabanlagen.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/grave-construction.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/grave-construction.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/komple-mezar-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ru/grave-construction.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/komple-mezar-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/grave-construction.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/grave-construction.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabanlagen.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/grave-construction.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/grave-construction.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/komple-mezar-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/zh/grave-construction.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/komple-mezar-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/grave-construction.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/grave-construction.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabanlagen.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/grave-construction.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/grave-construction.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/komple-mezar-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/mezar-onarimi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/mezar-onarimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/grave-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/grave-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabreparatur.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/grave-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/grave-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/mezar-onarimi.html"/>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/8-644.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/49-694.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/50-858.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/51-1014.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/52-1006.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/5-1042.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/en/grave-repair.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/mezar-onarimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/grave-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/grave-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabreparatur.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/grave-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/grave-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/mezar-onarimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ar/grave-repair.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/mezar-onarimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/grave-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/grave-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabreparatur.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/grave-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/grave-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/mezar-onarimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/de/grabreparatur.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/mezar-onarimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/grave-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/grave-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabreparatur.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/grave-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/grave-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/mezar-onarimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ru/grave-repair.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/mezar-onarimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/grave-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/grave-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabreparatur.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/grave-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/grave-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/mezar-onarimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/zh/grave-repair.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/mezar-onarimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/grave-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/grave-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabreparatur.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/grave-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/grave-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/mezar-onarimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/mezar-temizligi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/mezar-temizligi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/grave-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/grave-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabreinigung.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/grave-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/grave-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/mezar-temizligi.html"/>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/5-1042.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/51-1014.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/49-694.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/en/grave-cleaning.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/mezar-temizligi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/grave-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/grave-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabreinigung.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/grave-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/grave-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/mezar-temizligi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ar/grave-cleaning.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/mezar-temizligi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/grave-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/grave-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabreinigung.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/grave-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/grave-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/mezar-temizligi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/de/grabreinigung.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/mezar-temizligi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/grave-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/grave-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabreinigung.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/grave-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/grave-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/mezar-temizligi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ru/grave-cleaning.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/mezar-temizligi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/grave-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/grave-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabreinigung.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/grave-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/grave-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/mezar-temizligi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/zh/grave-cleaning.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/mezar-temizligi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/grave-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/grave-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabreinigung.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/grave-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/grave-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/mezar-temizligi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/lahit-yapimi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/lahit-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/burial-vault.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/burial-vault.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabkammer.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/burial-vault.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/burial-vault.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/lahit-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/en/burial-vault.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/lahit-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/burial-vault.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/burial-vault.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabkammer.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/burial-vault.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/burial-vault.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/lahit-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ar/burial-vault.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/lahit-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/burial-vault.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/burial-vault.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabkammer.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/burial-vault.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/burial-vault.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/lahit-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/de/grabkammer.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/lahit-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/burial-vault.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/burial-vault.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabkammer.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/burial-vault.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/burial-vault.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/lahit-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ru/burial-vault.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/lahit-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/burial-vault.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/burial-vault.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabkammer.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/burial-vault.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/burial-vault.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/lahit-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/zh/burial-vault.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/lahit-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/burial-vault.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/burial-vault.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/grabkammer.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/burial-vault.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/burial-vault.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/lahit-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/hayrat-cesme-yapimi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/hayrat-cesme-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/memorial-fountain.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/memorial-fountain.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/gedenkbrunnen.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/memorial-fountain.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/memorial-fountain.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/hayrat-cesme-yapimi.html"/>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/10-626.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/122-464.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/124-485.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/125-588.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/24-614.webp</image:loc></image:image>
+    <image:image><image:loc>https://mermerugur.com.tr/assets/img/work/121-383.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/en/memorial-fountain.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/hayrat-cesme-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/memorial-fountain.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/memorial-fountain.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/gedenkbrunnen.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/memorial-fountain.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/memorial-fountain.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/hayrat-cesme-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ar/memorial-fountain.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/hayrat-cesme-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/memorial-fountain.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/memorial-fountain.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/gedenkbrunnen.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/memorial-fountain.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/memorial-fountain.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/hayrat-cesme-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/de/gedenkbrunnen.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/hayrat-cesme-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/memorial-fountain.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/memorial-fountain.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/gedenkbrunnen.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/memorial-fountain.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/memorial-fountain.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/hayrat-cesme-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/ru/memorial-fountain.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/hayrat-cesme-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/memorial-fountain.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/memorial-fountain.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/gedenkbrunnen.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/memorial-fountain.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/memorial-fountain.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/hayrat-cesme-yapimi.html"/>
+  </url>
+  <url>
+    <loc>https://mermerugur.com.tr/zh/memorial-fountain.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mermerugur.com.tr/hayrat-cesme-yapimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mermerugur.com.tr/en/memorial-fountain.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mermerugur.com.tr/ar/memorial-fountain.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mermerugur.com.tr/de/gedenkbrunnen.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mermerugur.com.tr/ru/memorial-fountain.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mermerugur.com.tr/zh/memorial-fountain.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/hayrat-cesme-yapimi.html"/>
   </url>
 </urlset>

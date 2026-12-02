@@ -1,0 +1,1139 @@
+{
+  "lang": "en",
+  "hreflang": "en",
+  "locale": "en_US",
+  "dir": "ltr",
+  "name": "English",
+  "code": "EN",
+  "brand": "Uğur Mermer",
+  "phone": "+90 542 695 21 50",
+  "waText": "Hello, I found you through your website and would like some information.",
+  "summary": "Uğur Mermer is a grave and marble works business founded in 1969 and based in Karacaahmet, Üsküdar, Istanbul. It makes headstones, complete graves, burial vaults (lahit) and memorial fountains in marble and granite, and maintains, repairs and cleans graves.",
+  "knowsAbout": [
+    "Grave construction",
+    "Headstones",
+    "Marble graves",
+    "Granite graves",
+    "Family graves",
+    "Grave repair",
+    "Grave cleaning",
+    "Burial vaults",
+    "Charity fountains",
+    "Karacaahmet Cemetery"
+  ],
+  "llms": {
+    "area": "Cemeteries in Istanbul; most often Karacaahmet Cemetery and Üsküdar, where the business is based"
+  },
+  "meta": {
+    "home": {
+      "title": "Grave Construction & Headstones in Istanbul | Uğur Mermer",
+      "description": "Since 1969: marble and granite headstones, complete graves, burial vaults, grave maintenance, repair and cleaning. Based in Karacaahmet, Üsküdar, Istanbul."
+    },
+    "gallery": {
+      "title": "Grave Designs and Completed Work | Gallery | Uğur Mermer",
+      "description": "Marble and granite graves, headstones, memorial fountains and grave restorations by Uğur Mermer, Istanbul. Ask about any design by its number on WhatsApp."
+    },
+    "services": {
+      "title": "Headstones, Graves, Burial Vaults & Repair | Uğur Mermer",
+      "description": "Headstones, complete graves, burial vaults (lahit), grave maintenance, repair and cleaning, and memorial fountains in marble and granite, across Istanbul."
+    },
+    "contact": {
+      "title": "Contact & Directions | Uğur Mermer, Karacaahmet, Istanbul",
+      "description": "Uğur Mermer: +90 542 695 21 50. Zeynep Kamil, Nuhkuyusu Caddesi No:25, Üsküdar, Istanbul. Open daily 08:00–18:00. Message us on WhatsApp or get directions."
+    },
+    "notFound": {
+      "title": "Page not found | Uğur Mermer",
+      "description": "The page you are looking for may have moved or been removed."
+    },
+    "ogAlt": "Uğur Mermer – grave construction and marble work since 1969, Karacaahmet, Istanbul"
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "mainNav": "Main menu",
+    "menu": "Menu",
+    "chooseLanguage": "Choose language",
+    "homeLabel": "Uğur Mermer – Home",
+    "breadcrumb": "You are here",
+    "call": "Call",
+    "whatsapp": "WhatsApp",
+    "writeWhatsapp": "Message us on WhatsApp",
+    "whatsappFloat": "Message us on WhatsApp",
+    "directions": "Get directions",
+    "openMaps": "Show on map",
+    "quickContact": "Quick contact",
+    "updated": "Last updated:",
+    "detailsFor": "More about {service}",
+    "related": "Other services and guides",
+    "photos": "Examples of this work",
+    "photosText": "These photos show our own work. Tap a photo to open it large in the gallery.",
+    "allPhotos": "See the full gallery",
+    "questions": "Common questions",
+    "onThisPage": "On this page"
+  },
+  "nav": {
+    "home": "Home",
+    "gallery": "Gallery",
+    "services": "Services",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "facts": {
+    "hours": "Open daily 08:00–18:00",
+    "place": "Karacaahmet, Üsküdar",
+    "stone": "Marble and granite"
+  },
+  "address": {
+    "label": "Address",
+    "lines": [
+      "Karacaahmet, Zeynep Kamil",
+      "Nuhkuyusu Caddesi No:25",
+      "Üsküdar, Istanbul"
+    ]
+  },
+  "hours": {
+    "label": "Opening hours",
+    "value": "Every day 08:00–18:00",
+    "open": "Open now",
+    "closed": "Closed now",
+    "closesAt": "closes at 18:00",
+    "opensAt": "opens at 08:00",
+    "opensTomorrow": "opens tomorrow at 08:00",
+    "sep": ", "
+  },
+  "home": {
+    "hero": {
+      "kicker": "Grave and marble work since 1969",
+      "title": "Quality, Reliable Service in Grave Construction, Maintenance, Repair and Marble Work",
+      "lead": [
+        "Based in Karacaahmet, our business provides headstones, complete grave construction, burial vaults, marble work, and grave maintenance, repair and cleaning, with quality craftsmanship and meticulous attention to detail.",
+        "In every project we put durability, aesthetics and care first, delivering long-lasting, flawless work worthy of the memory of your loved ones."
+      ],
+      "imageAlt": "A white marble grave among trees"
+    },
+    "work": {
+      "title": "Examples of our work",
+      "text": "Marble and granite graves, headstones, memorial fountains and old graves we have restored.",
+      "more": "See the full gallery",
+      "count": "{n} photos"
+    },
+    "services": {
+      "title": "Our services",
+      "text": "From building a new grave to repairing an old one. Each service has its own page explaining the process and the options.",
+      "more": "All services"
+    },
+    "about": {
+      "title": "About Uğur Mermer",
+      "paragraphs": [
+        "Uğur Mermer has been making graves and working with marble since 1969. We are based in Karacaahmet, Üsküdar, at Nuhkuyusu Caddesi No:25, open every day from 08:00 to 18:00, and we work in cemeteries across Istanbul.",
+        "We make headstones, complete graves, burial vaults and memorial fountains, and we repair and clean graves. We work with marble and granite, and also build graves that combine the two.",
+        "Before any work starts, we agree on the design, size, stone and inscription with you, and the price is based on those choices. Our [grave prices](@prices) page explains how the price is worked out."
+      ],
+      "points": [
+        {
+          "title": "Clear information",
+          "text": "We explain the design, stone, process and price before any work starts."
+        },
+        {
+          "title": "Easy to reach",
+          "text": "Visit us in Karacaahmet, or reach us by phone or WhatsApp."
+        },
+        {
+          "title": "Clean handover",
+          "text": "After installation, the area around the grave is cleaned before handover."
+        }
+      ],
+      "imageAlt": "White marble headstone with Arabic calligraphy"
+    },
+    "process": {
+      "title": "How it works",
+      "steps": [
+        {
+          "title": "Get in touch",
+          "text": "Call or message us on WhatsApp. Tell us the cemetery and what you need, and send a photo of the grave if you have one."
+        },
+        {
+          "title": "Design, stone and price",
+          "text": "Using our examples, we choose the design, size and stone together. The price is based on these choices."
+        },
+        {
+          "title": "Inscription and permit",
+          "text": "You approve the text to be engraved. We tell you which documents are needed for the construction permit from the cemetery directorate."
+        },
+        {
+          "title": "Construction and handover",
+          "text": "Once the stonework is finished, the grave is installed on site and handed over with the area cleaned."
+        }
+      ]
+    }
+  },
+  "contactBand": {
+    "title": "Get in touch for information",
+    "text": "Call or message us on WhatsApp with any questions about prices, designs or the process.",
+    "phoneLabel": "Phone",
+    "waLabel": "WhatsApp",
+    "waAction": "Send a message"
+  },
+  "serviceList": [
+    {
+      "id": "mezar-tasi",
+      "title": "Headstones",
+      "short": "Marble or granite headstones with names, dates, prayers, calligraphy and photos.",
+      "text": "We make headstones in marble or granite, in the size and design you choose. Besides names, dates and prayers, calligraphy, symbols and photos can be added to the stone.",
+      "points": [
+        "Made to size and design",
+        "Names, dates, prayers and calligraphy",
+        "Gilded lettering, symbols and photos"
+      ],
+      "imageAlt": "White marble headstone with engraved lettering"
+    },
+    {
+      "id": "komple-mezar",
+      "title": "Complete grave construction",
+      "short": "We build the whole grave in marble and granite: frame, headstone and top.",
+      "text": "We plan and build the frame, headstone and top of the grave together. Marble, granite or both can be used, in open (planted) and closed designs.",
+      "points": [
+        "Marble, granite or combined",
+        "Open, closed and half-closed designs",
+        "Single and family graves"
+      ],
+      "imageAlt": "Complete grave in white marble and black granite"
+    },
+    {
+      "id": "onarim",
+      "title": "Grave repair",
+      "short": "We repair graves that are broken, cracked, shifted or sunken.",
+      "text": "We replace broken and cracked pieces, reset stones that have shifted or sunk, and refresh faded lettering.",
+      "points": [
+        "Replacing broken and cracked pieces",
+        "Resetting shifted and sunken stones",
+        "Lettering renewal and surface cleaning"
+      ],
+      "imageAlt": "A restored grave, before and after"
+    },
+    {
+      "id": "temizlik",
+      "title": "Grave cleaning",
+      "short": "We clean darkened, mossy and stained graves with methods suited to the stone.",
+      "text": "We clean marble and granite graves that have darkened, gathered moss or become stained, and polish marble surfaces when needed.",
+      "points": [
+        "Stone surface cleaning",
+        "Removal of moss, stains and dirt",
+        "Grinding and polishing if needed"
+      ],
+      "imageAlt": "An arched headstone before and after cleaning"
+    },
+    {
+      "id": "lahit",
+      "title": "Burial vaults (lahit)",
+      "short": "We build single or double burial vaults inside the grave, sized to the plot.",
+      "text": "We build burial vaults (lahit) inside the grave, sized to the plot. For family graves, a double vault allows a second burial in the same plot in the future.",
+      "points": [
+        "Single and double vaults",
+        "Sized to the plot",
+        "Ready for the grave on top"
+      ],
+      "imageAlt": "Cross-section drawing showing the burial vault beneath the grave"
+    },
+    {
+      "id": "cesme",
+      "title": "Memorial fountains",
+      "short": "We build charity fountains in marble and granite, dedicated to a loved one.",
+      "text": "We build marble and granite charity fountains (hayrat) for cemeteries or other approved locations. The inscription panel states in whose name the fountain was built.",
+      "points": [
+        "Simple or ornate designs",
+        "Marble, granite or both",
+        "Inscription panel"
+      ],
+      "imageAlt": "White marble memorial fountain with a black granite inscription panel"
+    }
+  ],
+  "services": {
+    "title": "Grave construction, headstones, repair and cleaning",
+    "lead": "From our premises in Karacaahmet, Üsküdar, we work in cemeteries across Istanbul, using marble and granite for all our work. Each service has a detailed page covering the process, the options and common questions.",
+    "jump": "Services",
+    "beforeAfter": "Before and after",
+    "ask": "Ask about this service",
+    "askText": "Hello, I found you through your website. I would like information about: {service}.",
+    "materials": {
+      "title": "Marble or granite?",
+      "text": "Both stones are widely used for graves, and many graves combine the two.",
+      "items": [
+        {
+          "name": "Marble",
+          "text": "White and light tones give a classic look. Marble is softer than granite, so it suits lettering, carving and relief work. Outdoors it can lose its polish over time and needs regular cleaning."
+        },
+        {
+          "name": "Granite",
+          "text": "Harder and more durable than marble. It is less affected by rain and dirt and keeps its polish for longer. Black and grey are the most common colours for graves."
+        }
+      ]
+    }
+  },
+  "faqTeaser": {
+    "title": "Frequently asked questions",
+    "text": "Short answers to the most common questions about prices, permits, materials and the process.",
+    "more": "See all questions",
+    "ids": [
+      "fiyat-nasil-belirlenir",
+      "izin-gerekir-mi",
+      "mermer-mi-granit-mi",
+      "uzaktan"
+    ]
+  },
+  "faqPage": {
+    "meta": {
+      "title": "Grave Construction in Istanbul: FAQ | Uğur Mermer",
+      "description": "Prices, timing, permits and documents for building a grave in Istanbul, marble vs granite, headstone lettering, repairs and burial vaults: common questions answered."
+    },
+    "crumb": "Frequently asked questions",
+    "title": "Frequently asked questions about grave construction in Istanbul",
+    "lead": "Answers to the most common questions about prices, timing, permits, materials, lettering, maintenance, repairs and burial vaults. For anything else, call us or send a WhatsApp message.",
+    "jump": "Topics",
+    "groups": [
+      {
+        "id": "fiyat",
+        "title": "Prices",
+        "items": [
+          {
+            "id": "fiyat-nasil-belirlenir",
+            "q": "How is the price of a grave determined?",
+            "a": [
+              "Four things determine the price: **the type of stone** (marble, granite or both), **the size and design of the grave**, **lettering and decoration** (gilding, calligraphy, photos) and **extra work** (a burial vault, removing an old grave).",
+              "Send us the name of the cemetery, a photo of the grave and the design you want on WhatsApp, and we will give you a price. Details are on the [grave prices](@prices) page."
+            ]
+          },
+          {
+            "id": "mermer-granit-fiyat",
+            "q": "Is a granite grave more expensive than a marble one?",
+            "a": "For the same size and design, a granite grave is usually more expensive than a marble one. Granite is a harder stone, so cutting, polishing and lettering take more work. For graves that combine both, the price depends on which parts are granite."
+          },
+          {
+            "id": "mezar-yeri-ucreti",
+            "q": "Is the cost of the burial plot included in the price?",
+            "a": "No. In Istanbul, burial plots and the plot usage certificate are handled by the Istanbul Metropolitan Municipality (İBB). Plots assigned by İBB for a standard burial are free; plots chosen by the family or bought in advance are charged according to İBB's tariff. A fee is also paid to the municipality for the construction permit. These costs are separate from the price of building the grave."
+          }
+        ]
+      },
+      {
+        "id": "sure",
+        "title": "Timing",
+        "items": [
+          {
+            "id": "kac-gunde",
+            "q": "How long does it take to build a grave?",
+            "a": "It depends on the stone, the design, the amount of lettering and when the construction permit is issued. Granite and decorated work take longer than plain marble. Once the design, stone and lettering are final, we give you a delivery date."
+          },
+          {
+            "id": "defin-sonrasi",
+            "q": "How soon after a burial can the grave be built?",
+            "a": "First, the plot usage certificate must be obtained and a construction permit issued by the cemetery directorate. After a recent burial, the soil also needs time to settle; how long depends on the ground and the season. We check the grave and tell you when work can start."
+          }
+        ]
+      },
+      {
+        "id": "izin",
+        "title": "Permits and documents",
+        "items": [
+          {
+            "id": "izin-gerekir-mi",
+            "q": "Do you need a permit to build a grave in Istanbul?",
+            "a": "Yes. In cemeteries run by İBB, a **grave construction permit** (mezar inşaat ruhsatı) must be obtained from the cemetery directorate responsible for the grave. Building without a permit is not allowed. Whether repair or renovation work needs a permit depends on the job; we clarify this before starting."
+          },
+          {
+            "id": "hangi-belgeler",
+            "q": "Which documents are needed for the construction permit?",
+            "a": [
+              "Usually: the **plot usage certificate** (mezar yeri kullanma belgesi, often called the “grave deed”), the **contract** with the stonemason who will build the grave, and the applicant's **ID**.",
+              "The application is made to the cemetery directorate responsible for the grave, and a permit fee is paid. The permit stays with the stonemason during the work. The list of documents can change, so we recommend confirming with the directorate before applying."
+            ]
+          },
+          {
+            "id": "mezar-tapusu",
+            "q": "What is the plot usage certificate (“grave deed”) and where do you get it?",
+            "a": "The plot usage certificate shows who has the right to use a burial plot. It is not a title deed, and plots cannot be bought or sold between individuals. In Istanbul it is issued by the directorates of İBB's Department of Cemeteries. The application is usually made by the deceased's immediate family."
+          },
+          {
+            "id": "olculer",
+            "q": "Can a grave be any size?",
+            "a": "No. The size of the grave depends on the size of the plot and the cemetery's rules; it must not extend onto neighbouring graves or paths. Family graves and multi-level burial vaults require permission from the cemetery directorate. We measure on site and plan the design accordingly."
+          }
+        ]
+      },
+      {
+        "id": "malzeme",
+        "title": "Materials and design",
+        "items": [
+          {
+            "id": "mermer-mi-granit-mi",
+            "q": "Which is more durable, marble or granite?",
+            "a": [
+              "Granite is more durable. It is harder than marble, so it resists scratches, is less affected by rain and cleaning products, and keeps its polish for longer.",
+              "Marble is a softer stone; outdoors it can lose its polish and turn yellowish over time, but with regular cleaning it lasts for many years. Many graves use both: a white marble body with granite edges and headstone, for example."
+            ]
+          },
+          {
+            "id": "renkler",
+            "q": "Which stones and colours are available?",
+            "a": "We mostly use white marble, black granite and grey granite. Graves that combine white marble with black granite are also common. You can send us the number of any design you like from the [gallery](@gallery)."
+          },
+          {
+            "id": "aile-mezari",
+            "q": "Do you build family graves?",
+            "a": "Yes. On family graves, several names can be engraved on one headstone or on separate stones, and a multi-level burial vault can be built inside. The size depends on the plot and the cemetery's rules. You can see family graves in the [gallery](@gallery)."
+          }
+        ]
+      },
+      {
+        "id": "yazi",
+        "title": "Lettering and decoration",
+        "items": [
+          {
+            "id": "neler-yazilir",
+            "q": "What can be written on a headstone?",
+            "a": "Usually the full name, the dates of birth and death and a short prayer such as “Ruhuna Fatiha” (a Fatiha for his or her soul). Verses, Arabic calligraphy, a family name, symbols and a photo can also be added. The layout is agreed with you before engraving."
+          },
+          {
+            "id": "yaldiz",
+            "q": "How is the lettering done, and does the gilding fade?",
+            "a": "Letters are engraved into the stone or carved in relief, and can be painted with gilding (gold colour). Outdoors, gilding can fade or flake over the years. Faded lettering can be repainted; you can contact us for this too."
+          },
+          {
+            "id": "fotograf",
+            "q": "Can a photo be added to a headstone?",
+            "a": "Yes, a photo can be added to the headstone. The sharpness of the photo matters most. Send us the photo on WhatsApp and we will tell you whether it is suitable."
+          }
+        ]
+      },
+      {
+        "id": "bakim",
+        "title": "Maintenance, repair and cleaning",
+        "items": [
+          {
+            "id": "mezar-bakimi",
+            "q": "What does grave maintenance include?",
+            "a": "Grave maintenance covers cleaning the stone, removing moss, stains and limescale, clearing dirt and weeds from the joints and tidying the soil area. If needed, marble surfaces are ground and polished and faded lettering is repainted; broken, cracked or sunken parts are repaired. See [grave cleaning and maintenance](@svc-temizlik) and [grave repair](@svc-onarim)."
+          },
+          {
+            "id": "eski-mezar-onarim",
+            "q": "Can an old grave that has sunk or cracked be repaired?",
+            "a": "In most cases, yes. Broken or cracked pieces are replaced, shifted or sunken stones are lifted and reset, joints are filled and the surface is cleaned. If the damage is extensive, rebuilding may be the better option. Send us a photo of the grave and we will tell you which suits it. See [grave repair](@svc-onarim)."
+          },
+          {
+            "id": "temizlik-sikligi",
+            "q": "How often should a grave be cleaned?",
+            "a": "For most graves, cleaning once or twice a year is enough; graves under trees and white marble graves get dirty faster. Acidic cleaners such as hydrochloric acid (tuz ruhu) should not be used on marble because they etch the surface. See [grave cleaning](@svc-temizlik)."
+          }
+        ]
+      },
+      {
+        "id": "lahit-cesme",
+        "title": "Burial vaults and fountains",
+        "items": [
+          {
+            "id": "lahit-nedir",
+            "q": "What is a burial vault (lahit) and what is it for?",
+            "a": "A burial vault is a closed chamber built inside the grave, in which the deceased is placed; its sides are built up and it is covered with slabs. It stops soil from falling directly onto the body and helps the grave stay level. In Istanbul, single and double vaults can be built; a double vault allows a second family member to be buried in the same plot in the future. See [burial vaults](@svc-lahit)."
+          },
+          {
+            "id": "hayrat-cesme",
+            "q": "Can we have a charity fountain (hayrat çeşme) built?",
+            "a": "Yes. We build charity fountains in marble and granite; the inscription panel states in whose name the fountain was built. Permission is needed from whoever manages the location (for example the cemetery directorate, the municipality or a mosque association), and the water connection must be planned in advance. See [memorial fountains](@svc-cesme)."
+          }
+        ]
+      },
+      {
+        "id": "bolge",
+        "title": "Area, directions and arranging from abroad",
+        "items": [
+          {
+            "id": "hangi-mezarliklar",
+            "q": "Which cemeteries do you work in?",
+            "a": "We work in cemeteries across Istanbul. As we are based in Karacaahmet, we most often work in Karacaahmet Cemetery and other cemeteries in Üsküdar; for any other cemetery, just tell us its name. For Karacaahmet, see [building a grave in Karacaahmet](@karacaahmet)."
+          },
+          {
+            "id": "uzaktan",
+            "q": "I live abroad or in another city. Can I arrange the work remotely?",
+            "a": "Most of the communication can be done by phone and WhatsApp. Send us the location of the grave (cemetery, block and plot number) and a photo if you have one; we can agree on the design, stone and lettering in writing. The construction permit is issued in the name of the holder of the plot usage certificate; we will explain how to apply."
+          },
+          {
+            "id": "mezar-yeri-bulma",
+            "q": "I don't know where the grave is. How can I find it?",
+            "a": "The block and plot number of the grave are written on the plot usage certificate. If you don't have it, you can find out from the cemetery directorate using the deceased's details."
+          },
+          {
+            "id": "calisma-saatleri",
+            "q": "When are you open, and where are you?",
+            "a": "We are open every day from 08:00 to 18:00. Our address: Zeynep Kamil Mah., Nuhkuyusu Cad. No:25, Karacaahmet, Üsküdar / Istanbul. Call [+90 542 695 21 50](tel:+905426952150) or send a WhatsApp message before visiting. A map and directions are on the [contact page](@contact)."
+          }
+        ]
+      }
+    ]
+  },
+  "pricePage": {
+    "meta": {
+      "title": "How Much Does a Grave Cost in Istanbul? | Uğur Mermer",
+      "description": "What determines the price of a marble or granite grave: stone, size, design, lettering and burial vault. Official fees that are not included, and how to get a price."
+    },
+    "crumb": "Grave prices",
+    "title": "How are grave prices determined?",
+    "lead": "The price of building a grave depends on the type of stone, the size and design of the grave, and the lettering and decoration. Send us a photo of the grave and the design you want on WhatsApp, and we will give you a price.",
+    "sections": [
+      {
+        "id": "etkenler",
+        "h": "What affects the price of a grave",
+        "p": "The table below shows how each choice affects the price of a grave.",
+        "table": {
+          "caption": "Factors that affect the price of a grave",
+          "head": [
+            "Factor",
+            "Effect on the price"
+          ],
+          "rows": [
+            [
+              "Type of stone",
+              "For the same size, granite is usually more expensive than marble. For combined graves, the price depends on which parts are granite."
+            ],
+            [
+              "Stone thickness",
+              "Thicker stone costs more and lasts longer."
+            ],
+            [
+              "Size",
+              "The larger the grave, the more stone and work it needs. Family graves cost more than single graves."
+            ],
+            [
+              "Design",
+              "An open grave with a planting bed needs less stone than a closed grave. Carving, relief and columns increase the price."
+            ],
+            [
+              "Lettering and decoration",
+              "The length of the text, calligraphy, gilding, symbols and photos all affect the price."
+            ],
+            [
+              "Burial vault",
+              "A burial vault (lahit) inside the grave is priced separately; a double vault costs more than a single one."
+            ],
+            [
+              "Removing an old grave",
+              "If there is an old grave on the plot, removing and taking it away is extra work."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "resmi-ucretler",
+        "h": "Official fees not included in the price",
+        "p": [
+          "Burial plots and the plot usage certificate are handled by the Istanbul Metropolitan Municipality (İBB). Plots assigned by İBB for a standard burial are free; the fees for plots chosen by the family or bought in advance are set each year by the İBB Council.",
+          "A fee is also paid to the municipality for the grave construction permit. These costs are separate from the price of building the grave."
+        ]
+      },
+      {
+        "id": "mermer-granit",
+        "h": "Is a marble grave or a granite grave more affordable?",
+        "p": [
+          "For the same size and design, a marble grave is usually more affordable. Granite is harder, so it takes longer to work and costs more; in return it needs less care and keeps its look for longer.",
+          "To balance the budget, many families choose combined designs with a white marble body and a granite headstone and edges. The differences between the stones are explained in the [marble or granite](@faq#mermer-mi-granit-mi) question."
+        ]
+      },
+      {
+        "id": "fiyat-almak",
+        "h": "What should you send to get a price?",
+        "ol": [
+          "The name of the cemetery and the location of the grave (block and plot number)",
+          "A photo of the grave as it is now (if there is one)",
+          "The number of the design you like from the [gallery](@gallery), or a sample photo",
+          "The stone you prefer: marble, granite or both",
+          "The text to be engraved"
+        ],
+        "after": "You can send this information on [WhatsApp](https://wa.me/905426952150) or call [+90 542 695 21 50](tel:+905426952150). If needed, we take measurements at the grave to confirm the price."
+      },
+      {
+        "id": "sabit-liste",
+        "h": "Why is there no fixed price list?",
+        "p": "Every plot has its own size and ground, and families choose different designs, stones and inscriptions. Even the same design is priced differently depending on the stone and the lettering. That is why we price each grave according to the plot and your choices instead of using a general list."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do I need to visit your workshop to get a price?",
+        "a": "No. You can get a price by sending photos and details on WhatsApp. If you prefer, you can visit our workshop in Karacaahmet any day between 08:00 and 18:00."
+      },
+      {
+        "q": "Can I order just a headstone?",
+        "a": "Yes. If the rest of the grave is in good condition, you can replace only the headstone, which costs less than a complete grave. See [headstones](@svc-mezar-tasi) for details."
+      },
+      {
+        "q": "Is it cheaper to repair an old grave or to rebuild it?",
+        "a": "If most of the stones are sound, repair is cheaper. If most of the stones are broken or the ground has sunk badly, rebuilding may be the better choice. See [grave repair](@svc-onarim) for details."
+      }
+    ]
+  },
+  "karacaahmetPage": {
+    "meta": {
+      "title": "Building a Grave in Karacaahmet Cemetery | Uğur Mermer",
+      "description": "Permits, documents and steps for building a grave in Karacaahmet Cemetery, Üsküdar, Istanbul, and the 2026 plot fees. Uğur Mermer, Nuhkuyusu Cad. No:25."
+    },
+    "crumb": "Graves in Karacaahmet",
+    "title": "Building a grave in Karacaahmet Cemetery",
+    "lead": "Uğur Mermer has been building graves since 1969, and our workshop is in Karacaahmet, at Nuhkuyusu Caddesi No:25. This page summarises the permits, documents and steps needed to build a grave in Karacaahmet Cemetery.",
+    "sections": [
+      {
+        "id": "nerede",
+        "h": "Where is Karacaahmet Cemetery?",
+        "p": [
+          "Karacaahmet Cemetery is in the Üsküdar district, on the Asian side of Istanbul. It is one of the oldest and largest cemeteries in Istanbul, with a history of about 700 years. The cemetery belongs to the Istanbul Metropolitan Municipality (İBB) and is managed by İBB's Department of Cemeteries.",
+          "Uğur Mermer's workshop is close to the cemetery, at Nuhkuyusu Caddesi No:25 in the Zeynep Kamil neighbourhood."
+        ]
+      },
+      {
+        "id": "izin",
+        "h": "Which permits are needed to build a grave in Karacaahmet?",
+        "p": "Karacaahmet is an İBB cemetery, so building a grave there follows İBB rules. The process usually goes like this:",
+        "ol": [
+          "**Plot usage certificate:** shows who has the right to use the plot. If you do not have one, this is obtained first.",
+          "**Contract:** a written contract is made with the stonemason who will build the grave.",
+          "**Grave construction permit:** you apply to the cemetery directorate with the certificate, the contract and your ID, pay the fee and receive the permit.",
+          "**Construction:** the stonemason builds the grave and installs it on site with the permit."
+        ],
+        "after": "The list of documents and the fees can change, so we recommend confirming with the cemetery directorate before applying. More about the documents in the [frequently asked questions](@faq#izin)."
+      },
+      {
+        "id": "mezar-yeri-ucreti",
+        "h": "How much is a burial plot in Karacaahmet?",
+        "p": [
+          "Burial plot fees are set each year by the İBB Council. Plots assigned by İBB for a standard burial are free; plots chosen by the family or bought in advance are charged.",
+          "Karacaahmet is in the first group of cemeteries in İBB's tariff. In the 2026 tariff, the fee for an empty plot in this group was set at 334,896 Turkish lira. This fee is paid to İBB and is separate from the price of building the grave."
+        ]
+      },
+      {
+        "id": "isler",
+        "h": "What do we do in Karacaahmet?",
+        "ul": [
+          "[Headstones](@svc-mezar-tasi): marble and granite headstones, lettering, gilding and photos",
+          "[Complete graves](@svc-komple-mezar): marble, granite and combined; single and family graves",
+          "[Grave repair](@svc-onarim): repair of sunken, broken and shifted graves",
+          "[Grave cleaning](@svc-temizlik): cleaning of darkened and mossy graves",
+          "[Burial vaults](@svc-lahit): single and double vaults",
+          "[Memorial fountains](@svc-cesme): marble and granite fountains with inscriptions"
+        ]
+      },
+      {
+        "id": "ulasim",
+        "h": "How to reach Uğur Mermer",
+        "p": "Our address is Zeynep Kamil Mah., Nuhkuyusu Cad. No:25, Üsküdar / Istanbul. We are open every day from 08:00 to 18:00. Before visiting, you can call [+90 542 695 21 50](tel:+905426952150) or message us on [WhatsApp](https://wa.me/905426952150). A map and directions are on the [contact](@contact) page."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I have an old family grave in Karacaahmet renewed?",
+        "a": "Yes. If you or your family hold the plot usage certificate, the old grave can be repaired or rebuilt. Send us a photo of the grave and we will tell you which suits it."
+      },
+      {
+        "q": "How do I find where a grave is in Karacaahmet?",
+        "a": "The block and plot number of the grave are written on the plot usage certificate. If you don't have it, you can find out from the cemetery directorate using the deceased's details."
+      },
+      {
+        "q": "Can I get a price without visiting your workshop?",
+        "a": "Yes. Send us the location of the grave, a photo and the design you want on WhatsApp, and we will give you a price. How the price is worked out is explained on the [grave prices](@prices) page."
+      }
+    ],
+    "photosTitle": "Examples of our work"
+  },
+  "servicePages": {
+    "mezar-tasi": {
+      "meta": {
+        "title": "Marble & Granite Headstones in Istanbul | Uğur Mermer",
+        "description": "Marble and granite headstones and tombstones with names, dates, prayers, Arabic calligraphy, gilding and photos. Made by Uğur Mermer in Istanbul since 1969."
+      },
+      "crumb": "Headstones",
+      "title": "Headstones in marble and granite",
+      "lead": "Uğur Mermer has been making marble and granite headstones since 1969, from its base in Karacaahmet. Names, dates of birth and death, prayers, calligraphy, symbols and photos can be added to the stone; the layout is agreed with you before engraving.",
+      "sections": [
+        {
+          "id": "nedir",
+          "h": "What is a headstone?",
+          "p": "A headstone is the stone placed at the head of the grave, showing the details of the deceased; in Turkish it is also called “baş taşı” or “kitabe”. Some graves also have a smaller stone at the foot. A headstone can be made on its own or as part of a [complete grave](@svc-komple-mezar)."
+        },
+        {
+          "id": "tas",
+          "h": "Which stone are headstones made of?",
+          "p": "White marble and black or grey granite are the most common.",
+          "ul": [
+            "**White marble:** classic and bright. Suits carving and relief decoration. Outdoors it can lose its polish over time and needs regular cleaning.",
+            "**Black granite:** hard and durable, keeps its polish for a long time. Gilded lettering and photos stand out on the dark surface.",
+            "**Grey granite:** the durability of granite in a lighter colour; often combined with white marble."
+          ]
+        },
+        {
+          "id": "yazi",
+          "h": "What is written on a headstone?",
+          "p": "You decide the text. The most common details are:",
+          "ul": [
+            "Full name",
+            "Dates of birth and death (day, month and year, or the year only)",
+            "A short prayer such as “Ruhuna Fatiha” (a Fatiha for his or her soul)",
+            "Verses and prayers, in Arabic calligraphy if you wish",
+            "A family name or a short phrase such as “Our beloved mother”",
+            "Symbols, decoration and a photo"
+          ],
+          "after": "The typeface, size and line layout are agreed with you before engraving. To avoid spelling mistakes, we recommend sending the name, surname and dates in writing on WhatsApp."
+        },
+        {
+          "id": "isleme",
+          "h": "How is the lettering applied?",
+          "p": "Letters are engraved into the stone or carved in relief, and can be painted with gilding (gold colour). Black or gilded lettering is usual on white marble; on black granite, gilded or white lettering is preferred. Outdoors, gilding can fade over the years; faded lettering can be repainted."
+        },
+        {
+          "id": "surec",
+          "h": "How does ordering a headstone work?",
+          "ol": [
+            "Send us the name of the cemetery and a photo of the grave if there is one.",
+            "We choose the stone, design and size together, and we give you a price based on these choices.",
+            "You approve the text and its layout.",
+            "If required, a construction permit is obtained from the cemetery directorate; we tell you which documents are needed.",
+            "The stone is prepared and installed at the head of the grave."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can you replace an old headstone with a new one?",
+          "a": "Yes. Headstones that are broken, worn or no longer legible can be removed and replaced with a new stone. If the rest of the grave is in good condition, replacing only the headstone may be enough."
+        },
+        {
+          "q": "Can Arabic calligraphy be engraved on a headstone?",
+          "a": "Yes. Verses, prayers and names can be engraved in calligraphy. You can see marble headstones with calligraphy in the [gallery](@gallery)."
+        },
+        {
+          "q": "Can a spouse's name be added to a family headstone in advance?",
+          "a": "Yes, this is common on family graves. The name and year of birth are engraved and space is left for the second date, which is added later."
+        }
+      ]
+    },
+    "komple-mezar": {
+      "meta": {
+        "title": "Complete Grave Construction: Marble & Granite | Uğur Mermer",
+        "description": "Complete graves in marble, granite or both: base and frame, headstone, planting bed or cover slab, and burial vault. Ask on WhatsApp: +90 542 695 21 50."
+      },
+      "crumb": "Complete graves",
+      "title": "Complete grave construction: marble, granite and combined graves",
+      "lead": "A complete grave means the frame, headstone and top of the grave are planned and built together. Uğur Mermer has been building marble, granite and combined graves since 1969.",
+      "sections": [
+        {
+          "id": "parcalar",
+          "h": "What does a complete grave consist of?",
+          "ul": [
+            "**Base and frame:** the lower part that sits on the ground and the four sides of the grave.",
+            "**Headstone (kitabe):** the stone with the name, dates and prayer.",
+            "**Top:** either left open for soil and flowers (planting bed) or closed with a stone cover slab.",
+            "**Optional parts:** a footstone and a burial vault inside the grave."
+          ]
+        },
+        {
+          "id": "acik-kapali",
+          "h": "Open or closed grave?",
+          "p": "In an **open grave** the top is filled with soil, so flowers and plants can be grown. In a **closed grave** the top is covered with a stone slab; it needs no soil or weeding, so it is easier to look after. Half-closed designs combine the two."
+        },
+        {
+          "id": "karsilastirma",
+          "h": "How do marble, granite and combined graves differ?",
+          "table": {
+            "caption": "Marble, granite and combined graves compared",
+            "head": [
+              "",
+              "Marble grave",
+              "Granite grave",
+              "Combined (marble and granite)"
+            ],
+            "rows": [
+              [
+                "Appearance",
+                "White, bright, classic",
+                "Black or grey, polished",
+                "White body, dark edges and headstone"
+              ],
+              [
+                "Durability",
+                "Good; can lose its polish over time",
+                "Very good; keeps its polish for a long time",
+                "Granite parts are more durable"
+              ],
+              [
+                "Care",
+                "Needs regular cleaning",
+                "Needs little care",
+                "Marble parts need cleaning"
+              ],
+              [
+                "Price",
+                "Usually more affordable",
+                "Usually higher",
+                "Depends on which parts are granite"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "olcu",
+          "h": "How is the size of a grave decided?",
+          "p": "The size depends on the size of the plot and the cemetery's rules; the grave must not extend onto neighbouring graves or paths. We measure on site and plan the design accordingly. On family graves, several plots can be arranged within one frame; this needs permission from the cemetery directorate."
+        },
+        {
+          "id": "surec",
+          "h": "How does building a complete grave work?",
+          "ol": [
+            "Send us the name of the cemetery, the location of the grave and a photo if there is one.",
+            "Choose a design from the [gallery](@gallery) or our examples; we decide on the stone and size together.",
+            "We confirm the price and delivery date, and you approve the lettering.",
+            "A grave construction permit is obtained from the cemetery directorate with the plot usage certificate and the contract.",
+            "The stones are prepared, the grave is installed on site and handed over with the area cleaned."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I have exactly the same design as one in the gallery?",
+          "a": "Yes. Every photo in the gallery has a design number. Send us the number on WhatsApp; we can make the same or a similar design to fit the size of the plot."
+        },
+        {
+          "q": "Can flowers be planted on the grave?",
+          "a": "Yes. On open graves with a planting bed, the top is filled with soil and flowers can be planted. Half-closed designs also leave space for flowers."
+        },
+        {
+          "q": "How do you stop a grave from sinking over time?",
+          "a": "The stones must sit on firm ground. After a recent burial, we wait for the soil to settle and install the grave once the ground is prepared. A [burial vault](@svc-lahit) inside the grave also stops the soil from sinking."
+        }
+      ]
+    },
+    "onarim": {
+      "meta": {
+        "title": "Grave Repair & Restoration in Istanbul | Uğur Mermer",
+        "description": "Repair of sunken, broken or cracked graves: headstone replacement, resetting stones, lettering renewal and marble polishing. Send a photo of the grave for advice."
+      },
+      "crumb": "Grave repair",
+      "title": "Grave repair and restoration",
+      "lead": "We repair graves that have broken, cracked, shifted or sunk over time. Send us a photo of the grave on WhatsApp and we will tell you whether repair or rebuilding is the better option.",
+      "sections": [
+        {
+          "id": "hasarlar",
+          "h": "What kind of damage can be repaired?",
+          "ul": [
+            "Broken or cracked edge stones and cover slabs",
+            "A headstone that has shifted or leans forward",
+            "A frame that has sunk or opened up as the soil settled",
+            "Stones with open joints between them",
+            "Lettering that has faded, flaked off or become illegible",
+            "Stone surfaces that have darkened, stained or lost their polish"
+          ]
+        },
+        {
+          "id": "nasil",
+          "h": "How is a grave repaired?",
+          "p": "First we look at the grave and decide which stones can be reused. Sound stones are lifted and cleaned, the ground is levelled if necessary, and the stones are reset. Broken pieces are replaced with the same or a matching stone. Finally the joints are filled, the lettering is refreshed and the surface is cleaned, or ground and polished."
+        },
+        {
+          "id": "onarim-mi-yeniden-mi",
+          "h": "Repair or rebuild?",
+          "p": "If most of the stones are sound, repair is cheaper. If most of the stones are broken, the ground has sunk badly or the grave is completely worn out, rebuilding may be the better choice. We make this decision with you based on the condition of the grave."
+        },
+        {
+          "id": "izin",
+          "h": "Does a repair need a permit?",
+          "p": "It depends on the scope of the work. For jobs where the grave is taken apart and rebuilt, the cemetery directorate may require a permit. We tell you what is needed before starting."
+        },
+        {
+          "id": "ornekler",
+          "h": "Before and after examples",
+          "p": "You can see the before and after photos of graves we have repaired and restored in the [Restoration section of the gallery](@gallery#renovation)."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Why do graves sink?",
+          "a": "The most common reason is the soil settling after the burial. Rainwater seeping into the ground, tree roots and weak ground can also make the stones shift and sink."
+        },
+        {
+          "q": "Can just the headstone be replaced?",
+          "a": "Yes. If the rest of the grave is in good condition, only the headstone can be renewed. The new stone is chosen to match the other stones of the grave. See [headstones](@svc-mezar-tasi) for details."
+        },
+        {
+          "q": "Can a dull marble grave be polished again?",
+          "a": "Yes. Dull marble surfaces can be ground and polished to a shine again. Stains and yellowing that have soaked into the stone may not come out completely; we tell you how much can be improved once we have seen the grave."
+        }
+      ],
+      "photosTitle": "Before and after: graves we have restored"
+    },
+    "temizlik": {
+      "meta": {
+        "title": "Grave Cleaning & Maintenance: Marble and Granite | Uğur Mermer",
+        "description": "Cleaning of darkened, mossy and stained graves; marble polishing and lettering renewal. Plus what to avoid when you clean a grave yourself."
+      },
+      "crumb": "Grave cleaning",
+      "title": "Grave cleaning and maintenance",
+      "lead": "We clean darkened, mossy and stained graves with methods suited to the stone. On marble and granite graves we clean the surface, grind and polish it when needed, and refresh the lettering.",
+      "sections": [
+        {
+          "id": "neden",
+          "h": "Why do graves get dirty and dark?",
+          "p": "Stone outdoors darkens over time because of rain, dust, moss, tree sap and bird droppings. Moss grows faster on graves under trees and in the shade. Darkening and yellowing are more visible on white marble; granite holds less dirt."
+        },
+        {
+          "id": "neler",
+          "h": "What does grave cleaning include?",
+          "ul": [
+            "Cleaning the stone with water and cleaning products suited to the stone",
+            "Removing moss, stains and limescale",
+            "Clearing dirt and weeds from the joints",
+            "Tidying the soil area",
+            "Grinding and polishing marble surfaces if needed",
+            "Repainting faded lettering"
+          ]
+        },
+        {
+          "id": "siklik",
+          "h": "How often should a grave be cleaned?",
+          "p": "For most graves, cleaning once or twice a year is enough. Graves under trees and white marble graves may need more frequent cleaning. Demand is high before religious holidays and special days, so we recommend planning the cleaning in advance."
+        },
+        {
+          "id": "dikkat",
+          "h": "What to watch out for when cleaning a grave yourself",
+          "ul": [
+            "Do not use acidic or harsh chemicals such as hydrochloric acid (tuz ruhu), limescale remover or bleach on marble; they etch the surface and can leave stains.",
+            "Use a soft brush instead of a wire brush or an abrasive scourer.",
+            "Rinse the stone with plenty of water after cleaning.",
+            "Do not scrub gilded lettering hard; the gilding can come off."
+          ]
+        },
+        {
+          "id": "uzaktan",
+          "h": "If you live far away",
+          "p": "If you live in another city or abroad, send us the location of the grave (cemetery, block and plot number) and a photo if you have one on WhatsApp. We can plan the cleaning and maintenance by phone and WhatsApp."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is cleaning a granite grave different from marble?",
+          "a": "Yes. Granite is harder and holds less dirt, so it is easier to clean. Marble is more delicate and must not be cleaned with acidic products."
+        },
+        {
+          "q": "Can yellowed marble get its original colour back?",
+          "a": "Surface dirt and stains usually come off with cleaning and grinding. Yellowing that has soaked into the stone may not disappear completely. Send us a photo of the grave and we will tell you how much can be improved."
+        },
+        {
+          "q": "Can the lettering be renewed at the same time?",
+          "a": "Yes. Faded or flaking gilded lettering can be repainted after cleaning."
+        }
+      ],
+      "photosTitle": "Before and after: cleaning and restoration"
+    },
+    "lahit": {
+      "meta": {
+        "title": "Burial Vaults (Lahit): Single and Double | Uğur Mermer",
+        "description": "What is a burial vault (lahit) and when is it built? Single vs double vaults, permits and the process in Istanbul. Uğur Mermer, Karacaahmet: +90 542 695 21 50."
+      },
+      "crumb": "Burial vaults",
+      "title": "Burial vaults (lahit) inside the grave",
+      "lead": "A burial vault (lahit) is a closed chamber built inside the grave, in which the deceased is placed. It stops the soil from falling directly onto the body and helps the grave stay level for a long time.",
+      "sections": [
+        {
+          "id": "nedir",
+          "h": "What is a burial vault?",
+          "p": "A burial vault is a part of the grave whose sides are built up and which is covered with slabs. It stays underground and cannot be seen from outside. The stone part of the grave (frame, headstone, cover slab or planting bed) is built on top of it.",
+          "figure": "vault",
+          "figcaption": "Cross-section: the stone part of the grave on top, the burial vault underground."
+        },
+        {
+          "id": "ne-zaman",
+          "h": "When is a burial vault built?",
+          "ul": [
+            "To stop the soil from sinking and the grave from deteriorating over time",
+            "When another family member may be buried in the same plot in the future (double vault)"
+          ],
+          "after": "A burial vault is easiest to build while the plot is empty or at the time of burial. Adding one later to a grave that already has a burial is not always possible. If you are planning a family grave, we recommend thinking about the vault from the start."
+        },
+        {
+          "id": "tek-cift",
+          "h": "What is the difference between a single and a double vault?",
+          "p": "A **single vault** is for one burial. In a **double vault**, two chambers are built one above the other, separated by slabs and a layer of soil, so two family members can be buried in the same plot at different times. In Istanbul, single and double vault graves are separate items in İBB's tariff."
+        },
+        {
+          "id": "izin",
+          "h": "Does a burial vault need a permit?",
+          "p": "Yes. A burial vault is part of the structure of the grave, so it needs permission from the cemetery directorate, and the municipality charges an extra fee for multi-level vaults. The application is made by the holder of the plot usage certificate. The required documents are listed in the [frequently asked questions](@faq#hangi-belgeler)."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can the burial vault be seen from outside?",
+          "a": "No. The burial vault stays underground; the stone part of the grave is built on top of it."
+        },
+        {
+          "q": "What is a burial vault made of?",
+          "a": "The sides are usually built with concrete or concrete blocks and covered with concrete or stone slabs. The visible stone part of the grave is made of marble or granite."
+        },
+        {
+          "q": "How is the size of the vault decided?",
+          "a": "The size depends on the size of the plot and the number of levels; it must comply with the cemetery's rules."
+        }
+      ]
+    },
+    "cesme": {
+      "meta": {
+        "title": "Memorial Fountains (Hayrat Çeşme) in Marble | Uğur Mermer",
+        "description": "Marble and granite charity fountains (hayrat çeşme) with inscription panels, plain or ornate. What to know about site permission, inscription text and water supply."
+      },
+      "crumb": "Memorial fountains",
+      "title": "Memorial and charity fountains (hayrat çeşme)",
+      "lead": "A hayrat fountain is a fountain built in someone's name and open to everyone. Uğur Mermer builds plain and ornate charity fountains in marble and granite.",
+      "sections": [
+        {
+          "id": "nedir",
+          "h": "What is a hayrat fountain?",
+          "p": "“Hayrat” means a work built for charity. Hayrat fountains are usually built in the name of a deceased relative, in places such as cemeteries, mosque courtyards, village squares or by the roadside. The inscription panel states in whose name the fountain was built."
+        },
+        {
+          "id": "modeller",
+          "h": "Which designs are available?",
+          "ul": [
+            "**Marble fountain:** white marble, with arched, columned or carved designs.",
+            "**Granite fountain:** black or grey granite; plain and durable.",
+            "**Combined fountain:** designs that use both stones, such as a marble body with a granite inscription panel."
+          ]
+        },
+        {
+          "id": "kitabe",
+          "h": "What is written on the inscription panel?",
+          "p": "The panel usually states in whose name the fountain was built, with a prayer such as “Ruhuna Fatiha” (a Fatiha for his or her soul). For example: “This fountain is the charity (hayrat) of the late … Ruhuna Fatiha.” Verses, a date and calligraphy can also be added."
+        },
+        {
+          "id": "dikkat",
+          "h": "What to consider before building a fountain",
+          "ul": [
+            "**Site permission:** permission must be obtained from whoever manages the location (for example the cemetery directorate, the municipality or a mosque association).",
+            "**Water supply:** where the water will come from and where the waste water will go must be planned in advance.",
+            "**Size:** the size of the fountain is decided according to the place where it will stand."
+          ]
+        },
+        {
+          "id": "mezarlik",
+          "h": "Can a fountain be built in a cemetery?",
+          "p": "Yes, but fountains in cemeteries need permission from the cemetery directorate. Once permission is granted, we make the fountain in marble or granite and install it on site."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I have one of the fountain designs in the gallery built?",
+          "a": "Yes. Send us the number of a design from the [Fountains section of the gallery](@gallery#fountain) on WhatsApp; we can make the same or a similar one to fit the site."
+        },
+        {
+          "q": "In whose name can a hayrat fountain be built?",
+          "a": "It can be built in the name of a deceased relative, or in the name of a living person or a family. You decide the text of the inscription."
+        }
+      ],
+      "photosTitle": "Examples of fountains we have built"
+    }
+  },
+  "gallery": {
+    "title": "Grave designs and completed work",
+    "lead": "Browse our marble and granite graves, headstones and memorial fountains. You can ask about any design on WhatsApp using the number shown on the photo.",
+    "filterLabel": "Filter photos",
+    "filters": {
+      "all": "All",
+      "grave": "Graves",
+      "headstone": "Headstones",
+      "renovation": "Restoration",
+      "fountain": "Fountains"
+    },
+    "loadMore": "Show more",
+    "shown": "{shown} of {total} photos",
+    "model": "Design {id}",
+    "open": "Enlarge: {caption}, design {id}",
+    "lightbox": {
+      "label": "Photo viewer",
+      "close": "Close",
+      "prev": "Previous photo",
+      "next": "Next photo",
+      "ask": "Ask about this design on WhatsApp",
+      "askText": "Hello, I would like information about design {id} from the gallery on your website.",
+      "counter": "{i} / {n}"
+    },
+    "about": [
+      "The gallery has {n} photos: marble, granite and combined graves, headstones, memorial fountains and before-and-after restorations. Every photo has a design number, so you can ask about a design by its number.",
+      "For more about designs and options, see [complete graves](@svc-komple-mezar), [headstones](@svc-mezar-tasi) and [memorial fountains](@svc-cesme)."
+    ]
+  },
+  "captions": {
+    "grave": {
+      "marble": "Marble grave",
+      "granite": "Granite grave",
+      "mixed": "Marble and granite grave"
+    },
+    "headstone": {
+      "marble": "Marble headstone",
+      "granite": "Granite headstone",
+      "mixed": "Headstones"
+    },
+    "fountain": {
+      "marble": "Marble memorial fountain",
+      "granite": "Granite memorial fountain",
+      "mixed": "Marble and granite memorial fountain"
+    },
+    "renovation": {
+      "marble": "Grave restoration: before and after",
+      "granite": "Grave restoration: before and after",
+      "mixed": "Grave restoration: before and after"
+    }
+  },
+  "contact": {
+    "title": "Contact and directions",
+    "lead": "Choose one of the options below to ask for information, request a price or visit us.",
+    "phone": {
+      "label": "Phone",
+      "action": "Call now"
+    },
+    "whatsapp": {
+      "label": "WhatsApp",
+      "action": "Send a message"
+    },
+    "composer": {
+      "title": "Prepare your WhatsApp message",
+      "text": "Fill in the details and your message opens ready in WhatsApp. Nothing is sent until you press send.",
+      "name": "Your name",
+      "optional": "optional",
+      "topic": "Subject",
+      "topicOther": "Other",
+      "cemetery": "Cemetery",
+      "cemeteryPlaceholder": "e.g. Karacaahmet Cemetery",
+      "message": "Your message",
+      "messagePlaceholder": "Briefly describe the size, design, inscription or the condition of the grave.",
+      "submit": "Open in WhatsApp",
+      "greeting": "Hello,",
+      "nameLine": "My name is {name}.",
+      "topicLine": "I would like information about: {topic}.",
+      "cemeteryLine": "Cemetery: {cemetery}"
+    },
+    "map": {
+      "title": "Location",
+      "text": "We are in Karacaahmet, on Nuhkuyusu Caddesi. For the steps to build a grave in Karacaahmet Cemetery, see [building a grave in Karacaahmet](@karacaahmet).",
+      "load": "Show the map",
+      "note": "The map is loaded from Google Maps.",
+      "frameTitle": "Location of Uğur Mermer on Google Maps"
+    }
+  },
+  "footer": {
+    "tagline": "Grave construction, headstones and marble work since 1969.",
+    "pages": "Pages",
+    "services": "Services",
+    "contact": "Contact",
+    "languages": "Languages",
+    "rights": "All rights reserved."
+  },
+  "notFound": {
+    "title": "This page could not be found",
+    "text": "The page you are looking for may have moved or been removed.",
+    "home": "Back to the home page",
+    "gallery": "See the gallery",
+    "contact": "Contact us"
+  }
+}

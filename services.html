@@ -1,649 +1,194 @@
+<!doctype html>
 <!-- Website designed by Burak Efe & burakefecontact@gmail.com -->
-<!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" dir="ltr" data-lang="tr" class="no-js">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title id="pageTitle">Hizmetlerimiz | Uğur Mermer</title>
-  <meta id="pageDescription" name="description" content="Mezar taşı yapımı, mezar onarım, temizlik, lahit yapımı, komple mezar yapımı ve çeşme uygulamaları.">
-  <link rel="stylesheet" href="Styles.css">
-  <style>
-    .floating-whatsapp {
-      color: #fff;
-      transition: transform 0.18s ease, box-shadow 0.18s ease;
-    }
-
-    .floating-whatsapp:hover {
-      transform: translateY(-2px) scale(1.03);
-    }
-
-    .floating-whatsapp svg {
-      width: 30px;
-      height: 30px;
-      display: block;
-    }
-
-    .language-bar {
-      position: relative;
-      z-index: 20;
-      margin-top: 8px;
-      margin-bottom: 30px;
-    }
-
-    .language-switcher {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      padding: 8px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      backdrop-filter: blur(10px);
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
-      flex-wrap: wrap;
-    }
-
-    .lang-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      min-height: 44px;
-      padding: 10px 16px;
-      border: 0;
-      border-radius: 999px;
-      background: transparent;
-      color: #e9e9e9;
-      font-size: 15px;
-      font-weight: 700;
-      cursor: pointer;
-      white-space: nowrap;
-      transition: background 0.18s ease, color 0.18s ease, transform 0.18s ease;
-    }
-
-    .lang-btn:hover {
-      background: rgba(255, 255, 255, 0.08);
-      transform: translateY(-1px);
-    }
-
-    .lang-btn.active {
-      background: #ffffff;
-      color: #111;
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.16);
-    }
-
-    .lang-btn .flag {
-      font-size: 20px;
-      line-height: 1;
-    }
-
-    .lang-btn .label {
-      line-height: 1;
-    }
-
-    .services-grid ul {
-      margin: 0;
-      padding-left: 20px;
-      color: var(--muted);
-    }
-
-    .services-grid li {
-      margin-bottom: 8px;
-    }
-
-    html[dir="rtl"] body {
-      direction: rtl;
-    }
-
-    html[dir="rtl"] .nav-inner,
-    html[dir="rtl"] .actions,
-    html[dir="rtl"] .footer-inner,
-    html[dir="rtl"] .contact-actions {
-      direction: rtl;
-    }
-
-    html[dir="rtl"] .page-hero,
-    html[dir="rtl"] .service-card,
-    html[dir="rtl"] .cta-panel {
-      text-align: right;
-    }
-
-    html[dir="rtl"] .services-grid ul {
-      padding-left: 0;
-      padding-right: 20px;
-    }
-
-    @media (max-width: 1180px) {
-      .language-bar {
-        margin-top: 6px;
-      }
-
-      .language-switcher {
-        width: 100%;
-      }
-    }
-
-    @media (max-width: 760px) {
-      .floating-whatsapp svg {
-        width: 26px;
-        height: 26px;
-      }
-
-      .language-bar {
-        margin-top: 4px;
-        margin-bottom: 4px;
-      }
-
-      .language-switcher {
-        width: 100%;
-        padding: 10px;
-        border-radius: 22px;
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 10px;
-      }
-
-      .lang-btn {
-        width: 100%;
-        min-height: 42px;
-        padding: 8px 10px;
-        font-size: 14px;
-      }
-
-      .lang-btn .flag {
-        font-size: 18px;
-      }
-    }
-
-    @media (max-width: 480px) {
-      .language-switcher {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 8px;
-        padding: 8px;
-      }
-
-      .lang-btn {
-        min-height: 42px;
-        padding: 8px 6px;
-        font-size: 13px;
-        gap: 6px;
-      }
-
-      .lang-btn .flag {
-        font-size: 16px;
-      }
-
-      .lang-btn .label {
-        font-size: 13px;
-      }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-3imYuNHNSDod9TrwUpvunK9OG/bIr5WjaEI9XR3xXQ0='; style-src 'self'; img-src 'self' data:; font-src 'self'; frame-src https://www.google.com; connect-src 'self'; form-action https://wa.me https://api.whatsapp.com https://web.whatsapp.com; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<title>Mezar Taşı, Komple Mezar, Lahit ve Onarım | Uğur Mermer</title>
+<meta name="description" content="Mezar taşı yapımı, komple mezar, mezar içi lahit, mezar bakımı, onarımı ve temizliği, hayrat çeşme. Mermer ve granit; İstanbul'daki mezarlıklarda.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://mermerugur.com.tr/services.html">
+<link rel="alternate" hreflang="tr" data-lang="tr" href="https://mermerugur.com.tr/services.html">
+<link rel="alternate" hreflang="en" data-lang="en" href="https://mermerugur.com.tr/en/services.html">
+<link rel="alternate" hreflang="ar" data-lang="ar" href="https://mermerugur.com.tr/ar/services.html">
+<link rel="alternate" hreflang="de" data-lang="de" href="https://mermerugur.com.tr/de/services.html">
+<link rel="alternate" hreflang="ru" data-lang="ru" href="https://mermerugur.com.tr/ru/services.html">
+<link rel="alternate" hreflang="zh-Hans" data-lang="zh" href="https://mermerugur.com.tr/zh/services.html">
+<link rel="alternate" hreflang="x-default" href="https://mermerugur.com.tr/services.html">
+<meta name="theme-color" content="#17191b">
+<script>(function(d){var h=d.documentElement;h.className=h.className.replace('no-js','js');try{var s=localStorage.getItem('siteLanguage');if(h.getAttribute('data-lang')==='tr'&&s&&s!=='tr'){var r=d.referrer;if(!r||r.indexOf(location.origin)!==0){var l=d.querySelector('link[rel="alternate"][data-lang="'+s+'"]'),c=d.querySelector('link[rel="canonical"]');if(l&&c){var n=function(p){return p.replace(/(index)?\.html$/,'')},cp=n(new URL(c.href).pathname),cur=n(location.pathname);if(cur.slice(-cp.length)===cp){location.replace(cur.slice(0,cur.length-cp.length)+new URL(l.href).pathname+location.hash)}}}}}catch(e){}})(document);</script>
+<link rel="preload" href="assets/fonts/commissioner-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css?v=b57a3c6d0a">
+<script src="assets/js/site.js?v=281516128d" defer></script>
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Uğur Mermer">
+<meta property="og:title" content="Mezar Taşı, Komple Mezar, Lahit ve Onarım | Uğur Mermer">
+<meta property="og:description" content="Mezar taşı yapımı, komple mezar, mezar içi lahit, mezar bakımı, onarımı ve temizliği, hayrat çeşme. Mermer ve granit; İstanbul'daki mezarlıklarda.">
+<meta property="og:url" content="https://mermerugur.com.tr/services.html">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:image" content="https://mermerugur.com.tr/assets/img/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Uğur Mermer – 1969'dan beri mezar yapımı ve mermer işleri, Karacaahmet, İstanbul">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["LocalBusiness","Organization"],"@id":"https://mermerugur.com.tr/#business","name":"Uğur Mermer","description":"Uğur Mermer, 1969'dan beri mezar ve mermer işleri yapan bir işletmedir; merkezi İstanbul Üsküdar'da, Karacaahmet'tedir. Mezar taşı yapımı, komple mezar yapımı, mezar içi lahit, mezar bakımı, onarımı ve temizliği ile hayrat çeşme işlerini mermer ve granitle yapar.","slogan":"Mezar Yapımı, Bakımı, Onarımı ve Mermer İşlerinde Kaliteli ve Güvenilir Hizmet","url":"https://mermerugur.com.tr/","telephone":"+905426952150","image":["https://mermerugur.com.tr/assets/img/og-image.jpg","https://mermerugur.com.tr/assets/img/work/41-1080.webp","https://mermerugur.com.tr/assets/img/work/7-982.webp"],"logo":{"@type":"ImageObject","@id":"https://mermerugur.com.tr/#logo","url":"https://mermerugur.com.tr/assets/icons/icon-512.png","width":512,"height":512},"foundingDate":"1969","contactPoint":{"@type":"ContactPoint","telephone":"+905426952150","contactType":"customer service","url":"https://wa.me/905426952150"},"address":{"@type":"PostalAddress","streetAddress":"Zeynep Kamil Mah., Nuhkuyusu Cad. No:25","addressLocality":"Üsküdar","addressRegion":"İstanbul","postalCode":"34668","addressCountry":"TR"},"geo":{"@type":"GeoCoordinates","latitude":41.0132304,"longitude":29.0222005},"hasMap":"https://www.google.com/maps/place/U%C4%9Fur+Mermer/@41.0132344,29.0196256,17z/data=!3m1!4b1!4m6!3m5!1s0x14cab7a7f7967f29:0x558d44e6e1e3ac49!8m2!3d41.0132304!4d29.0222005!16s%2Fg%2F1ptxcj9y8","sameAs":["https://www.google.com/maps/place/U%C4%9Fur+Mermer/@41.0132344,29.0196256,17z/data=!3m1!4b1!4m6!3m5!1s0x14cab7a7f7967f29:0x558d44e6e1e3ac49!8m2!3d41.0132304!4d29.0222005!16s%2Fg%2F1ptxcj9y8"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"08:00","closes":"18:00"}],"areaServed":[{"@type":"City","name":"İstanbul"},{"@type":"AdministrativeArea","name":"Üsküdar"},{"@id":"https://mermerugur.com.tr/#karacaahmet"}],"knowsAbout":["Mezar yapımı","Mezar taşı","Mermer mezar","Granit mezar","Aile mezarı","Mezar onarımı","Mezar temizliği","Mezar içi lahit","Hayrat çeşme","Karacaahmet Mezarlığı"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Hizmetler","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mezar taşı yapımı","description":"Mermer ya da granitten; ad, tarih, dua, hat yazısı ve fotoğraflı mezar taşı.","url":"https://mermerugur.com.tr/mezar-tasi-yapimi.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Komple mezar yapımı","description":"Çerçevesi, baş taşı ve üst kısmıyla mezarın tamamını mermer ve granitten yapıyoruz.","url":"https://mermerugur.com.tr/komple-mezar-yapimi.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mezar onarımı","description":"Kırılan, çatlayan, kayan ya da çöken mezarları onarıp yeniliyoruz.","url":"https://mermerugur.com.tr/mezar-onarimi.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mezar temizliği","description":"Kararan, yosun tutan ve lekelenen mezarları taşa uygun yöntemlerle temizliyoruz.","url":"https://mermerugur.com.tr/mezar-temizligi.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mezar içi lahit yapımı","description":"Mezarın içine, ölçüsüne uygun tek ya da çift katlı lahit yapıyoruz.","url":"https://mermerugur.com.tr/lahit-yapimi.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Hayrat çeşme yapımı","description":"Bir yakınınız adına yaptırılan hayrat çeşmeleri mermer ve granitten yapıyoruz.","url":"https://mermerugur.com.tr/hayrat-cesme-yapimi.html"}}]}},{"@type":"Cemetery","@id":"https://mermerugur.com.tr/#karacaahmet","name":"Karacaahmet Mezarlığı","alternateName":"Karacaahmet Cemetery","address":{"@type":"PostalAddress","addressLocality":"Üsküdar","addressRegion":"İstanbul","addressCountry":"TR"},"sameAs":["https://tr.wikipedia.org/wiki/Karacaahmet_Mezarl%C4%B1%C4%9F%C4%B1","https://en.wikipedia.org/wiki/Karacaahmet_Cemetery"]},{"@type":"WebSite","@id":"https://mermerugur.com.tr/#website","url":"https://mermerugur.com.tr/","name":"Uğur Mermer","description":"1969'dan beri mezar yapımı, mezar taşı ve mermer işleri.","inLanguage":["tr","en","ar","de","ru","zh-Hans"],"publisher":{"@id":"https://mermerugur.com.tr/#business"}},{"@type":"CollectionPage","@id":"https://mermerugur.com.tr/services.html#webpage","url":"https://mermerugur.com.tr/services.html","name":"Mezar Taşı, Komple Mezar, Lahit ve Onarım | Uğur Mermer","description":"Mezar taşı yapımı, komple mezar, mezar içi lahit, mezar bakımı, onarımı ve temizliği, hayrat çeşme. Mermer ve granit; İstanbul'daki mezarlıklarda.","inLanguage":"tr","isPartOf":{"@id":"https://mermerugur.com.tr/#website"},"about":{"@id":"https://mermerugur.com.tr/#business"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://mermerugur.com.tr/assets/img/og-image.jpg","width":1200,"height":630},"dateModified":"2026-12-02","breadcrumb":{"@id":"https://mermerugur.com.tr/services.html#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://mermerugur.com.tr/services.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"https://mermerugur.com.tr/"},{"@type":"ListItem","position":2,"name":"Hizmetler","item":"https://mermerugur.com.tr/services.html"}]}]}</script>
 </head>
-<body>
-  <nav>
-    <div class="container nav-inner">
-      <a class="brand" href="index.html">UĞUR MERMER</a>
-      <ul>
-        <li><a href="index.html" data-i18n="nav_home">Anasayfa</a></li>
-        <li><a href="gallery.html" data-i18n="nav_gallery">Galeri</a></li>
-        <li><a href="services.html" class="active" data-i18n="nav_services">Hizmetlerimiz</a></li>
-        <li><a href="contact.html" data-i18n="nav_contact">İletişim</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <div class="language-bar">
-    <div class="container">
-      <div class="language-switcher" aria-label="Dil seçici">
-        <button type="button" class="lang-btn active" data-lang="tr" aria-label="Türkçe">
-          <span class="flag">🇹🇷</span><span class="label">Türkçe</span>
-        </button>
-        <button type="button" class="lang-btn" data-lang="en" aria-label="English">
-          <span class="flag">🇬🇧</span><span class="label">English</span>
-        </button>
-        <button type="button" class="lang-btn" data-lang="ar" aria-label="العربية">
-          <span class="flag">🇸🇦</span><span class="label">العربية</span>
-        </button>
-        <button type="button" class="lang-btn" data-lang="de" aria-label="Deutsch">
-          <span class="flag">🇩🇪</span><span class="label">Deutsch</span>
-        </button>
-        <button type="button" class="lang-btn" data-lang="ru" aria-label="Русский">
-          <span class="flag">🇷🇺</span><span class="label">Русский</span>
-        </button>
-        <button type="button" class="lang-btn" data-lang="zh" aria-label="简体中文">
-          <span class="flag">🇨🇳</span><span class="label">简体中文</span>
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <main class="container">
-    <section class="page-hero section-header center">
-      <h1 style="color: var(--accent);" data-i18n="hero_title">İhtiyaca uygun uygulamalar</h1>
-      <p class="lead" data-i18n="hero_text">Her çalışmada düzenli işçilik, dayanıklı malzeme ve özenli uygulama anlayışıyla çalışıyoruz.</p>
-    </section>
-
-    <section class="section services-grid">
-      <article class="service-card">
-        <h3 data-i18n="service_1_title">Mezar taşı yapımı</h3>
-        <p data-i18n="service_1_text">Mermer veya granit seçenekleriyle, yazı ve model tercihlerinize uygun mezar taşı üretimi yapılır.</p>
-        <ul>
-          <li data-i18n="service_1_li_1">Kişiye özel ölçü ve model seçenekleri</li>
-          <li data-i18n="service_1_li_2">Yazı ve yüzey uygulamaları</li>
-          <li data-i18n="service_1_li_3">Temiz ve düzenli montaj</li>
-        </ul>
-      </article>
-
-      <article class="service-card">
-        <h3 data-i18n="service_2_title">Mezar onarım</h3>
-        <p data-i18n="service_2_text">Hasar gören, çatlayan veya zamanla yıpranan bölümlerin düzenlenmesi ve yenilenmesi yapılır.</p>
-        <ul>
-          <li data-i18n="service_2_li_1">Kırık ve hasarlı kısımların onarımı</li>
-          <li data-i18n="service_2_li_2">Taş yüzey düzeltmeleri</li>
-          <li data-i18n="service_2_li_3">Genel görünüm yenilemesi</li>
-        </ul>
-      </article>
-
-      <article class="service-card">
-        <h3 data-i18n="service_3_title">Mezar temizliği</h3>
-        <p data-i18n="service_3_text">Zamanla kirlenen, matlaşan veya bakıma ihtiyaç duyan mezar alanlarının temizliği sağlanır.</p>
-        <ul>
-          <li data-i18n="service_3_li_1">Yüzey temizliği</li>
-          <li data-i18n="service_3_li_2">Daha düzenli görünüm</li>
-          <li data-i18n="service_3_li_3">Bakım odaklı uygulama</li>
-        </ul>
-      </article>
-
-      <article class="service-card">
-        <h3 data-i18n="service_4_title">Mezar içine lahit yapımı</h3>
-        <p data-i18n="service_4_text">İhtiyaca uygun şekilde mezar içine lahit uygulaması özenle hazırlanır ve uygulanır.</p>
-        <ul>
-          <li data-i18n="service_4_li_1">Uygun ölçülendirme</li>
-          <li data-i18n="service_4_li_2">Sağlam ve düzenli uygulama</li>
-          <li data-i18n="service_4_li_3">Uzun ömürlü kullanım hedefi</li>
-        </ul>
-      </article>
-
-      <article class="service-card">
-        <h3 data-i18n="service_5_title">Komple mezar yapımı</h3>
-        <p data-i18n="service_5_text">Baştan sona tasarlanan mezar yapım sürecinde tüm taş ve uygulama detayları birlikte planlanır.</p>
-        <ul>
-          <li data-i18n="service_5_li_1">Mermer ve granit çözümleri</li>
-          <li data-i18n="service_5_li_2">Bütünlüklü görünüm</li>
-          <li data-i18n="service_5_li_3">İsteğe uygun detaylandırma</li>
-        </ul>
-      </article>
-
-      <article class="service-card">
-        <h3 data-i18n="service_6_title">Çeşme</h3>
-        <p data-i18n="service_6_text">Mezar alanı veya uygun bölümler için estetik ve işlevsel çeşme uygulamaları yapılır.</p>
-        <ul>
-          <li data-i18n="service_6_li_1">Şık ve sade tasarım</li>
-          <li data-i18n="service_6_li_2">Taş ile uyumlu görünüm</li>
-          <li data-i18n="service_6_li_3">Özenli montaj</li>
-        </ul>
-      </article>
-    </section>
-
-    <section class="section">
-      <div class="cta-panel">
-        <div>
-          <span class="eyebrow" data-i18n="cta_eyebrow">Bilgi Alın</span>
-          <h2 data-i18n="cta_title">İhtiyacınıza uygun hizmet için bize ulaşın</h2>
-          <p data-i18n="cta_text">Yapım, bakım veya yenileme süreci hakkında hızlıca bilgi almak için telefon ya da WhatsApp üzerinden iletişime geçebilirsiniz.</p>
-        </div>
-        <div class="actions">
-          <a class="btn btn-whatsapp" href="https://wa.me/905426952150" target="_blank" rel="noopener" data-i18n="cta_btn_whatsapp">WhatsApp</a>
-          <a class="btn btn-secondary" href="tel:+905426952150" data-i18n="cta_btn_call">Ara</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container footer-inner">
-      <div data-i18n="footer_brand">Uğur Mermer</div>
-      <div data-i18n="footer_text">Mezar yapımı ve mermer işleri</div>
-    </div>
-  </footer>
-
-  <a class="floating-whatsapp" href="https://wa.me/905426952150" target="_blank" rel="noopener" aria-label="WhatsApp ile iletişim">
-    <svg viewBox="0 0 32 32" aria-hidden="true">
-      <path fill="currentColor" d="M19.11 17.23c-.27-.13-1.58-.78-1.82-.87-.24-.09-.42-.13-.6.13-.18.27-.69.87-.85 1.05-.16.18-.31.2-.58.07-.27-.13-1.12-.41-2.13-1.31-.79-.7-1.32-1.57-1.48-1.83-.16-.27-.02-.41.12-.54.12-.12.27-.31.4-.47.13-.16.18-.27.27-.45.09-.18.04-.34-.02-.47-.07-.13-.6-1.45-.82-1.98-.22-.53-.44-.46-.6-.47h-.51c-.18 0-.47.07-.71.34-.24.27-.93.91-.93 2.22 0 1.31.96 2.58 1.09 2.76.13.18 1.89 2.89 4.57 4.05.64.28 1.14.45 1.53.58.64.2 1.22.17 1.68.1.51-.08 1.58-.65 1.8-1.28.22-.63.22-1.16.16-1.28-.07-.11-.24-.18-.51-.31Z"/>
-      <path fill="currentColor" d="M16.03 3.2c-7 0-12.68 5.67-12.68 12.67 0 2.22.58 4.39 1.69 6.31L3.2 28.8l6.78-1.78a12.69 12.69 0 0 0 6.05 1.54h.01c7 0 12.68-5.67 12.68-12.67 0-3.39-1.32-6.57-3.72-8.96A12.58 12.58 0 0 0 16.03 3.2Zm0 23.2h-.01a10.5 10.5 0 0 1-5.35-1.47l-.38-.23-4.02 1.05 1.07-3.92-.25-.4a10.45 10.45 0 0 1-1.61-5.54c0-5.8 4.73-10.53 10.55-10.53 2.81 0 5.46 1.09 7.44 3.08a10.45 10.45 0 0 1 3.08 7.45c0 5.81-4.73 10.53-10.52 10.53Z"/>
-    </svg>
-  </a>
-
-  <script>
-    const translations = {
-      tr: {
-        pageTitle: "Hizmetlerimiz | Uğur Mermer",
-        pageDescription: "Mezar taşı yapımı, mezar onarım, temizlik, lahit yapımı, komple mezar yapımı ve çeşme uygulamaları.",
-        nav_home: "Anasayfa",
-        nav_gallery: "Galeri",
-        nav_services: "Hizmetlerimiz",
-        nav_contact: "İletişim",
-        hero_title: "İhtiyaca uygun uygulamalar",
-        hero_text: "Her çalışmada düzenli işçilik, dayanıklı malzeme ve özenli uygulama anlayışıyla çalışıyoruz.",
-        service_1_title: "Mezar taşı yapımı",
-        service_1_text: "Mermer veya granit seçenekleriyle, yazı ve model tercihlerinize uygun mezar taşı üretimi yapılır.",
-        service_1_li_1: "Kişiye özel ölçü ve model seçenekleri",
-        service_1_li_2: "Yazı ve yüzey uygulamaları",
-        service_1_li_3: "Temiz ve düzenli montaj",
-        service_2_title: "Mezar onarım",
-        service_2_text: "Hasar gören, çatlayan veya zamanla yıpranan bölümlerin düzenlenmesi ve yenilenmesi yapılır.",
-        service_2_li_1: "Kırık ve hasarlı kısımların onarımı",
-        service_2_li_2: "Taş yüzey düzeltmeleri",
-        service_2_li_3: "Genel görünüm yenilemesi",
-        service_3_title: "Mezar temizliği",
-        service_3_text: "Zamanla kirlenen, matlaşan veya bakıma ihtiyaç duyan mezar alanlarının temizliği sağlanır.",
-        service_3_li_1: "Yüzey temizliği",
-        service_3_li_2: "Daha düzenli görünüm",
-        service_3_li_3: "Bakım odaklı uygulama",
-        service_4_title: "Mezar içine lahit yapımı",
-        service_4_text: "İhtiyaca uygun şekilde mezar içine lahit uygulaması özenle hazırlanır ve uygulanır.",
-        service_4_li_1: "Uygun ölçülendirme",
-        service_4_li_2: "Sağlam ve düzenli uygulama",
-        service_4_li_3: "Uzun ömürlü kullanım hedefi",
-        service_5_title: "Komple mezar yapımı",
-        service_5_text: "Baştan sona tasarlanan mezar yapım sürecinde tüm taş ve uygulama detayları birlikte planlanır.",
-        service_5_li_1: "Mermer ve granit çözümleri",
-        service_5_li_2: "Bütünlüklü görünüm",
-        service_5_li_3: "İsteğe uygun detaylandırma",
-        service_6_title: "Çeşme",
-        service_6_text: "Mezar alanı veya uygun bölümler için estetik ve işlevsel çeşme uygulamaları yapılır.",
-        service_6_li_1: "Şık ve sade tasarım",
-        service_6_li_2: "Taş ile uyumlu görünüm",
-        service_6_li_3: "Özenli montaj",
-        cta_eyebrow: "Bilgi Alın",
-        cta_title: "İhtiyacınıza uygun hizmet için bize ulaşın",
-        cta_text: "Yapım, bakım veya yenileme süreci hakkında hızlıca bilgi almak için telefon ya da WhatsApp üzerinden iletişime geçebilirsiniz.",
-        cta_btn_whatsapp: "WhatsApp",
-        cta_btn_call: "Ara",
-        footer_brand: "Uğur Mermer",
-        footer_text: "Mezar yapımı ve mermer işleri"
-      },
-      en: {
-        pageTitle: "Services | Uğur Mermer",
-        pageDescription: "Gravestone production, grave repair, cleaning, inner sarcophagus construction, complete grave construction and fountain applications.",
-        nav_home: "Home",
-        nav_gallery: "Gallery",
-        nav_services: "Services",
-        nav_contact: "Contact",
-        hero_title: "Applications tailored to your needs",
-        hero_text: "In every project, we work with neat workmanship, durable materials and careful application.",
-        service_1_title: "Gravestone production",
-        service_1_text: "Gravestones are produced in marble or granite according to your preferred inscription and model.",
-        service_1_li_1: "Custom dimensions and model options",
-        service_1_li_2: "Inscription and surface applications",
-        service_1_li_3: "Clean and orderly installation",
-        service_2_title: "Grave repair",
-        service_2_text: "Damaged, cracked or worn parts are repaired, adjusted and renewed.",
-        service_2_li_1: "Repair of broken and damaged parts",
-        service_2_li_2: "Stone surface corrections",
-        service_2_li_3: "Overall appearance renewal",
-        service_3_title: "Grave cleaning",
-        service_3_text: "Grave areas that become dirty, dull or require maintenance over time are cleaned carefully.",
-        service_3_li_1: "Surface cleaning",
-        service_3_li_2: "More orderly appearance",
-        service_3_li_3: "Maintenance-focused application",
-        service_4_title: "Inner sarcophagus construction",
-        service_4_text: "Inner sarcophagus applications are prepared and installed carefully according to need.",
-        service_4_li_1: "Appropriate sizing",
-        service_4_li_2: "Strong and orderly application",
-        service_4_li_3: "Long-lasting usage goal",
-        service_5_title: "Complete grave construction",
-        service_5_text: "In the full grave construction process, all stone and application details are planned together from start to finish.",
-        service_5_li_1: "Marble and granite solutions",
-        service_5_li_2: "Integrated appearance",
-        service_5_li_3: "Custom detailing",
-        service_6_title: "Fountain",
-        service_6_text: "Aesthetic and functional fountain applications are built for grave areas or suitable sections.",
-        service_6_li_1: "Elegant and simple design",
-        service_6_li_2: "Stone-compatible appearance",
-        service_6_li_3: "Careful installation",
-        cta_eyebrow: "Get Information",
-        cta_title: "Contact us for the service that suits your needs",
-        cta_text: "You can quickly get information about construction, maintenance or renewal by phone or WhatsApp.",
-        cta_btn_whatsapp: "WhatsApp",
-        cta_btn_call: "Call",
-        footer_brand: "Uğur Mermer",
-        footer_text: "Grave construction and marble works"
-      },
-      ar: {
-        pageTitle: "خدماتنا | أوغور مرمر",
-        pageDescription: "صناعة شواهد القبور، ترميم القبور، التنظيف، بناء اللحد الداخلي، بناء القبر بالكامل وتطبيقات النوافير.",
-        nav_home: "الرئيسية",
-        nav_gallery: "المعرض",
-        nav_services: "خدماتنا",
-        nav_contact: "التواصل",
-        hero_title: "تطبيقات تناسب احتياجاتكم",
-        hero_text: "في كل عمل نعتمد على التنفيذ المنظم، والمواد المتينة، والتطبيق الدقيق.",
-        service_1_title: "صناعة شواهد القبور",
-        service_1_text: "يتم تصنيع شواهد القبور من الرخام أو الجرانيت وفقاً للكتابة والتصميم المطلوبين.",
-        service_1_li_1: "خيارات قياس وتصميم خاصة",
-        service_1_li_2: "الكتابة وتطبيقات الأسطح",
-        service_1_li_3: "تركيب نظيف ومنظم",
-        service_2_title: "ترميم القبور",
-        service_2_text: "يتم إصلاح وتجديد الأجزاء المتضررة أو المتشققة أو المتآكلة مع الوقت.",
-        service_2_li_1: "إصلاح الأجزاء المكسورة والمتضررة",
-        service_2_li_2: "تعديل أسطح الحجر",
-        service_2_li_3: "تجديد المظهر العام",
-        service_3_title: "تنظيف القبور",
-        service_3_text: "يتم تنظيف مناطق القبور التي تتسخ أو يبهت مظهرها أو تحتاج إلى صيانة مع الوقت.",
-        service_3_li_1: "تنظيف الأسطح",
-        service_3_li_2: "مظهر أكثر ترتيباً",
-        service_3_li_3: "تطبيق يركز على الصيانة",
-        service_4_title: "بناء اللحد الداخلي",
-        service_4_text: "يتم تجهيز وتنفيذ بناء اللحد الداخلي بعناية وفق الحاجة.",
-        service_4_li_1: "تحديد قياسات مناسبة",
-        service_4_li_2: "تنفيذ متين ومنظم",
-        service_4_li_3: "هدف استخدام طويل الأمد",
-        service_5_title: "بناء القبر بالكامل",
-        service_5_text: "في عملية بناء القبر بالكامل يتم التخطيط لجميع تفاصيل الحجر والتنفيذ من البداية إلى النهاية.",
-        service_5_li_1: "حلول الرخام والجرانيت",
-        service_5_li_2: "مظهر متكامل",
-        service_5_li_3: "تفاصيل حسب الطلب",
-        service_6_title: "نافورة",
-        service_6_text: "يتم تنفيذ تطبيقات نوافير جمالية وعملية في مناطق القبور أو الأقسام المناسبة.",
-        service_6_li_1: "تصميم أنيق وبسيط",
-        service_6_li_2: "مظهر متناسق مع الحجر",
-        service_6_li_3: "تركيب دقيق",
-        cta_eyebrow: "احصل على المعلومات",
-        cta_title: "تواصل معنا للحصول على الخدمة المناسبة لاحتياجك",
-        cta_text: "يمكنك الحصول بسرعة على معلومات حول البناء أو الصيانة أو التجديد عبر الهاتف أو واتساب.",
-        cta_btn_whatsapp: "واتساب",
-        cta_btn_call: "اتصال",
-        footer_brand: "أوغور مرمر",
-        footer_text: "بناء القبور وأعمال الرخام"
-      },
-      de: {
-        pageTitle: "Leistungen | Uğur Mermer",
-        pageDescription: "Grabsteinherstellung, Grabreparatur, Reinigung, Lahit-Bau im Grab, kompletter Grabbau und Brunnenanwendungen.",
-        nav_home: "Startseite",
-        nav_gallery: "Galerie",
-        nav_services: "Leistungen",
-        nav_contact: "Kontakt",
-        hero_title: "Anwendungen passend zu Ihrem Bedarf",
-        hero_text: "Bei jeder Arbeit setzen wir auf saubere Ausführung, langlebige Materialien und sorgfältige Anwendung.",
-        service_1_title: "Grabsteinherstellung",
-        service_1_text: "Grabsteine aus Marmor oder Granit werden passend zu Ihren Schrift- und Modellwünschen gefertigt.",
-        service_1_li_1: "Individuelle Maß- und Modelloptionen",
-        service_1_li_2: "Schrift- und Oberflächenanwendungen",
-        service_1_li_3: "Saubere und ordentliche Montage",
-        service_2_title: "Grabreparatur",
-        service_2_text: "Beschädigte, gerissene oder im Laufe der Zeit abgenutzte Teile werden gerichtet und erneuert.",
-        service_2_li_1: "Reparatur gebrochener und beschädigter Teile",
-        service_2_li_2: "Korrekturen an Steinoberflächen",
-        service_2_li_3: "Erneuerung des Gesamtbildes",
-        service_3_title: "Grabreinigung",
-        service_3_text: "Grabflächen, die mit der Zeit verschmutzen, matt werden oder Pflege benötigen, werden gereinigt.",
-        service_3_li_1: "Oberflächenreinigung",
-        service_3_li_2: "Ordentlicheres Erscheinungsbild",
-        service_3_li_3: "Pflegeorientierte Anwendung",
-        service_4_title: "Lahit-Bau im Grab",
-        service_4_text: "Lahit-Anwendungen im Grab werden bedarfsgerecht sorgfältig vorbereitet und umgesetzt.",
-        service_4_li_1: "Passende Maßplanung",
-        service_4_li_2: "Stabile und ordentliche Anwendung",
-        service_4_li_3: "Ziel einer langen Nutzungsdauer",
-        service_5_title: "Kompletter Grabbau",
-        service_5_text: "Beim kompletten Grabbau werden alle Stein- und Ausführungsdetails gemeinsam von Anfang bis Ende geplant.",
-        service_5_li_1: "Marmor- und Granitlösungen",
-        service_5_li_2: "Ganzheitliches Erscheinungsbild",
-        service_5_li_3: "Individuelle Detailgestaltung",
-        service_6_title: "Brunnen",
-        service_6_text: "Für Grabflächen oder geeignete Bereiche werden ästhetische und funktionale Brunnenanwendungen umgesetzt.",
-        service_6_li_1: "Elegantes und schlichtes Design",
-        service_6_li_2: "Zum Stein passendes Erscheinungsbild",
-        service_6_li_3: "Sorgfältige Montage",
-        cta_eyebrow: "Informationen erhalten",
-        cta_title: "Kontaktieren Sie uns für die passende Leistung",
-        cta_text: "Für schnelle Informationen zu Bau, Pflege oder Erneuerung erreichen Sie uns per Telefon oder WhatsApp.",
-        cta_btn_whatsapp: "WhatsApp",
-        cta_btn_call: "Anrufen",
-        footer_brand: "Uğur Mermer",
-        footer_text: "Grabbau und Marmorarbeiten"
-      },
-      ru: {
-        pageTitle: "Услуги | Uğur Mermer",
-        pageDescription: "Изготовление надгробий, ремонт могил, чистка, изготовление лахита внутри могилы, полное изготовление могилы и фонтаны.",
-        nav_home: "Главная",
-        nav_gallery: "Галерея",
-        nav_services: "Услуги",
-        nav_contact: "Контакты",
-        hero_title: "Решения под ваши потребности",
-        hero_text: "В каждой работе мы придерживаемся аккуратного исполнения, прочных материалов и внимательного подхода.",
-        service_1_title: "Изготовление надгробий",
-        service_1_text: "Изготавливаем надгробия из мрамора или гранита в соответствии с желаемой надписью и моделью.",
-        service_1_li_1: "Индивидуальные размеры и модели",
-        service_1_li_2: "Надписи и обработка поверхности",
-        service_1_li_3: "Чистый и аккуратный монтаж",
-        service_2_title: "Ремонт могилы",
-        service_2_text: "Поврежденные, треснувшие или изношенные со временем части восстанавливаются и обновляются.",
-        service_2_li_1: "Ремонт сломанных и поврежденных частей",
-        service_2_li_2: "Выравнивание каменной поверхности",
-        service_2_li_3: "Обновление общего вида",
-        service_3_title: "Чистка могилы",
-        service_3_text: "Очищаются участки могилы, которые со временем загрязнились, потускнели или требуют ухода.",
-        service_3_li_1: "Очистка поверхности",
-        service_3_li_2: "Более аккуратный вид",
-        service_3_li_3: "Уход-ориентированное выполнение",
-        service_4_title: "Изготовление лахита внутри могилы",
-        service_4_text: "Работы по устройству лахита внутри могилы подготавливаются и выполняются аккуратно по необходимости.",
-        service_4_li_1: "Подходящие размеры",
-        service_4_li_2: "Прочное и аккуратное исполнение",
-        service_4_li_3: "Ориентация на долговечность",
-        service_5_title: "Полное изготовление могилы",
-        service_5_text: "При полном изготовлении могилы все детали по камню и выполнению планируются вместе от начала до конца.",
-        service_5_li_1: "Решения из мрамора и гранита",
-        service_5_li_2: "Цельный внешний вид",
-        service_5_li_3: "Детализация по желанию",
-        service_6_title: "Фонтан",
-        service_6_text: "Для территории могилы или подходящих участков выполняются эстетичные и функциональные фонтаны.",
-        service_6_li_1: "Стильный и лаконичный дизайн",
-        service_6_li_2: "Гармония с камнем",
-        service_6_li_3: "Аккуратный монтаж",
-        cta_eyebrow: "Получить информацию",
-        cta_title: "Свяжитесь с нами за подходящей услугой",
-        cta_text: "Вы можете быстро получить информацию о строительстве, уходе или обновлении по телефону или через WhatsApp.",
-        cta_btn_whatsapp: "WhatsApp",
-        cta_btn_call: "Позвонить",
-        footer_brand: "Uğur Mermer",
-        footer_text: "Изготовление могил и мраморные работы"
-      },
-      zh: {
-        pageTitle: "我们的服务 | Uğur Mermer",
-        pageDescription: "墓碑制作、墓地修复、清洁、墓内石棺建造、整墓建造和喷泉应用。",
-        nav_home: "首页",
-        nav_gallery: "作品集",
-        nav_services: "我们的服务",
-        nav_contact: "联系我们",
-        hero_title: "符合需求的应用方案",
-        hero_text: "每一项工作中，我们都坚持整洁工艺、耐用材料和细致施工。",
-        service_1_title: "墓碑制作",
-        service_1_text: "可根据您需要的文字和款式，制作大理石或花岗岩墓碑。",
-        service_1_li_1: "个性化尺寸和款式选择",
-        service_1_li_2: "文字和表面处理",
-        service_1_li_3: "整洁规范安装",
-        service_2_title: "墓地修复",
-        service_2_text: "对受损、开裂或随时间磨损的部分进行修复和翻新。",
-        service_2_li_1: "破损部分修复",
-        service_2_li_2: "石材表面调整",
-        service_2_li_3: "整体外观翻新",
-        service_3_title: "墓地清洁",
-        service_3_text: "对随着时间变脏、失去光泽或需要维护的墓地区域进行清洁。",
-        service_3_li_1: "表面清洁",
-        service_3_li_2: "更整洁的外观",
-        service_3_li_3: "注重维护的施工",
-        service_4_title: "墓内石棺建造",
-        service_4_text: "根据需要，细致地准备并实施墓内石棺建造。",
-        service_4_li_1: "合适尺寸规划",
-        service_4_li_2: "牢固规范施工",
-        service_4_li_3: "追求长期使用",
-        service_5_title: "整墓建造",
-        service_5_text: "从头到尾统一规划整墓建造中的全部石材和施工细节。",
-        service_5_li_1: "大理石和花岗岩方案",
-        service_5_li_2: "整体协调外观",
-        service_5_li_3: "按需细节定制",
-        service_6_title: "喷泉",
-        service_6_text: "可在墓地区域或合适位置建设兼具美观与实用性的喷泉。",
-        service_6_li_1: "简洁美观设计",
-        service_6_li_2: "与石材协调一致",
-        service_6_li_3: "细致安装",
-        cta_eyebrow: "获取信息",
-        cta_title: "联系我们获取适合您需求的服务",
-        cta_text: "关于建造、维护或翻新流程，您可以通过电话或 WhatsApp 快速获取信息。",
-        cta_btn_whatsapp: "WhatsApp",
-        cta_btn_call: "拨打电话",
-        footer_brand: "Uğur Mermer",
-        footer_text: "墓碑建造与大理石工程"
-      }
-    };
-
-    const languageButtons = document.querySelectorAll('.lang-btn');
-    const pageTitle = document.getElementById('pageTitle');
-    const pageDescription = document.getElementById('pageDescription');
-
-    function setLanguage(lang) {
-      const dict = translations[lang] || translations.tr;
-
-      document.documentElement.lang = lang;
-      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
-
-      pageTitle.textContent = dict.pageTitle;
-      pageDescription.setAttribute('content', dict.pageDescription);
-
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const key = el.getAttribute('data-i18n');
-        if (dict[key]) el.textContent = dict[key];
-      });
-
-      languageButtons.forEach(btn => {
-        btn.classList.toggle('active', btn.dataset.lang === lang);
-      });
-
-      localStorage.setItem('siteLanguage', lang);
-      requestAnimationFrame(updateBodyOffset);
-    }
-
-    function updateBodyOffset() {
-      const nav = document.querySelector('nav');
-      if (!nav) return;
-      document.body.style.paddingTop = `${nav.offsetHeight + 6}px`;
-    }
-
-    const savedLanguage = localStorage.getItem('siteLanguage') || 'tr';
-    setLanguage(savedLanguage);
-
-    languageButtons.forEach(btn => {
-      btn.addEventListener('click', () => {
-        setLanguage(btn.dataset.lang);
-      });
-    });
-
-    window.addEventListener('load', updateBodyOffset);
-    window.addEventListener('resize', updateBodyOffset);
-  </script>
+<body class="page-services">
+<svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false"><symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.7 3.6h2.6l1.4 3.9-2 1.3a12.2 12.2 0 0 0 6.6 6.6l1.3-2 3.9 1.4v2.6a2 2 0 0 1-2.1 2A16.6 16.6 0 0 1 4.7 5.7a2 2 0 0 1 2-2.1z"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M12 7.4V12l3.1 2"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.2s-6.6-5.7-6.6-11.1a6.6 6.6 0 0 1 13.2 0c0 5.4-6.6 11.1-6.6 11.1z"/><circle cx="12" cy="10.1" r="2.3"/></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 4 20.5 8 12 12 3.5 8z"/><path d="M3.5 12 12 16l8.5-4"/><path d="M3.5 16 12 20l8.5-4"/></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M3.4 12h17.2"/><path d="M12 3.4c2.3 2.4 3.5 5.3 3.5 8.6s-1.2 6.2-3.5 8.6c-2.3-2.4-3.5-5.3-3.5-8.6S9.7 5.8 12 3.4z"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8.5h16"/><path d="M4 15.5h16"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11"/><path d="M17.5 6.5l-11 11"/></symbol><symbol id="i-chevL" viewBox="0 0 24 24"><path d="M14.5 5.5 8 12l6.5 6.5"/></symbol><symbol id="i-chevR" viewBox="0 0 24 24"><path d="M9.5 5.5 16 12l-6.5 6.5"/></symbol><symbol id="i-chevD" viewBox="0 0 24 24"><path d="M6.5 9.5 12 15l5.5-5.5"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5.5v13"/><path d="M5.5 12h13"/></symbol><symbol id="i-route" viewBox="0 0 24 24"><path d="M6 20v-5.5a4.5 4.5 0 0 1 4.5-4.5H19"/><path d="M15 6l4 4-4 4"/></symbol><symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4.5 3.8 6.4v13.1L9 17.6l6 1.9 5.2-1.9V4.5L15 6.4z"/><path d="M9 4.5v13.1"/><path d="M15 6.4v13.1"/></symbol><symbol id="i-headstone" viewBox="0 0 24 24"><path d="M6.3 21V7.6A2.6 2.6 0 0 0 8.9 5h6.2a2.6 2.6 0 0 0 2.6 2.6V21"/><path d="M4 21h16"/><path d="M9.6 10.3h4.8"/><path d="M9.6 13.3h4.8"/><path d="M10.6 16.3h2.8"/></symbol><symbol id="i-grave" viewBox="0 0 24 24"><path d="M2.8 20.5h18.4"/><path d="M4.2 20.5v-2.8h15.6v2.8"/><path d="M5.6 17.7v-3.9h12.8v3.9"/><path d="M14.6 13.8V6.2a1.6 1.6 0 0 1 1.6-1.6h0.6a1.6 1.6 0 0 1 1.6 1.6v7.6"/><path d="M7.5 13.8v-1.6h5.2v1.6"/></symbol><symbol id="i-repair" viewBox="0 0 24 24"><path d="M6.3 21V7.6A2.6 2.6 0 0 0 8.9 5h6.2a2.6 2.6 0 0 0 2.6 2.6V21"/><path d="M4 21h16"/><path d="M12.4 5.2 11 9.1l2.1 2.4-1.7 3.2 1.3 2.6"/></symbol><symbol id="i-clean" viewBox="0 0 24 24"><path d="M5.3 21V9.6A2.4 2.4 0 0 0 7.7 7.2h5.6a2.4 2.4 0 0 0 2.4 2.4V21"/><path d="M3.3 21h14.4"/><path d="M19 2.8v4"/><path d="M17 4.8h4"/><path d="M20.3 9.6v2.4"/><path d="M19.1 10.8h2.4"/></symbol><symbol id="i-vault" viewBox="0 0 24 24"><path d="M2.6 11.2h18.8"/><path d="M5.5 11.2V8.4h13v2.8"/><path d="M15.2 8.4V4.6a1.2 1.2 0 0 1 1.2-1.2h0.6a1.2 1.2 0 0 1 1.2 1.2v3.8"/><path d="M6.2 14.6h11.6v5.6H6.2z"/><path d="M4 13.4v0.01"/><path d="M20 13.4v0.01"/><path d="M4 17v0.01"/><path d="M20 17v0.01"/></symbol><symbol id="i-fountain" viewBox="0 0 24 24"><path d="M6 21V9.8a6 6 0 0 1 12 0V21"/><path d="M4 21h16"/><path d="M12 10.6v2.2"/><path d="M10.6 12.8h2.8"/><path d="M8.6 17.6h6.8"/><path d="M12 15.1v0.6"/></symbol><symbol id="i-wa" viewBox="0 0 32 32"><path fill="currentColor" d="M19.11 17.23c-.27-.13-1.58-.78-1.82-.87-.24-.09-.42-.13-.6.13-.18.27-.69.87-.85 1.05-.16.18-.31.2-.58.07-.27-.13-1.12-.41-2.13-1.31-.79-.7-1.32-1.57-1.48-1.83-.16-.27-.02-.41.12-.54.12-.12.27-.31.4-.47.13-.16.18-.27.27-.45.09-.18.04-.34-.02-.47-.07-.13-.6-1.45-.82-1.98-.22-.53-.44-.46-.6-.47h-.51c-.18 0-.47.07-.71.34-.24.27-.93.91-.93 2.22 0 1.31.96 2.58 1.09 2.76.13.18 1.89 2.89 4.57 4.05.64.28 1.14.45 1.53.58.64.2 1.22.17 1.68.1.51-.08 1.58-.65 1.8-1.28.22-.63.22-1.16.16-1.28-.07-.11-.24-.18-.51-.31Z"/><path fill="currentColor" d="M16.03 3.2c-7 0-12.68 5.67-12.68 12.67 0 2.22.58 4.39 1.69 6.31L3.2 28.8l6.78-1.78a12.69 12.69 0 0 0 6.05 1.54h.01c7 0 12.68-5.67 12.68-12.67 0-3.39-1.32-6.57-3.72-8.96A12.58 12.58 0 0 0 16.03 3.2Zm0 23.2h-.01a10.5 10.5 0 0 1-5.35-1.47l-.38-.23-4.02 1.05 1.07-3.92-.25-.4a10.45 10.45 0 0 1-1.61-5.54c0-5.8 4.73-10.53 10.55-10.53 2.81 0 5.46 1.09 7.44 3.08a10.45 10.45 0 0 1 3.08 7.45c0 5.81-4.73 10.53-10.52 10.53Z"/></symbol></svg>
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="site-header" data-header>
+<div class="wrap header-inner">
+<a class="brand" href="./" aria-label="Uğur Mermer – Ana sayfa"><svg viewBox="0 0 1938 248" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M335 12c-1 0-4 3-6 5c-4 5-8 8-11 9c-3 0-6-1-14-9c-5-5-7-6-11-5c-5 0-9 5-9 10c0 3 4 11 9 15c4 5 8 6 15 8c7 2 9 2 13 1c10-3 15-6 20-12c2-4 5-11 5-13c0-5-2-9-6-9c-3-1-3-1-5 0zM46 34c-19 0-33 0-33 0c0 0 0 2 0 4c0 4-1 4 4 4c6 1 9 4 11 10c2 3 2 4 2 36c0 18 0 41 0 52c0 11 0 21 0 24c1 3 1 8 2 12c0 4 1 8 1 9c0 0 1 2 1 4c0 2 1 4 1 4c0 1 1 3 2 5c3 5 4 7 7 12c7 8 19 17 29 20c13 4 24 6 38 6c15 0 27-2 41-7c16-6 27-16 33-29c3-6 6-18 7-26c0-3 1-25 1-58c0-43 0-52 0-56c1-2 1-4 1-5c0-1 2-7 4-9c2-2 4-4 7-4c3 0 4-1 4-1c1-1 1-6 0-6c-1-1-52-2-54-1c-1 1-1 1-1 4c0 1 0 3 0 3c1 1 2 1 4 1c4 0 8 3 10 5c2 3 3 5 4 12c0 5 0 100-1 106c0 3 0 7 0 10c-2 13-7 24-15 30c-1 0-2 1-2 2c-1 0-2 1-2 1c0 0-1 0-2 1c-1 0-2 1-3 1c-7 3-10 4-14 5c-3 0-6 1-8 1c-3 1-15 0-21-1c-10-3-19-8-24-13c-3-5-7-13-8-20c-2-11-2-15-2-70c-1-62-1-61 4-66c2-2 4-4 8-4c2 0 3-1 4-1c1-1 1-6 0-7c-1 0 0 0-40 0zM845 35c-1 0-1 1-1 3c0 3 0 3 5 4c5 0 7 2 10 7c2 3 4 14 3 19c-1 2-1 4-1 5c0 3-1 15-1 17c-1 1-1 5-1 9c-1 3-1 9-2 12c0 4-1 7-1 8c0 1-2 17-3 23c0 3-1 7-1 9c0 2 0 5-1 6c0 1 0 5-1 9c0 4 0 9-1 10c0 2-1 6-2 22c-2 19-6 25-16 26c-3 1-4 2-4 5c0 1 1 2 1 2c1 1 54 1 55 0c0 0 0-2 0-3c1-3 0-4-3-4c-2 0-6-1-8-3c-2-1-4-5-4-9c-1-4 1-32 2-40c1-1 1-6 2-10c0-4 0-9 1-10c0-1 0-5 0-9c1-5 1-10 2-11c0-2 0-6 1-9c0-2 0-6 1-8c0-1 0-5 0-8c2-13 2-16 2-16c1-2 2-1 3 1c0 2 2 5 3 8c2 3 3 6 3 6c0 0 2 3 3 7c8 15 11 22 13 27c3 5 5 11 11 22c2 4 5 11 7 15c2 4 4 9 5 11c1 2 2 5 3 7c4 9 5 11 11 23c3 7 6 13 7 13c1 1 3 1 5 0c1 0 2-1 2-3c1-1 4-7 6-12c3-6 5-11 6-11c0-1 0-2 0-2c1 0 2-2 2-4c3-6 5-11 12-25c3-7 6-12 6-13c0-1 2-5 5-10c2-4 4-9 5-11c1-4 7-14 9-19c1-2 4-8 7-13c3-6 6-12 7-15c3-6 3-6 4 5c1 5 1 10 2 11c0 2 0 5 0 7c1 4 3 19 4 29c0 2 1 8 1 13c1 5 2 10 2 11c0 0 0 4 0 9c1 4 1 10 2 12c0 2 0 8 0 13c1 8 1 8 0 11c-1 2-2 4-3 5c-1 2-4 4-8 5c-2 1-4 1-4 2c-1 0-1 4 0 5c0 0 12 0 36 1c40 0 36 0 36-4c1-3-1-4-3-4c-4 0-10-3-11-6c-3-3-5-11-5-15c0-1 0-2 0-3c-1-1-2-11-3-24c-1-5-1-10-2-11c0-2-1-6-1-9c-1-8-2-23-3-25c0-1-1-9-3-27c0-4-1-10-1-13c-1-4-1-9-1-11c0-3-1-7-1-9c-1-3-1-14 0-18c1-7 5-10 11-11c2 0 3-1 3-1c1-1 1-6 0-6c0-1-47-1-48 0c-1 0-3 4-8 17c-1 3-3 6-3 7c-1 1-2 4-3 7c-3 7-4 9-5 11c-1 1-1 2-1 3c0 0-1 2-3 7c-1 1-2 3-2 5c-1 1-3 6-6 11c-2 4-3 8-3 8c0 1-3 6-9 18c-5 11-7 15-11 24c-8 18-10 21-12 16c0-1-1-5-3-8c-2-3-3-6-3-6c0 0-1-2-2-4c-1-3-2-6-3-8c-1-2-4-7-6-11c-2-5-5-12-7-15c-1-3-4-9-5-12c-2-3-3-6-3-6c0 0 0-1 0-1c-1-1-2-4-4-7c-4-9-5-13-9-20c-1-3-3-7-4-10c-4-9-13-26-14-26c-1-1-50-1-50 0zM304 61c-6 1-15 2-21 4c-18 5-26 10-36 20c-5 5-9 10-9 11c0 0-1 1-2 3c-5 7-9 18-11 28c-3 13-3 31 0 45c2 7 6 18 9 23c1 1 2 3 2 4c1 2 10 12 14 15c7 6 16 12 23 14c8 3 18 5 23 6c2 0 5 1 6 1c1 0 7 1 16 1c14 0 23-1 31-3c1-1 3-1 5-1c9-2 27-9 28-11c1-1 1-9 1-27c0-29 0-28 4-32c2-2 3-3 6-4l3 0l0-3c0-2 0-4-1-4c-1-1-61-1-62 0c-1 0-1 4 0 5c1 0 3 1 5 1c3 1 7 3 9 6c1 3 2 6 2 8c0 2-1 11-1 21c0 21 0 20-3 22c-9 6-28 7-41 3c-2-1-5-2-6-2c-1-1-2-1-2-1c-2 0-11-7-14-10c-8-7-14-19-17-31c-1-2-2-5-2-6c-2-6-3-25-2-34c3-18 9-31 19-41c4-5 5-5 11-8c10-5 17-7 27-7c11 0 21 2 30 6c10 5 14 9 19 18c1 3 3 6 3 6c1 0 2 1 3 1c4 0 4 0 4-17c-1-21-1-21-2-22c0-1-2-1-5-1c-4-1-11-2-18-4c-13-3-15-3-30-3c-7 0-16 0-18 0zM438 66c-29 0-29 0-30 1c-1 1-1 4 0 5c0 1 1 1 4 1c3 1 6 2 8 5c2 3 2 4 2 48c0 59 0 58 3 69c3 14 9 23 19 29c9 5 18 9 29 10c14 2 13 2 24 2c6-1 11-1 11-1c0 0 2-1 4-1c2 0 5-1 6-1c1-1 2-1 3-1c7-2 20-9 25-14c5-4 11-13 13-19c4-13 5-16 5-70l0-46l1-3c2-4 5-6 8-6c2 0 3-1 4-1c1-1 1-6 0-7c-1 0-6 0-25 0c-26 0-24 0-24 4c0 3 0 4 4 4c6 1 10 4 11 11c0 4 1 87 0 92c-2 13-3 16-7 23c-6 8-16 15-26 16c-13 2-14 2-19 1c-11-2-21-6-25-12c-3-3-6-9-7-14c-2-8-2-11-2-61l0-47l1-3c2-4 5-5 10-6c2-1 3-1 4-2c0-1 0-4-1-5c0-1 0-1-33-1zM635 66l-41 0l0 2c-1 2-1 4 0 5c0 0 2 1 4 1c5 1 8 4 9 10c0 5 1 104 0 118c0 6 0 12 0 13c-1 5-5 8-10 9c-2 0-3 1-3 1c-1 1-1 5 0 6c1 1 62 1 63 0c0 0 0-1 0-2c1-3 0-4-5-5c-6-2-9-5-10-12c-1-5 0-50 0-51c1 0 4-1 8-1c9 1 9 1 13 7c5 8 10 16 11 19c1 1 3 4 4 6c2 2 4 6 4 7c1 2 3 4 4 5c1 2 2 3 2 4c1 3 7 10 10 13c2 3 4 4 8 6c2 1 5 2 7 2c1 1 3 1 4 2c3 1 11 2 22 2c11 0 12-1 12-5c0-3-1-3-5-4c-7-2-13-7-19-16c-7-10-16-24-17-26c-3-6-13-19-16-22c-2-2-3-3-3-3c0-1 2-1 3-1c4-1 12-5 16-8c8-7 12-12 17-24c3-8 2-25-3-32c0-2-1-3-2-4c-1-2-5-7-8-9c-2-2-12-7-13-7c0 0-1-1-3-1c-5-2-15-5-16-4c-1 0-2 0-4-1c-1 0-2 0-2 0c-1 0-19 0-41 0zM1673 66c-40 0-40 0-41 1c-1 1-1 5 0 6c0 0 2 1 3 1c1 0 3 0 4 1c2 0 4 3 6 7l1 2l0 66l0 65l-2 3c-2 4-3 5-7 6c-4 1-5 2-4 5c0 1 0 2 1 2c1 1 115 1 116 0c1 0 1-1 2-3c1-12 2-16 3-19c3-15 3-16 2-17c-2-1-6-1-7 1c-1 0-1 1-1 1c0 1-5 9-7 12c-3 3-5 5-9 7c-3 2-8 2-32 2c-17 0-20 0-21 0c0-1 0-4 0-31l0-30l18 0c20 0 20 0 24 3c2 2 4 4 4 7c1 4 2 4 5 4c2 0 3 0 3-1c0 0 0-9 0-21c0-19 0-19-1-20c-1-1-4 0-4 1c-1 0-1 1-1 3c0 3-2 5-5 7c-4 3-5 3-25 2c-13 0-18 0-18-1c0 0 0-10 0-28l0-28l25 0l26 0l2 1c4 2 4 3 6 5c1 2 3 8 3 9c0 2 1 3 3 4c1 0 2 0 3-1l2-1l0-15c0-14-1-16-1-17c-1-1-2-1-18-1c-10 0-35 0-58 0zM1106 67c0 0 0 1 0 3c0 3 0 3 1 4c0 0 2 0 3 0c3 0 7 3 9 7l1 2l0 66l0 67l-2 2c-1 4-3 5-7 6c-3 0-4 1-4 4c0 4-6 4 59 4c50 0 58 0 59-1c0 0 1-4 2-7c0-3 1-8 2-11c1-8 3-19 3-19c0-1-2-2-4-2c-2 0-3 0-5 4c-5 10-9 14-16 17l-4 3l-24 0c-22 0-23-1-24-1c-1-1-1-2-1-31c0-22 0-29 1-29c0-1 5-1 19-1l19 0l2 1c4 2 6 5 7 10c0 1 1 2 2 3c1 1 4 1 5 0c1-1 1-1 1-21l0-20l-1-1c-1 0-2 0-3 0c-2 0-2 0-2 3c-1 4-5 8-9 10c-3 1-39 1-40 0c-1-1-1-4-1-29c0-21 0-27 1-27c0-1 8-1 25-1l24 0l3 1c1 1 3 2 4 3c2 2 6 9 6 11c0 2 1 3 4 3c3 0 3 0 3-17c1-14 1-15 0-16c-1-1-2-1-59-1c-52 0-58 0-59 1zM1246 68c0 1 0 2 0 4c0 1 0 1 4 2c4 0 7 2 9 5l1 3l0 43c0 23 0 53 0 65c0 22 0 23-1 26c-2 5-5 8-10 8c-3 1-3 1-3 4c0 4-3 4 31 4c35-1 32 0 32-4c0-3-1-4-5-4c-5-1-8-4-10-10c0-4 0-53 1-54c0 0 3 0 7 0c7 0 8 0 9 1c0 1 4 6 4 7c1 1 1 2 2 3c1 1 4 6 6 10c2 3 5 8 6 10c1 2 3 4 3 5c0 0 1 2 2 3c1 1 2 3 2 3c0 0 1 2 2 4c1 2 3 4 4 5c1 3 7 9 10 12c6 4 15 8 22 9c4 0 27 0 27-1c1 0 1-1 1-3c0-3-1-4-4-5c-7-1-14-8-22-19c-2-3-4-7-4-7c0 0-1-1-2-2c-1-2-3-4-6-9c-2-3-10-16-14-21c-2-3-4-5-5-6c-2-2-1-3 3-4c6-2 10-5 16-10c9-9 16-22 15-33c-1-14-5-23-14-32c-5-5-10-8-22-11c-2-1-5-1-8-2c-3 0-6 0-7-1c-1 0-18 0-41 0l-40 0l-1 2zM1415 67c-1 0-2 4-1 5c0 1 1 2 3 2c4 0 8 2 11 7l1 2l0 12c0 6 0 16-1 22c0 6-1 14-1 18c0 3 0 7 0 7c-1 1-2 15-2 23c0 1-1 5-1 8c0 3-1 13-1 22c-2 18-2 20-5 24c-2 3-4 5-7 5c-3 1-5 2-4 5l0 2l9 1c13 0 38 0 39-1c0 0 0-1 0-3c0-2-1-3-4-4c-4 0-8-3-10-9c-1-5-1-13 0-36c1-8 1-15 1-17c0-5 1-11 2-15c0-2 0-9 1-17c0-8 1-14 1-15c0-2 1-1 2 1c0 1 2 6 5 12c7 14 19 37 21 43c3 7 6 12 11 23c6 12 8 16 10 21c1 2 2 4 2 5c0 0 1 2 2 5c3 6 2 6 5 7c4 0 5-1 7-5c1-2 2-5 3-7c1-1 2-4 3-6c1-2 3-5 3-7c1-2 3-5 4-7c1-2 2-5 3-7c1-3 2-6 3-8c1-2 2-4 2-4c0 0 18-37 21-42c3-5 10-21 11-23c1-1 2-3 3-2c0 0 1 22 1 26c0 1 0 4 0 7c2 12 3 60 2 67c-1 4-2 7-6 9c-2 1-3 2-4 2c-2 0-3 1-3 3c0 4-2 3 31 4c16 0 29 0 29-1c1 0 1-4 1-5c0-1-1-1-2-1c-5-1-9-4-11-10c-1-4-1-8-2-34c0-4-1-12-1-19c-1-6-1-17-2-23c-1-21-1-26-1-39c0-15 0-18 3-21c2-3 4-5 8-5c4-1 4-1 4-4c0-2 0-3-1-3c0-1-9-1-22-1c-24 0-23 0-25 3c0 1-1 4-2 6c-2 4-3 6-6 12c0 2-1 4-2 4c0 1-3 6-6 13c-3 6-6 13-7 14c-5 12-7 16-7 16c0 0-2 4-4 9c-2 5-5 10-5 11c-4 7-11 22-12 22c0 0-1 0-1 0c-1 0-23-45-24-48c0-1-1-3-2-5c-1-2-2-4-2-4c0-1-1-3-2-5c-1-2-3-6-3-8c-1-2-3-5-4-6c0-2-2-6-4-9c-1-4-5-10-7-15c-3-6-4-9-5-9c-2-1-45-1-46 0zM1770 67c-1 1-2 3-1 5c0 1 0 1 3 2c6 0 10 4 11 11c0 7 0 126 0 129c-2 6-6 11-11 11c-2 0-3 1-3 4c1 3-2 3 32 3c33-1 32 0 32-4c0-2-2-3-5-4c-6-1-8-3-10-9c-1-3-1-4-1-28c0-18 0-25 0-26c1 0 2-1 8-1l8 0l1 2c1 1 3 3 3 4c1 1 3 4 5 8c1 3 3 6 4 7c1 3 8 14 10 17c1 1 3 4 4 6c9 13 11 17 17 21c4 3 7 4 11 5c7 2 10 3 23 3c14-1 14-1 14-5c0-3 0-3-5-4c-5-2-9-4-14-11c-4-4-17-24-20-29c-2-3-3-6-4-7c-1-1-4-5-6-9c-3-4-6-8-7-9c-1-1-2-2-1-2c0-1 1-1 1-1c2 0 10-4 13-6c6-5 13-11 15-16c1-2 2-4 2-4c1-1 2-3 2-6c2-5 2-6 1-13c0-9-2-16-5-20c0-1 0-2-1-2c-1-3-6-9-8-11c-5-4-12-7-21-9c-6-2-12-3-55-3c-37 0-41 0-42 1zM642 82c0 1 0 64 1 64c1 1 19 1 24 0c2-1 4-1 4-1c1 0 3-1 6-2c8-5 13-12 15-24c1-7-1-18-4-24c-1-3-6-8-8-9c-7-3-8-4-23-4c-10 0-14 0-15 0zM1294 83c0 1 0 62 1 63c0 1 1 1 11 1c9 0 12 0 13-1c1 0 3 0 3 0c1 0 3-1 5-3c5-2 10-7 12-12c1-1 2-4 2-5c1-2 2-11 2-17c-2-14-7-21-18-26c-3-1-30-2-31 0zM1818 83c-1 0-1 8-1 31l0 31l1 1c1 1 3 1 12 1c10 0 11 0 14-1c1-1 3-1 3-1c2 0 8-4 11-7c3-3 5-5 7-11c1-4 2-13 2-16c-1-1-1-3-1-4c0-5-4-15-8-18c-3-2-9-5-11-5c-1 0-3-1-4-1c-1-1-24-1-25 0z"/></svg></a>
+<nav class="primary-nav" id="site-nav" aria-label="Ana menü">
+<ul><li><a href="./">Ana sayfa</a></li><li><a href="gallery.html">Galeri</a></li><li><a href="services.html" aria-current="page">Hizmetler</a></li><li><a href="sss.html">SSS</a></li><li><a href="contact.html">İletişim</a></li></ul>
+<div class="nav-extra">
+<a class="btn btn--gilt" href="https://wa.me/905426952150?text=Merhaba%2C%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.%20Bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg class="icon icon--fill" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg>WhatsApp'tan yazın</a>
+<a class="btn btn--ghost" href="tel:+905426952150"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span class="ltr-num" dir="ltr">0542 695 21 50</span></a>
+<p>Her gün 08:00–18:00</p>
+</div>
+</nav>
+<div class="header-tools">
+<details class="lang" data-lang-menu>
+<summary><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-globe"/></svg><span class="visually-hidden">Dil seçin, Türkçe: </span>TR<svg class="icon chev" aria-hidden="true" focusable="false"><use href="#i-chevD"/></svg></summary>
+<ul class="lang-menu"><li><a href="services.html" hreflang="tr" lang="tr" data-lang="tr" aria-current="true">Türkçe</a></li><li><a href="en/services.html" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="ar/services.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li><li><a href="de/services.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="ru/services.html" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="zh/services.html" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li></ul>
+</details>
+<a class="header-call" href="tel:+905426952150"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span class="ltr-num" dir="ltr">0542 695 21 50</span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><svg class="icon icon-menu" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><svg class="icon icon-close" aria-hidden="true" focusable="false"><use href="#i-close"/></svg><span class="visually-hidden">Menü</span></button>
+</div>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<section class="page-hero" aria-labelledby="page-title">
+<div class="wrap">
+<nav class="crumbs" aria-label="Sayfa konumu"><ol><li><a href="./">Ana sayfa</a></li><li aria-current="page">Hizmetler</li></ol></nav>
+<h1 id="page-title" class="display">Mezar yapımı, mezar taşı, onarım ve temizlik hizmetleri</h1>
+<p class="lead">Üsküdar Karacaahmet'teki işyerimizden İstanbul'daki mezarlıklara hizmet veriyoruz. Bütün işlerde mermer ve granitle çalışıyoruz. Her hizmetin ayrıntılı sayfasında süreç, seçenekler ve sık sorulan sorular yer alıyor.</p>
+<p class="updated">Son güncelleme: <time datetime="2026-12-02">2 Aralık 2026</time></p><nav aria-label="Sayfadaki hizmetler"><ul class="jump"><li><a href="#mezar-tasi">Mezar taşı yapımı</a></li><li><a href="#komple-mezar">Komple mezar yapımı</a></li><li><a href="#onarim">Mezar onarımı</a></li><li><a href="#temizlik">Mezar temizliği</a></li><li><a href="#lahit">Mezar içi lahit yapımı</a></li><li><a href="#cesme">Hayrat çeşme yapımı</a></li></ul></nav>
+</div>
+</section>
+<section class="section">
+<div class="wrap svc-rows">
+<article class="svc-row" id="mezar-tasi" aria-labelledby="mezar-tasi-title">
+<figure class="svc-media"><div class="frame tablet"><picture><source type="image/avif" srcset="assets/img/work/55-360.avif 360w, assets/img/work/55-480.avif 480w, assets/img/work/55-720.avif 720w, assets/img/work/55-1080.avif 1080w, assets/img/work/55-1600.avif 1600w" sizes="(min-width: 34rem) 480px, calc(100vw - 2.5rem)"><source type="image/webp" srcset="assets/img/work/55-360.webp 360w, assets/img/work/55-1080.webp 1080w" sizes="(min-width: 34rem) 480px, calc(100vw - 2.5rem)"><img src="assets/img/work/55-1080.webp" width="1696" height="2048" alt="Yazısı işlenmiş beyaz mermer mezar taşı" loading="eager" fetchpriority="high"></picture></div></figure>
+<div class="svc-body">
+<h2 id="mezar-tasi-title" class="display">Mezar taşı yapımı</h2>
+<p>İstediğiniz ölçü ve modelde, mermer ya da granitten mezar taşı yapıyoruz. Ad, tarih ve duanın yanında hat yazısı, sembol ve fotoğraf da taşa işlenebilir.</p>
+<ul class="ticks"><li>Ölçüye ve modele göre yapım</li><li>Ad, tarih, dua ve hat yazısı</li><li>Yaldızlı yazı, sembol ve fotoğraf</li></ul>
+<div class="svc-links"><a class="link" href="mezar-tasi-yapimi.html">Mezar taşı yapımı hakkında ayrıntılar</a><a class="link" href="https://wa.me/905426952150?text=Merhaba%2C%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.%20Mezar%20ta%C5%9F%C4%B1%20yap%C4%B1m%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg class="icon icon--fill" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg>Bu hizmet için bilgi alın</a></div>
+</div>
+</article><article class="svc-row" id="komple-mezar" aria-labelledby="komple-mezar-title">
+<figure class="svc-media"><div class="frame tablet"><picture><source type="image/avif" srcset="assets/img/work/47-360.avif 360w, assets/img/work/47-480.avif 480w, assets/img/work/47-720.avif 720w, assets/img/work/47-1080.avif 1080w, assets/img/work/47-1600.avif 1600w" sizes="(min-width: 34rem) 480px, calc(100vw - 2.5rem)"><source type="image/webp" srcset="assets/img/work/47-360.webp 360w, assets/img/work/47-1080.webp 1080w" sizes="(min-width: 34rem) 480px, calc(100vw - 2.5rem)"><img src="assets/img/work/47-1080.webp" width="1766" height="2048" alt="Beyaz mermer ve siyah granitten komple mezar" loading="lazy" decoding="async"></picture></div></figure>
+<div class="svc-body">
+<h2 id="komple-mezar-title" class="display">Komple mezar yapımı</h2>
+<p>Mezarın çerçevesini, baş taşını ve üst kısmını birlikte planlayıp yapıyoruz. Mermer, granit ya da ikisi bir arada kullanılabilir; açık (çiçeklikli) ve kapalı modeller yapıyoruz.</p>
+<ul class="ticks"><li>Mermer, granit ya da karma</li><li>Açık, kapalı ve yarı kapalı modeller</li><li>Tek kişilik ve aile mezarları</li></ul>
+<div class="svc-links"><a class="link" href="komple-mezar-yapimi.html">Komple mezar yapımı hakkında ayrıntılar</a><a class="link" href="https://wa.me/905426952150?text=Merhaba%2C%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.%20Komple%20mezar%20yap%C4%B1m%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg class="icon icon--fill" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg>Bu hizmet için bilgi alın</a></div>
+</div>
+</article><article class="svc-row" id="onarim" aria-labelledby="onarim-title">
+<figure class="svc-media"><div class="frame tablet"><picture><source type="image/avif" srcset="assets/img/work/8-360.avif 360w, assets/img/work/8-480.avif 480w, assets/img/work/8-644.avif 644w" sizes="(min-width: 34rem) 480px, calc(100vw - 2.5rem)"><source type="image/webp" srcset="assets/img/work/8-360.webp 360w, assets/img/work/8-644.webp 644w" sizes="(min-width: 34rem) 480px, calc(100vw - 2.5rem)"><img src="assets/img/work/8-644.webp" width="644" height="994" alt="Yenilenen bir mezarın önceki ve sonraki hâli" loading="lazy" decoding="async"></picture></div><figcaption>Önce ve sonra</figcaption></figure>
+<div class="svc-body">
+<h2 id="onarim-title" class="display">Mezar onarımı</h2>
+<p>Kırılan ve çatlayan parçaları değiştiriyor, kayan ya da çöken taşları yeniden yerine oturtuyor, solan yazıları tazeliyoruz.</p>
+<ul class="ticks"><li>Kırık ve çatlak parçaların değişimi</li><li>Kayan ve çöken taşların düzeltilmesi</li><li>Yazı yenileme ve yüzey temizliği</li></ul>
+<div class="svc-links"><a class="link" href="mezar-onarimi.html">Mezar onarımı hakkında ayrıntılar</a><a class="link" href="https://wa.me/905426952150?text=Merhaba%2C%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.%20Mezar%20onar%C4%B1m%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg class="icon icon--fill" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg>Bu hizmet için bilgi alın</a></div>
+</div>
+</article><article class="svc-row" id="temizlik" aria-labelledby="temizlik-title">
+<figure class="svc-media"><div class="frame tablet"><picture><source type="image/avif" srcset="assets/img/work/5-360.avif 360w, assets/img/work/5-480.avif 480w, assets/img/work/5-720.avif 720w, assets/img/work/5-1042.avif 1042w" sizes="(min-width: 34rem) 480px, calc(100vw - 2.5rem)"><source type="image/webp" srcset="assets/img/work/5-360.webp 360w, assets/img/work/5-1042.webp 1042w" sizes="(min-width: 34rem) 480px, calc(100vw - 2.5rem)"><img src="assets/img/work/5-1042.webp" width="1042" height="1055" alt="Temizlenen kemerli mezar taşının önceki ve sonraki hâli" loading="lazy" decoding="async"></picture></div><figcaption>Önce ve sonra</figcaption></figure>
+<div class="svc-body">
+<h2 id="temizlik-title" class="display">Mezar temizliği</h2>
+<p>Zamanla kararan, yosun tutan ve lekelenen mermer ve granit mezarları temizliyor; gerektiğinde mermer yüzeyi silip parlatıyoruz.</p>
+<ul class="ticks"><li>Taş yüzey temizliği</li><li>Yosun, leke ve kir temizliği</li><li>Gerekirse silim ve parlatma</li></ul>
+<div class="svc-links"><a class="link" href="mezar-temizligi.html">Mezar temizliği hakkında ayrıntılar</a><a class="link" href="https://wa.me/905426952150?text=Merhaba%2C%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.%20Mezar%20temizli%C4%9Fi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg class="icon icon--fill" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg>Bu hizmet için bilgi alın</a></div>
+</div>
+</article><article class="svc-row" id="lahit" aria-labelledby="lahit-title">
+<figure class="svc-media"><div class="frame tablet diagram"><svg viewBox="0 0 400 330" role="img" aria-labelledby="vault-title" xmlns="http://www.w3.org/2000/svg">
+<title id="vault-title">Mezarın altında yer alan lahdi gösteren kesit çizimi</title>
+<g fill="none" stroke="#1a1c1e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M60 140h280v22H60z" fill="#efefeb"/>
+  <path d="M80 104h240v36H80z" fill="#f7f7f4"/>
+  <path d="M276 104V56a12 12 0 0 0 12-12h12a12 12 0 0 0 12 12v48" fill="#f7f7f4"/>
+  <path d="M286 66h16M286 78h16M289 90h10" stroke-width="1.6"/>
+  <path d="M20 162h360"/>
+</g>
+<g stroke="#8b8e8a" stroke-width="1.2" stroke-linecap="round">
+  <path d="M30 176l-8 8M58 176l-8 8M86 176l-8 8M342 176l-8 8M370 176l-8 8M30 216l-8 8M370 216l-8 8M30 256l-8 8M370 256l-8 8M30 296l-8 8M58 308l-8 8M342 308l-8 8M370 296l-8 8"/>
+</g>
+<path d="M72 168v144h256V168" fill="none" stroke="#8b8e8a" stroke-width="1.6" stroke-dasharray="6 6"/>
+<path d="M104 228h192v64H104z" fill="#eadfc4" stroke="#7d5d22" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M104 228h44M152 228h44M200 228h44M248 228h48" stroke="#7d5d22" stroke-width="6"/>
+</svg></div></figure>
+<div class="svc-body">
+<h2 id="lahit-title" class="display">Mezar içi lahit yapımı</h2>
+<p>Mezarın içine, mezar yerinin ölçüsüne uygun lahit yapıyoruz. Aile mezarlarında aynı mezar yerine ileride ikinci bir defin yapılabilmesi için çift katlı lahit tercih edilir.</p>
+<ul class="ticks"><li>Tek ve çift katlı lahit</li><li>Mezar yerine uygun ölçü</li><li>Üzerine mezar yapımına hazır</li></ul>
+<div class="svc-links"><a class="link" href="lahit-yapimi.html">Mezar içi lahit yapımı hakkında ayrıntılar</a><a class="link" href="https://wa.me/905426952150?text=Merhaba%2C%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.%20Mezar%20i%C3%A7i%20lahit%20yap%C4%B1m%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg class="icon icon--fill" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg>Bu hizmet için bilgi alın</a></div>
+</div>
+</article><article class="svc-row" id="cesme" aria-labelledby="cesme-title">
+<figure class="svc-media"><div class="frame tablet"><picture><source type="image/avif" srcset="assets/img/work/10-360.avif 360w, assets/img/work/10-480.avif 480w, assets/img/work/10-626.avif 626w" sizes="(min-width: 34rem) 480px, calc(100vw - 2.5rem)"><source type="image/webp" srcset="assets/img/work/10-360.webp 360w, assets/img/work/10-626.webp 626w" sizes="(min-width: 34rem) 480px, calc(100vw - 2.5rem)"><img src="assets/img/work/10-626.webp" width="626" height="956" alt="Siyah granit kitabeli, beyaz mermer hayrat çeşme" loading="lazy" decoding="async"></picture></div></figure>
+<div class="svc-body">
+<h2 id="cesme-title" class="display">Hayrat çeşme yapımı</h2>
+<p>Mezarlığa ya da izin alınan başka bir yere yaptırılacak hayrat çeşmeleri mermer ve granitten yapıyoruz. Çeşmenin kitabesine kimin adına yaptırıldığı yazılır.</p>
+<ul class="ticks"><li>Sade ya da süslemeli modeller</li><li>Mermer, granit ya da karma</li><li>Kitabe yazısı</li></ul>
+<div class="svc-links"><a class="link" href="hayrat-cesme-yapimi.html">Hayrat çeşme yapımı hakkında ayrıntılar</a><a class="link" href="https://wa.me/905426952150?text=Merhaba%2C%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.%20Hayrat%20%C3%A7e%C5%9Fme%20yap%C4%B1m%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg class="icon icon--fill" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg>Bu hizmet için bilgi alın</a></div>
+</div>
+</article>
+</div>
+</section>
+<section class="section section--raised" aria-labelledby="mat-title">
+<div class="wrap">
+<div class="section-head"><h2 id="mat-title" class="display">Mermer mi, granit mi?</h2><p>İki taş da mezar yapımında yaygın olarak kullanılır ve birçok mezarda birlikte yer alır.</p></div>
+<div class="materials"><div class="material"><div class="swatch tablet cover"><picture><source type="image/avif" srcset="assets/img/work/106-360.avif 360w, assets/img/work/106-480.avif 480w, assets/img/work/106-720.avif 720w, assets/img/work/106-983.avif 983w" sizes="144px"><source type="image/webp" srcset="assets/img/work/106-360.webp 360w, assets/img/work/106-983.webp 983w" sizes="144px"><img src="assets/img/work/106-983.webp" width="983" height="1150" alt="Mermer mezar" loading="lazy" decoding="async"></picture></div><div><h3>Mermer</h3><p>Beyaz ve açık tonlarda, klasik bir görünüm verir. Granite göre yumuşak olduğu için yazı, oyma ve kabartma işçiliğine uygundur. Açık havada zamanla matlaşabilir; düzenli temizlik ister.</p></div></div><div class="material"><div class="swatch tablet cover"><picture><source type="image/avif" srcset="assets/img/work/19-360.avif 360w, assets/img/work/19-480.avif 480w, assets/img/work/19-720.avif 720w, assets/img/work/19-971.avif 971w" sizes="144px"><source type="image/webp" srcset="assets/img/work/19-360.webp 360w, assets/img/work/19-971.webp 971w" sizes="144px"><img src="assets/img/work/19-971.webp" width="971" height="874" alt="Granit mezar" loading="lazy" decoding="async"></picture></div><div><h3>Granit</h3><p>Mermerden daha sert ve dayanıklı bir taştır. Yağmurdan ve kirden daha az etkilenir, cilasını uzun süre korur. Mezarlarda en çok siyah ve gri tonları kullanılır.</p></div></div></div>
+</div>
+</section>
+<section class="section" aria-labelledby="fq-title">
+<div class="wrap">
+<div class="section-head section-head--split"><h2 id="fq-title" class="display">Sık sorulan sorular</h2><div><p>Fiyat, izin, malzeme ve süreçle ilgili en çok sorulan soruların kısa cevapları.</p><a class="link" href="sss.html">Tüm soruları görün</a></div></div>
+<div class="faq"><details><summary>Mezar yapımı fiyatı nasıl belirlenir?<svg class="icon" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></summary><div class="answer"><p>Fiyatı dört şey belirler: <strong>taşın türü</strong> (mermer, granit ya da ikisi birlikte), <strong>mezarın ölçüsü ve modeli</strong>, <strong>yazı ve süsleme</strong> (yaldız, hat yazısı, fotoğraf) ve <strong>ek işler</strong> (lahit, eski mezarın sökülmesi gibi).</p><p>Mezarlığın adını, mezarın fotoğrafını ve istediğiniz modeli WhatsApp'tan gönderirseniz size fiyat bilgisi veririz. Ayrıntılar <a class="tlink" href="mezar-fiyatlari.html">mezar fiyatları</a> sayfasında.</p></div></details><details><summary>İstanbul'da mezar yaptırmak için izin gerekir mi?<svg class="icon" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></summary><div class="answer"><p>Evet. İBB'ye bağlı mezarlıklarda mezar yapmak için mezarın bağlı olduğu mezarlık müdürlüğünden <strong>mezar inşaat ruhsatı</strong> alınır. Mezarlıklarda izinsiz yapım yapılamaz. Onarım ve yenileme işlerinde izin gerekip gerekmediği yapılacak işe göre değişir; bunu işe başlamadan önce netleştiriyoruz.</p></div></details><details><summary>Mermer mi granit mi daha dayanıklı?<svg class="icon" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></summary><div class="answer"><p>Granit daha dayanıklıdır. Mermerden sert olduğu için çizilmeye karşı dirençlidir; yağmurdan ve temizlik maddelerinden daha az etkilenir ve cilasını uzun süre korur.</p><p>Mermer daha yumuşak bir taştır; açık havada zamanla matlaşabilir ve sararabilir, düzenli temizlikle uzun yıllar kullanılır. Birçok mezarda iki taş birlikte kullanılır: gövde beyaz mermer, kenarlar ve baş taşı granit gibi.</p></div></details><details><summary>Yurt dışında ya da başka bir şehirde yaşıyorum; mezar işini uzaktan yaptırabilir miyim?<svg class="icon" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></summary><div class="answer"><p>Görüşmelerin büyük bölümünü telefon ve WhatsApp üzerinden yürütebiliriz. Mezarın yerini (mezarlık, ada ve parsel) ve varsa fotoğrafını gönderin; model, taş ve yazıyı yazışarak netleştirebiliriz. Yapım izni mezar yeri kullanma belgesinin sahibi adına alınır; başvurunun nasıl yapılacağını size anlatırız.</p></div></details></div>
+<ul class="guide-links"><li><a class="link" href="mezar-fiyatlari.html">Mezar fiyatları</a></li><li><a class="link" href="karacaahmet-mezar-yapimi.html">Karacaahmet'te mezar yapımı</a></li></ul>
+</div>
+</section>
+<section class="contact-band on-dark" aria-labelledby="cb-title">
+<div class="wrap">
+<h2 id="cb-title" class="display">Bilgi almak için bize ulaşın</h2>
+<p class="intro">Fiyat, model ya da süreçle ilgili sorularınız için arayın veya WhatsApp'tan yazın.</p>
+<dl class="contact-grid">
+<div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>Telefon</dt><dd><a class="big" href="tel:+905426952150"><span class="ltr-num" dir="ltr">0542 695 21 50</span></a></dd></div>
+<div><dt><svg class="icon icon--fill" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg>WhatsApp</dt><dd><a class="big" href="https://wa.me/905426952150?text=Merhaba%2C%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.%20Bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Mesaj gönderin</a></dd></div>
+<div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg>Adres</dt><dd><address>Karacaahmet, Zeynep Kamil<br>Nuhkuyusu Caddesi No:25<br>Üsküdar / İstanbul</address><div class="acts"><a class="link" href="https://www.google.com/maps/dir/?api=1&amp;destination=41.0132304%2C29.0222005" target="_blank" rel="noopener">Yol tarifi al</a><a class="link" href="https://www.google.com/maps/place/U%C4%9Fur+Mermer/@41.0132344,29.0196256,17z/data=!3m1!4b1!4m6!3m5!1s0x14cab7a7f7967f29:0x558d44e6e1e3ac49!8m2!3d41.0132304!4d29.0222005!16s%2Fg%2F1ptxcj9y8" target="_blank" rel="noopener">Haritada göster</a></div></dd></div>
+<div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg>Çalışma saatleri</dt><dd>Her gün 08:00–18:00<br><span class="status" data-open-status data-opens="08:00" data-closes="18:00" data-tz="Europe/Istanbul" data-text-open="Şu an açık, 18:00'de kapanır" data-text-before="Şu an kapalı, 08:00'de açılır" data-text-after="Şu an kapalı, yarın 08:00'de açılır" aria-live="polite"></span></dd></div>
+</dl>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<div class="footer-top footer-top--wide">
+<div class="footer-brand"><svg viewBox="0 0 1938 248" role="img" aria-label="Uğur Mermer"><path fill-rule="evenodd" d="M335 12c-1 0-4 3-6 5c-4 5-8 8-11 9c-3 0-6-1-14-9c-5-5-7-6-11-5c-5 0-9 5-9 10c0 3 4 11 9 15c4 5 8 6 15 8c7 2 9 2 13 1c10-3 15-6 20-12c2-4 5-11 5-13c0-5-2-9-6-9c-3-1-3-1-5 0zM46 34c-19 0-33 0-33 0c0 0 0 2 0 4c0 4-1 4 4 4c6 1 9 4 11 10c2 3 2 4 2 36c0 18 0 41 0 52c0 11 0 21 0 24c1 3 1 8 2 12c0 4 1 8 1 9c0 0 1 2 1 4c0 2 1 4 1 4c0 1 1 3 2 5c3 5 4 7 7 12c7 8 19 17 29 20c13 4 24 6 38 6c15 0 27-2 41-7c16-6 27-16 33-29c3-6 6-18 7-26c0-3 1-25 1-58c0-43 0-52 0-56c1-2 1-4 1-5c0-1 2-7 4-9c2-2 4-4 7-4c3 0 4-1 4-1c1-1 1-6 0-6c-1-1-52-2-54-1c-1 1-1 1-1 4c0 1 0 3 0 3c1 1 2 1 4 1c4 0 8 3 10 5c2 3 3 5 4 12c0 5 0 100-1 106c0 3 0 7 0 10c-2 13-7 24-15 30c-1 0-2 1-2 2c-1 0-2 1-2 1c0 0-1 0-2 1c-1 0-2 1-3 1c-7 3-10 4-14 5c-3 0-6 1-8 1c-3 1-15 0-21-1c-10-3-19-8-24-13c-3-5-7-13-8-20c-2-11-2-15-2-70c-1-62-1-61 4-66c2-2 4-4 8-4c2 0 3-1 4-1c1-1 1-6 0-7c-1 0 0 0-40 0zM845 35c-1 0-1 1-1 3c0 3 0 3 5 4c5 0 7 2 10 7c2 3 4 14 3 19c-1 2-1 4-1 5c0 3-1 15-1 17c-1 1-1 5-1 9c-1 3-1 9-2 12c0 4-1 7-1 8c0 1-2 17-3 23c0 3-1 7-1 9c0 2 0 5-1 6c0 1 0 5-1 9c0 4 0 9-1 10c0 2-1 6-2 22c-2 19-6 25-16 26c-3 1-4 2-4 5c0 1 1 2 1 2c1 1 54 1 55 0c0 0 0-2 0-3c1-3 0-4-3-4c-2 0-6-1-8-3c-2-1-4-5-4-9c-1-4 1-32 2-40c1-1 1-6 2-10c0-4 0-9 1-10c0-1 0-5 0-9c1-5 1-10 2-11c0-2 0-6 1-9c0-2 0-6 1-8c0-1 0-5 0-8c2-13 2-16 2-16c1-2 2-1 3 1c0 2 2 5 3 8c2 3 3 6 3 6c0 0 2 3 3 7c8 15 11 22 13 27c3 5 5 11 11 22c2 4 5 11 7 15c2 4 4 9 5 11c1 2 2 5 3 7c4 9 5 11 11 23c3 7 6 13 7 13c1 1 3 1 5 0c1 0 2-1 2-3c1-1 4-7 6-12c3-6 5-11 6-11c0-1 0-2 0-2c1 0 2-2 2-4c3-6 5-11 12-25c3-7 6-12 6-13c0-1 2-5 5-10c2-4 4-9 5-11c1-4 7-14 9-19c1-2 4-8 7-13c3-6 6-12 7-15c3-6 3-6 4 5c1 5 1 10 2 11c0 2 0 5 0 7c1 4 3 19 4 29c0 2 1 8 1 13c1 5 2 10 2 11c0 0 0 4 0 9c1 4 1 10 2 12c0 2 0 8 0 13c1 8 1 8 0 11c-1 2-2 4-3 5c-1 2-4 4-8 5c-2 1-4 1-4 2c-1 0-1 4 0 5c0 0 12 0 36 1c40 0 36 0 36-4c1-3-1-4-3-4c-4 0-10-3-11-6c-3-3-5-11-5-15c0-1 0-2 0-3c-1-1-2-11-3-24c-1-5-1-10-2-11c0-2-1-6-1-9c-1-8-2-23-3-25c0-1-1-9-3-27c0-4-1-10-1-13c-1-4-1-9-1-11c0-3-1-7-1-9c-1-3-1-14 0-18c1-7 5-10 11-11c2 0 3-1 3-1c1-1 1-6 0-6c0-1-47-1-48 0c-1 0-3 4-8 17c-1 3-3 6-3 7c-1 1-2 4-3 7c-3 7-4 9-5 11c-1 1-1 2-1 3c0 0-1 2-3 7c-1 1-2 3-2 5c-1 1-3 6-6 11c-2 4-3 8-3 8c0 1-3 6-9 18c-5 11-7 15-11 24c-8 18-10 21-12 16c0-1-1-5-3-8c-2-3-3-6-3-6c0 0-1-2-2-4c-1-3-2-6-3-8c-1-2-4-7-6-11c-2-5-5-12-7-15c-1-3-4-9-5-12c-2-3-3-6-3-6c0 0 0-1 0-1c-1-1-2-4-4-7c-4-9-5-13-9-20c-1-3-3-7-4-10c-4-9-13-26-14-26c-1-1-50-1-50 0zM304 61c-6 1-15 2-21 4c-18 5-26 10-36 20c-5 5-9 10-9 11c0 0-1 1-2 3c-5 7-9 18-11 28c-3 13-3 31 0 45c2 7 6 18 9 23c1 1 2 3 2 4c1 2 10 12 14 15c7 6 16 12 23 14c8 3 18 5 23 6c2 0 5 1 6 1c1 0 7 1 16 1c14 0 23-1 31-3c1-1 3-1 5-1c9-2 27-9 28-11c1-1 1-9 1-27c0-29 0-28 4-32c2-2 3-3 6-4l3 0l0-3c0-2 0-4-1-4c-1-1-61-1-62 0c-1 0-1 4 0 5c1 0 3 1 5 1c3 1 7 3 9 6c1 3 2 6 2 8c0 2-1 11-1 21c0 21 0 20-3 22c-9 6-28 7-41 3c-2-1-5-2-6-2c-1-1-2-1-2-1c-2 0-11-7-14-10c-8-7-14-19-17-31c-1-2-2-5-2-6c-2-6-3-25-2-34c3-18 9-31 19-41c4-5 5-5 11-8c10-5 17-7 27-7c11 0 21 2 30 6c10 5 14 9 19 18c1 3 3 6 3 6c1 0 2 1 3 1c4 0 4 0 4-17c-1-21-1-21-2-22c0-1-2-1-5-1c-4-1-11-2-18-4c-13-3-15-3-30-3c-7 0-16 0-18 0zM438 66c-29 0-29 0-30 1c-1 1-1 4 0 5c0 1 1 1 4 1c3 1 6 2 8 5c2 3 2 4 2 48c0 59 0 58 3 69c3 14 9 23 19 29c9 5 18 9 29 10c14 2 13 2 24 2c6-1 11-1 11-1c0 0 2-1 4-1c2 0 5-1 6-1c1-1 2-1 3-1c7-2 20-9 25-14c5-4 11-13 13-19c4-13 5-16 5-70l0-46l1-3c2-4 5-6 8-6c2 0 3-1 4-1c1-1 1-6 0-7c-1 0-6 0-25 0c-26 0-24 0-24 4c0 3 0 4 4 4c6 1 10 4 11 11c0 4 1 87 0 92c-2 13-3 16-7 23c-6 8-16 15-26 16c-13 2-14 2-19 1c-11-2-21-6-25-12c-3-3-6-9-7-14c-2-8-2-11-2-61l0-47l1-3c2-4 5-5 10-6c2-1 3-1 4-2c0-1 0-4-1-5c0-1 0-1-33-1zM635 66l-41 0l0 2c-1 2-1 4 0 5c0 0 2 1 4 1c5 1 8 4 9 10c0 5 1 104 0 118c0 6 0 12 0 13c-1 5-5 8-10 9c-2 0-3 1-3 1c-1 1-1 5 0 6c1 1 62 1 63 0c0 0 0-1 0-2c1-3 0-4-5-5c-6-2-9-5-10-12c-1-5 0-50 0-51c1 0 4-1 8-1c9 1 9 1 13 7c5 8 10 16 11 19c1 1 3 4 4 6c2 2 4 6 4 7c1 2 3 4 4 5c1 2 2 3 2 4c1 3 7 10 10 13c2 3 4 4 8 6c2 1 5 2 7 2c1 1 3 1 4 2c3 1 11 2 22 2c11 0 12-1 12-5c0-3-1-3-5-4c-7-2-13-7-19-16c-7-10-16-24-17-26c-3-6-13-19-16-22c-2-2-3-3-3-3c0-1 2-1 3-1c4-1 12-5 16-8c8-7 12-12 17-24c3-8 2-25-3-32c0-2-1-3-2-4c-1-2-5-7-8-9c-2-2-12-7-13-7c0 0-1-1-3-1c-5-2-15-5-16-4c-1 0-2 0-4-1c-1 0-2 0-2 0c-1 0-19 0-41 0zM1673 66c-40 0-40 0-41 1c-1 1-1 5 0 6c0 0 2 1 3 1c1 0 3 0 4 1c2 0 4 3 6 7l1 2l0 66l0 65l-2 3c-2 4-3 5-7 6c-4 1-5 2-4 5c0 1 0 2 1 2c1 1 115 1 116 0c1 0 1-1 2-3c1-12 2-16 3-19c3-15 3-16 2-17c-2-1-6-1-7 1c-1 0-1 1-1 1c0 1-5 9-7 12c-3 3-5 5-9 7c-3 2-8 2-32 2c-17 0-20 0-21 0c0-1 0-4 0-31l0-30l18 0c20 0 20 0 24 3c2 2 4 4 4 7c1 4 2 4 5 4c2 0 3 0 3-1c0 0 0-9 0-21c0-19 0-19-1-20c-1-1-4 0-4 1c-1 0-1 1-1 3c0 3-2 5-5 7c-4 3-5 3-25 2c-13 0-18 0-18-1c0 0 0-10 0-28l0-28l25 0l26 0l2 1c4 2 4 3 6 5c1 2 3 8 3 9c0 2 1 3 3 4c1 0 2 0 3-1l2-1l0-15c0-14-1-16-1-17c-1-1-2-1-18-1c-10 0-35 0-58 0zM1106 67c0 0 0 1 0 3c0 3 0 3 1 4c0 0 2 0 3 0c3 0 7 3 9 7l1 2l0 66l0 67l-2 2c-1 4-3 5-7 6c-3 0-4 1-4 4c0 4-6 4 59 4c50 0 58 0 59-1c0 0 1-4 2-7c0-3 1-8 2-11c1-8 3-19 3-19c0-1-2-2-4-2c-2 0-3 0-5 4c-5 10-9 14-16 17l-4 3l-24 0c-22 0-23-1-24-1c-1-1-1-2-1-31c0-22 0-29 1-29c0-1 5-1 19-1l19 0l2 1c4 2 6 5 7 10c0 1 1 2 2 3c1 1 4 1 5 0c1-1 1-1 1-21l0-20l-1-1c-1 0-2 0-3 0c-2 0-2 0-2 3c-1 4-5 8-9 10c-3 1-39 1-40 0c-1-1-1-4-1-29c0-21 0-27 1-27c0-1 8-1 25-1l24 0l3 1c1 1 3 2 4 3c2 2 6 9 6 11c0 2 1 3 4 3c3 0 3 0 3-17c1-14 1-15 0-16c-1-1-2-1-59-1c-52 0-58 0-59 1zM1246 68c0 1 0 2 0 4c0 1 0 1 4 2c4 0 7 2 9 5l1 3l0 43c0 23 0 53 0 65c0 22 0 23-1 26c-2 5-5 8-10 8c-3 1-3 1-3 4c0 4-3 4 31 4c35-1 32 0 32-4c0-3-1-4-5-4c-5-1-8-4-10-10c0-4 0-53 1-54c0 0 3 0 7 0c7 0 8 0 9 1c0 1 4 6 4 7c1 1 1 2 2 3c1 1 4 6 6 10c2 3 5 8 6 10c1 2 3 4 3 5c0 0 1 2 2 3c1 1 2 3 2 3c0 0 1 2 2 4c1 2 3 4 4 5c1 3 7 9 10 12c6 4 15 8 22 9c4 0 27 0 27-1c1 0 1-1 1-3c0-3-1-4-4-5c-7-1-14-8-22-19c-2-3-4-7-4-7c0 0-1-1-2-2c-1-2-3-4-6-9c-2-3-10-16-14-21c-2-3-4-5-5-6c-2-2-1-3 3-4c6-2 10-5 16-10c9-9 16-22 15-33c-1-14-5-23-14-32c-5-5-10-8-22-11c-2-1-5-1-8-2c-3 0-6 0-7-1c-1 0-18 0-41 0l-40 0l-1 2zM1415 67c-1 0-2 4-1 5c0 1 1 2 3 2c4 0 8 2 11 7l1 2l0 12c0 6 0 16-1 22c0 6-1 14-1 18c0 3 0 7 0 7c-1 1-2 15-2 23c0 1-1 5-1 8c0 3-1 13-1 22c-2 18-2 20-5 24c-2 3-4 5-7 5c-3 1-5 2-4 5l0 2l9 1c13 0 38 0 39-1c0 0 0-1 0-3c0-2-1-3-4-4c-4 0-8-3-10-9c-1-5-1-13 0-36c1-8 1-15 1-17c0-5 1-11 2-15c0-2 0-9 1-17c0-8 1-14 1-15c0-2 1-1 2 1c0 1 2 6 5 12c7 14 19 37 21 43c3 7 6 12 11 23c6 12 8 16 10 21c1 2 2 4 2 5c0 0 1 2 2 5c3 6 2 6 5 7c4 0 5-1 7-5c1-2 2-5 3-7c1-1 2-4 3-6c1-2 3-5 3-7c1-2 3-5 4-7c1-2 2-5 3-7c1-3 2-6 3-8c1-2 2-4 2-4c0 0 18-37 21-42c3-5 10-21 11-23c1-1 2-3 3-2c0 0 1 22 1 26c0 1 0 4 0 7c2 12 3 60 2 67c-1 4-2 7-6 9c-2 1-3 2-4 2c-2 0-3 1-3 3c0 4-2 3 31 4c16 0 29 0 29-1c1 0 1-4 1-5c0-1-1-1-2-1c-5-1-9-4-11-10c-1-4-1-8-2-34c0-4-1-12-1-19c-1-6-1-17-2-23c-1-21-1-26-1-39c0-15 0-18 3-21c2-3 4-5 8-5c4-1 4-1 4-4c0-2 0-3-1-3c0-1-9-1-22-1c-24 0-23 0-25 3c0 1-1 4-2 6c-2 4-3 6-6 12c0 2-1 4-2 4c0 1-3 6-6 13c-3 6-6 13-7 14c-5 12-7 16-7 16c0 0-2 4-4 9c-2 5-5 10-5 11c-4 7-11 22-12 22c0 0-1 0-1 0c-1 0-23-45-24-48c0-1-1-3-2-5c-1-2-2-4-2-4c0-1-1-3-2-5c-1-2-3-6-3-8c-1-2-3-5-4-6c0-2-2-6-4-9c-1-4-5-10-7-15c-3-6-4-9-5-9c-2-1-45-1-46 0zM1770 67c-1 1-2 3-1 5c0 1 0 1 3 2c6 0 10 4 11 11c0 7 0 126 0 129c-2 6-6 11-11 11c-2 0-3 1-3 4c1 3-2 3 32 3c33-1 32 0 32-4c0-2-2-3-5-4c-6-1-8-3-10-9c-1-3-1-4-1-28c0-18 0-25 0-26c1 0 2-1 8-1l8 0l1 2c1 1 3 3 3 4c1 1 3 4 5 8c1 3 3 6 4 7c1 3 8 14 10 17c1 1 3 4 4 6c9 13 11 17 17 21c4 3 7 4 11 5c7 2 10 3 23 3c14-1 14-1 14-5c0-3 0-3-5-4c-5-2-9-4-14-11c-4-4-17-24-20-29c-2-3-3-6-4-7c-1-1-4-5-6-9c-3-4-6-8-7-9c-1-1-2-2-1-2c0-1 1-1 1-1c2 0 10-4 13-6c6-5 13-11 15-16c1-2 2-4 2-4c1-1 2-3 2-6c2-5 2-6 1-13c0-9-2-16-5-20c0-1 0-2-1-2c-1-3-6-9-8-11c-5-4-12-7-21-9c-6-2-12-3-55-3c-37 0-41 0-42 1zM642 82c0 1 0 64 1 64c1 1 19 1 24 0c2-1 4-1 4-1c1 0 3-1 6-2c8-5 13-12 15-24c1-7-1-18-4-24c-1-3-6-8-8-9c-7-3-8-4-23-4c-10 0-14 0-15 0zM1294 83c0 1 0 62 1 63c0 1 1 1 11 1c9 0 12 0 13-1c1 0 3 0 3 0c1 0 3-1 5-3c5-2 10-7 12-12c1-1 2-4 2-5c1-2 2-11 2-17c-2-14-7-21-18-26c-3-1-30-2-31 0zM1818 83c-1 0-1 8-1 31l0 31l1 1c1 1 3 1 12 1c10 0 11 0 14-1c1-1 3-1 3-1c2 0 8-4 11-7c3-3 5-5 7-11c1-4 2-13 2-16c-1-1-1-3-1-4c0-5-4-15-8-18c-3-2-9-5-11-5c-1 0-3-1-4-1c-1-1-24-1-25 0z"/></svg><p>1969'dan beri mezar yapımı, mezar taşı ve mermer işleri.</p></div>
+<nav aria-labelledby="ft-pages"><h2 id="ft-pages">Sayfalar</h2><ul><li><a href="./">Ana sayfa</a></li><li><a href="gallery.html">Galeri</a></li><li><a href="services.html">Hizmetler</a></li><li><a href="sss.html">Sık sorulan sorular</a></li><li><a href="contact.html">İletişim</a></li><li><a href="mezar-fiyatlari.html">Mezar fiyatları</a></li><li><a href="karacaahmet-mezar-yapimi.html">Karacaahmet'te mezar yapımı</a></li></ul></nav>
+<nav aria-labelledby="ft-svc"><h2 id="ft-svc">Hizmetler</h2><ul><li><a href="mezar-tasi-yapimi.html">Mezar taşı yapımı</a></li><li><a href="komple-mezar-yapimi.html">Komple mezar yapımı</a></li><li><a href="mezar-onarimi.html">Mezar onarımı</a></li><li><a href="mezar-temizligi.html">Mezar temizliği</a></li><li><a href="lahit-yapimi.html">Mezar içi lahit yapımı</a></li><li><a href="hayrat-cesme-yapimi.html">Hayrat çeşme yapımı</a></li></ul></nav>
+<div><h2>İletişim</h2><address><a href="tel:+905426952150"><span class="ltr-num" dir="ltr">0542 695 21 50</span></a><br><a href="https://wa.me/905426952150?text=Merhaba%2C%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.%20Bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp</a><br>Karacaahmet, Zeynep Kamil<br>Nuhkuyusu Caddesi No:25<br>Üsküdar / İstanbul<br>Her gün 08:00–18:00</address></div>
+<nav class="footer-langs" aria-labelledby="ft-langs"><h2 id="ft-langs">Diller</h2><ul><li><a href="services.html" hreflang="tr" lang="tr" data-lang="tr" aria-current="true">Türkçe</a></li><li><a href="en/services.html" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="ar/services.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li><li><a href="de/services.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="ru/services.html" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="zh/services.html" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li></ul></nav>
+</div>
+<div class="footer-bottom"><p>© <span data-year>2026</span> Uğur Mermer. Tüm hakları saklıdır.</p></div>
+</div>
+</footer>
+<aside aria-label="Hızlı iletişim">
+<div class="action-bar" data-action-bar>
+<a class="btn btn--ghost" href="tel:+905426952150"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>Arayın</a>
+<a class="btn btn--gilt" href="https://wa.me/905426952150?text=Merhaba%2C%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.%20Bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg class="icon icon--fill" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg>WhatsApp</a>
+</div>
+<a class="wa-float" data-wa-float href="https://wa.me/905426952150?text=Merhaba%2C%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.%20Bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp'tan yazın"><svg class="icon icon--fill" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg></a>
+</aside>
 </body>
 </html>

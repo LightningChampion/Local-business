@@ -1,0 +1,1136 @@
+{
+  "lang": "de",
+  "hreflang": "de",
+  "locale": "de_DE",
+  "dir": "ltr",
+  "name": "Deutsch",
+  "code": "DE",
+  "brand": "Uğur Mermer",
+  "phone": "+90 542 695 21 50",
+  "waText": "Guten Tag, ich habe Sie über Ihre Website gefunden und hätte gern einige Informationen.",
+  "summary": "Uğur Mermer ist ein 1969 gegründeter Betrieb für Grab- und Marmorarbeiten mit Sitz in Karacaahmet, Üsküdar, Istanbul. Er fertigt Grabsteine, komplette Grabanlagen, Grabkammern (Lahit) und Gedenkbrunnen aus Marmor und Granit und übernimmt Pflege, Reparatur und Reinigung von Gräbern.",
+  "knowsAbout": [
+    "Grabbau",
+    "Grabsteine",
+    "Marmorgräber",
+    "Granitgräber",
+    "Familiengräber",
+    "Grabreparatur",
+    "Grabreinigung und Grabpflege",
+    "Grabkammern",
+    "Gedenkbrunnen",
+    "Karacaahmet-Friedhof"
+  ],
+  "meta": {
+    "home": {
+      "title": "Grabsteine & Grabanlagen in Istanbul | Uğur Mermer",
+      "description": "Seit 1969: Grabsteine aus Marmor und Granit, komplette Grabanlagen, Grabkammern, Grabpflege, Reparatur und Reinigung. Sitz in Karacaahmet, Üsküdar, Istanbul."
+    },
+    "gallery": {
+      "title": "Grabmodelle und ausgeführte Arbeiten | Galerie | Uğur Mermer",
+      "description": "Gräber, Grabsteine, Gedenkbrunnen und Grabsanierungen aus Marmor und Granit von Uğur Mermer, Istanbul. Fragen Sie per WhatsApp mit der Modellnummer nach."
+    },
+    "services": {
+      "title": "Grabsteine, Grabanlagen, Grabpflege, Reparatur | Uğur Mermer",
+      "description": "Grabsteine, komplette Grabanlagen, Grabkammern (Lahit), Grabpflege, Reparatur und Reinigung sowie Gedenkbrunnen aus Marmor und Granit für Friedhöfe in Istanbul."
+    },
+    "contact": {
+      "title": "Kontakt und Anfahrt | Uğur Mermer, Karacaahmet, Istanbul",
+      "description": "Uğur Mermer: +90 542 695 21 50. Zeynep Kamil, Nuhkuyusu Caddesi No:25, Üsküdar, Istanbul. Täglich 08:00–18:00 geöffnet. Schreiben Sie uns per WhatsApp."
+    },
+    "notFound": {
+      "title": "Seite nicht gefunden | Uğur Mermer",
+      "description": "Die gesuchte Seite wurde möglicherweise verschoben oder entfernt."
+    },
+    "ogAlt": "Uğur Mermer – Grabanlagen und Marmorarbeiten seit 1969, Karacaahmet, Istanbul"
+  },
+  "ui": {
+    "skip": "Zum Inhalt springen",
+    "mainNav": "Hauptmenü",
+    "menu": "Menü",
+    "chooseLanguage": "Sprache wählen",
+    "homeLabel": "Uğur Mermer – Startseite",
+    "breadcrumb": "Sie befinden sich hier",
+    "call": "Anrufen",
+    "whatsapp": "WhatsApp",
+    "writeWhatsapp": "Per WhatsApp schreiben",
+    "whatsappFloat": "Per WhatsApp schreiben",
+    "directions": "Route planen",
+    "openMaps": "Auf der Karte zeigen",
+    "quickContact": "Schneller Kontakt",
+    "updated": "Zuletzt aktualisiert:",
+    "detailsFor": "Mehr zu: {service}",
+    "related": "Weitere Leistungen und Ratgeber",
+    "photos": "Beispiele dieser Arbeit",
+    "photosText": "Die Fotos zeigen unsere eigenen Arbeiten. Tippen Sie auf ein Foto, um es in der Galerie groß zu öffnen.",
+    "allPhotos": "Zur ganzen Galerie",
+    "questions": "Häufige Fragen",
+    "onThisPage": "Auf dieser Seite"
+  },
+  "nav": {
+    "home": "Startseite",
+    "gallery": "Galerie",
+    "services": "Leistungen",
+    "faq": "FAQ",
+    "contact": "Kontakt"
+  },
+  "facts": {
+    "hours": "Täglich 08:00–18:00",
+    "place": "Karacaahmet, Üsküdar",
+    "stone": "Marmor und Granit"
+  },
+  "address": {
+    "label": "Adresse",
+    "lines": [
+      "Karacaahmet, Zeynep Kamil",
+      "Nuhkuyusu Caddesi No:25",
+      "Üsküdar, Istanbul"
+    ]
+  },
+  "hours": {
+    "label": "Öffnungszeiten",
+    "value": "Täglich 08:00–18:00",
+    "open": "Jetzt geöffnet",
+    "closed": "Jetzt geschlossen",
+    "closesAt": "schließt um 18:00",
+    "opensAt": "öffnet um 08:00",
+    "opensTomorrow": "öffnet morgen um 08:00",
+    "sep": ", "
+  },
+  "home": {
+    "hero": {
+      "kicker": "Grab- und Marmorarbeiten seit 1969",
+      "title": "Qualität und Verlässlichkeit bei Grabbau, Grabpflege, Grabreparatur und Marmorarbeiten",
+      "lead": [
+        "Unser Betrieb mit Sitz in Karacaahmet steht für hochwertige Handwerksarbeit und sorgfältige Ausführung: bei Grabsteinen, kompletten Grabanlagen, Grabkammern (Lahit) und Marmorarbeiten ebenso wie bei Pflege, Reparatur und Reinigung von Gräbern.",
+        "Bei jeder Arbeit stehen Haltbarkeit, Ästhetik und Sorgfalt an erster Stelle. So entstehen langlebige, makellose Lösungen, die dem Andenken an Ihre Liebsten gerecht werden."
+      ],
+      "imageAlt": "Ein Grab aus weißem Marmor zwischen Bäumen"
+    },
+    "work": {
+      "title": "Beispiele unserer Arbeit",
+      "text": "Gräber aus Marmor und Granit, Grabsteine, Gedenkbrunnen und alte Gräber, die wir erneuert haben.",
+      "more": "Zur ganzen Galerie",
+      "count": "{n} Fotos"
+    },
+    "services": {
+      "title": "Unsere Leistungen",
+      "text": "Von der neuen Grabanlage bis zur Reparatur eines alten Grabes. Zu jeder Leistung gibt es eine eigene Seite mit Ablauf und Möglichkeiten.",
+      "more": "Leistungen im Detail"
+    },
+    "about": {
+      "title": "Über Uğur Mermer",
+      "paragraphs": [
+        "Uğur Mermer fertigt seit 1969 Grabanlagen und arbeitet mit Marmor. Unser Sitz ist in Karacaahmet, Üsküdar, Nuhkuyusu Caddesi Nr. 25. Wir haben täglich von 08:00 bis 18:00 Uhr geöffnet und arbeiten auf Friedhöfen in ganz Istanbul.",
+        "Wir fertigen Grabsteine, komplette Grabanlagen, Grabkammern und Gedenkbrunnen und übernehmen Reparatur und Reinigung von Gräbern. Wir arbeiten mit Marmor und Granit, auch in Kombination.",
+        "Vor Beginn der Arbeiten legen wir Modell, Maße, Stein und Inschrift gemeinsam mit Ihnen fest; der Preis richtet sich nach dieser Auswahl. Wie der Preis zustande kommt, erklären wir auf der Seite [Grabkosten](@prices)."
+      ],
+      "points": [
+        {
+          "title": "Klare Auskunft",
+          "text": "Wir informieren Sie vor Beginn über Modell, Stein, Ablauf und Preis."
+        },
+        {
+          "title": "Gut erreichbar",
+          "text": "Besuchen Sie uns in Karacaahmet oder erreichen Sie uns per Telefon und WhatsApp."
+        },
+        {
+          "title": "Saubere Übergabe",
+          "text": "Nach dem Aufbau wird die Umgebung des Grabes gereinigt und das Grab übergeben."
+        }
+      ],
+      "imageAlt": "Grabstein aus weißem Marmor mit arabischer Kalligrafie"
+    },
+    "process": {
+      "title": "So läuft es ab",
+      "steps": [
+        {
+          "title": "Kontakt aufnehmen",
+          "text": "Rufen Sie an oder schreiben Sie per WhatsApp. Nennen Sie uns den Friedhof und Ihr Anliegen und senden Sie, falls vorhanden, ein Foto des Grabes."
+        },
+        {
+          "title": "Modell, Stein und Preis",
+          "text": "Anhand von Beispielen wählen wir gemeinsam Modell, Maße und Stein. Der Preis richtet sich nach dieser Auswahl."
+        },
+        {
+          "title": "Inschrift und Genehmigung",
+          "text": "Sie geben den Text der Inschrift frei. Wir sagen Ihnen, welche Unterlagen für die Baugenehmigung der Friedhofsverwaltung nötig sind."
+        },
+        {
+          "title": "Fertigung und Übergabe",
+          "text": "Nach Abschluss der Steinarbeiten wird das Grab vor Ort aufgebaut und mit gereinigter Umgebung übergeben."
+        }
+      ]
+    }
+  },
+  "contactBand": {
+    "title": "Kontaktieren Sie uns für Informationen",
+    "text": "Bei Fragen zu Preisen, Modellen oder zum Ablauf rufen Sie uns an oder schreiben Sie per WhatsApp.",
+    "phoneLabel": "Telefon",
+    "waLabel": "WhatsApp",
+    "waAction": "Nachricht senden"
+  },
+  "serviceList": [
+    {
+      "id": "mezar-tasi",
+      "title": "Grabsteine",
+      "short": "Grabsteine aus Marmor oder Granit mit Namen, Daten, Gebeten, Kalligrafie und Fotos.",
+      "text": "Wir fertigen Grabsteine aus Marmor oder Granit in der gewünschten Größe und Form. Neben Namen, Daten und Gebeten können auch Kalligrafie, Symbole und Fotos in den Stein eingearbeitet werden.",
+      "points": [
+        "Fertigung nach Maß und Modell",
+        "Namen, Daten, Gebete und Kalligrafie",
+        "Vergoldete Schrift, Symbole und Fotos"
+      ],
+      "imageAlt": "Grabstein aus weißem Marmor mit eingravierter Inschrift"
+    },
+    {
+      "id": "komple-mezar",
+      "title": "Komplette Grabanlagen",
+      "short": "Wir bauen das ganze Grab aus Marmor und Granit: Einfassung, Grabstein und Abdeckung.",
+      "text": "Wir planen und bauen Einfassung, Grabstein und Oberteil des Grabes gemeinsam. Möglich sind Marmor, Granit oder beides, als offene (bepflanzbare) und geschlossene Modelle.",
+      "points": [
+        "Marmor, Granit oder kombiniert",
+        "Offene, geschlossene und halb geschlossene Modelle",
+        "Einzel- und Familiengräber"
+      ],
+      "imageAlt": "Komplette Grabanlage aus weißem Marmor und schwarzem Granit"
+    },
+    {
+      "id": "onarim",
+      "title": "Grabreparatur",
+      "short": "Wir reparieren Gräber, die gebrochen, gerissen, verschoben oder abgesackt sind.",
+      "text": "Wir ersetzen gebrochene und gerissene Teile, setzen verschobene oder abgesackte Steine neu und frischen verblasste Inschriften auf.",
+      "points": [
+        "Austausch gebrochener und gerissener Teile",
+        "Neusetzen verschobener und abgesackter Steine",
+        "Erneuerung der Schrift und Oberflächenreinigung"
+      ],
+      "imageAlt": "Ein saniertes Grab vorher und nachher"
+    },
+    {
+      "id": "temizlik",
+      "title": "Grabreinigung",
+      "short": "Wir reinigen nachgedunkelte, bemooste und fleckige Gräber mit steingerechten Methoden.",
+      "text": "Wir reinigen Gräber aus Marmor und Granit, die nachgedunkelt, bemoost oder fleckig sind, und schleifen und polieren Marmoroberflächen bei Bedarf.",
+      "points": [
+        "Reinigung der Steinoberfläche",
+        "Entfernung von Moos, Flecken und Schmutz",
+        "Bei Bedarf Schleifen und Polieren"
+      ],
+      "imageAlt": "Grabstein mit Bogen vor und nach der Reinigung"
+    },
+    {
+      "id": "lahit",
+      "title": "Grabkammern (Lahit)",
+      "short": "Wir bauen einfache oder doppelte Grabkammern im Grab, passend zur Grabstelle.",
+      "text": "Wir bauen die Grabkammer (Lahit) im Grab, passend zu den Maßen der Grabstelle. Bei Familiengräbern ermöglicht eine doppelte Grabkammer später eine zweite Bestattung in derselben Grabstelle.",
+      "points": [
+        "Einfache und doppelte Grabkammern",
+        "Passend zur Grabstelle",
+        "Bereit für den Grabaufbau"
+      ],
+      "imageAlt": "Schnittzeichnung der Grabkammer unter dem Grab"
+    },
+    {
+      "id": "cesme",
+      "title": "Gedenkbrunnen",
+      "short": "Wir bauen Brunnen aus Marmor und Granit, die im Namen eines Angehörigen gestiftet werden.",
+      "text": "Wir bauen gestiftete Brunnen (Hayrat) aus Marmor und Granit für Friedhöfe oder andere genehmigte Orte. Auf der Inschrifttafel steht, in wessen Namen der Brunnen gestiftet wurde.",
+      "points": [
+        "Schlichte oder verzierte Modelle",
+        "Marmor, Granit oder kombiniert",
+        "Inschrifttafel"
+      ],
+      "imageAlt": "Gedenkbrunnen aus weißem Marmor mit Inschrift auf schwarzem Granit"
+    }
+  ],
+  "services": {
+    "title": "Grabanlagen, Grabsteine, Reparatur und Reinigung",
+    "lead": "Von unserem Sitz in Karacaahmet, Üsküdar, aus arbeiten wir auf Friedhöfen in ganz Istanbul. Für alle Arbeiten verwenden wir Marmor und Granit. Zu jeder Leistung gibt es eine eigene Seite mit Ablauf, Möglichkeiten und häufigen Fragen.",
+    "jump": "Leistungen",
+    "beforeAfter": "Vorher und nachher",
+    "ask": "Zu dieser Leistung anfragen",
+    "askText": "Guten Tag, ich habe Sie über Ihre Website gefunden und hätte gern Informationen zu: {service}.",
+    "materials": {
+      "title": "Marmor oder Granit?",
+      "text": "Beide Steine sind im Grabbau verbreitet, und viele Gräber verbinden beide.",
+      "items": [
+        {
+          "name": "Marmor",
+          "text": "Weiße und helle Töne wirken klassisch. Marmor ist weicher als Granit und eignet sich daher gut für Inschriften, Reliefs und Ornamente. Im Freien kann er mit der Zeit matt werden und braucht regelmäßige Reinigung."
+        },
+        {
+          "name": "Granit",
+          "text": "Härter und widerstandsfähiger als Marmor. Granit wird von Regen und Schmutz weniger angegriffen und behält seinen Glanz länger. Für Gräber werden meist schwarze und graue Töne verwendet."
+        }
+      ]
+    }
+  },
+  "faqTeaser": {
+    "title": "Häufige Fragen",
+    "text": "Kurze Antworten auf die häufigsten Fragen zu Preisen, Genehmigungen, Material und Ablauf.",
+    "more": "Alle Fragen ansehen",
+    "ids": [
+      "fiyat-nasil-belirlenir",
+      "izin-gerekir-mi",
+      "mermer-mi-granit-mi",
+      "uzaktan"
+    ]
+  },
+  "faqPage": {
+    "meta": {
+      "title": "Grabbau in Istanbul: Häufige Fragen (FAQ) | Uğur Mermer",
+      "description": "Preise, Dauer, Genehmigungen und Unterlagen für den Grabbau in Istanbul, Marmor oder Granit, Grabinschrift, Pflege, Reparatur und Grabkammern: Antworten."
+    },
+    "crumb": "Häufige Fragen",
+    "title": "Häufige Fragen zum Grabbau in Istanbul",
+    "lead": "Antworten auf die häufigsten Fragen zu Preisen, Dauer, Genehmigungen, Material, Inschrift, Pflege, Reparatur und Grabkammern. Bei allen anderen Fragen erreichen Sie uns per Telefon oder WhatsApp.",
+    "jump": "Themen",
+    "groups": [
+      {
+        "id": "fiyat",
+        "title": "Preise",
+        "items": [
+          {
+            "id": "fiyat-nasil-belirlenir",
+            "q": "Wie wird der Preis eines Grabes bestimmt?",
+            "a": [
+              "Vier Dinge bestimmen den Preis: **die Steinart** (Marmor, Granit oder beides), **Größe und Modell des Grabes**, **Schrift und Verzierung** (Vergoldung, Kalligrafie, Fotos) und **zusätzliche Arbeiten** (eine Grabkammer, das Entfernen eines alten Grabes).",
+              "Senden Sie uns per WhatsApp den Namen des Friedhofs, ein Foto des Grabes und das gewünschte Modell, dann nennen wir Ihnen einen Preis. Mehr dazu auf der Seite [Grabkosten](@prices)."
+            ]
+          },
+          {
+            "id": "mermer-granit-fiyat",
+            "q": "Ist ein Granitgrab teurer als ein Marmorgrab?",
+            "a": "Bei gleicher Größe und gleichem Modell ist ein Granitgrab meist teurer als ein Marmorgrab. Granit ist härter, deshalb erfordern Zuschnitt, Politur und Schrift mehr Arbeit. Bei kombinierten Gräbern hängt der Preis davon ab, welche Teile aus Granit sind."
+          },
+          {
+            "id": "mezar-yeri-ucreti",
+            "q": "Sind die Kosten für die Grabstelle im Preis enthalten?",
+            "a": "Nein. In Istanbul sind Grabstellen und die Nutzungsbescheinigung für die Grabstelle Sache der Großstadtverwaltung Istanbul (İBB). Von der İBB für eine reguläre Bestattung zugewiesene Grabstellen sind kostenlos; von der Familie gewählte oder im Voraus erworbene Grabstellen werden nach dem Tarif der İBB berechnet. Für die Baugenehmigung wird ebenfalls eine Gebühr an die Stadt gezahlt. Diese Kosten kommen zum Preis für den Bau des Grabes hinzu."
+          }
+        ]
+      },
+      {
+        "id": "sure",
+        "title": "Dauer und Zeitpunkt",
+        "items": [
+          {
+            "id": "kac-gunde",
+            "q": "Wie lange dauert der Bau eines Grabes?",
+            "a": "Das hängt vom Stein, vom Modell, vom Umfang der Inschrift und davon ab, wann die Baugenehmigung erteilt wird. Granit und verzierte Arbeiten dauern länger als schlichter Marmor. Sobald Modell, Stein und Inschrift feststehen, nennen wir Ihnen einen Liefertermin."
+          },
+          {
+            "id": "defin-sonrasi",
+            "q": "Wann kann das Grab nach der Bestattung gebaut werden?",
+            "a": "Zuerst müssen die Nutzungsbescheinigung für die Grabstelle vorliegen und die Baugenehmigung der Friedhofsverwaltung erteilt sein. Nach einer frischen Bestattung muss sich außerdem der Boden setzen; wie lange das dauert, hängt vom Boden und von der Jahreszeit ab. Wir sehen uns das Grab an und sagen Ihnen, wann wir beginnen können."
+          }
+        ]
+      },
+      {
+        "id": "izin",
+        "title": "Genehmigungen und Unterlagen",
+        "items": [
+          {
+            "id": "izin-gerekir-mi",
+            "q": "Braucht man in Istanbul eine Genehmigung für den Bau eines Grabes?",
+            "a": "Ja. Auf den Friedhöfen der İBB wird bei der zuständigen Friedhofsverwaltung eine **Baugenehmigung für das Grab** (mezar inşaat ruhsatı) eingeholt. Ohne Genehmigung darf auf dem Friedhof nicht gebaut werden. Ob Reparatur- oder Sanierungsarbeiten eine Genehmigung brauchen, hängt von der Arbeit ab; das klären wir vor Beginn."
+          },
+          {
+            "id": "hangi-belgeler",
+            "q": "Welche Unterlagen braucht man für die Baugenehmigung?",
+            "a": [
+              "In der Regel: die **Nutzungsbescheinigung für die Grabstelle** (mezar yeri kullanma belgesi, umgangssprachlich „Grabbrief“), den **Vertrag** mit dem Steinmetz, der das Grab baut, und den **Ausweis** der antragstellenden Person.",
+              "Der Antrag wird bei der für das Grab zuständigen Friedhofsverwaltung gestellt, und es wird eine Gebühr gezahlt. Die Genehmigung bleibt während der Arbeiten beim Steinmetz. Da sich die Liste der Unterlagen ändern kann, empfehlen wir, sie vor dem Antrag bei der Friedhofsverwaltung zu bestätigen."
+            ]
+          },
+          {
+            "id": "mezar-tapusu",
+            "q": "Was ist die Nutzungsbescheinigung für die Grabstelle und wo bekommt man sie?",
+            "a": "Die Nutzungsbescheinigung zeigt, wer eine Grabstelle nutzen darf. Sie ist kein Eigentumstitel; Grabstellen können nicht zwischen Privatpersonen gekauft oder verkauft werden. In Istanbul wird sie von den Verwaltungen der Friedhofsabteilung der İBB ausgestellt. Den Antrag stellen meist die nächsten Angehörigen der verstorbenen Person."
+          },
+          {
+            "id": "olculer",
+            "q": "Darf ein Grab beliebig groß sein?",
+            "a": "Nein. Die Größe des Grabes richtet sich nach der Grabstelle und den Regeln des Friedhofs; das Grab darf nicht auf Nachbargräber oder Wege ragen. Familiengräber und mehrstöckige Grabkammern brauchen die Genehmigung der Friedhofsverwaltung. Wir messen vor Ort und planen das Modell danach."
+          }
+        ]
+      },
+      {
+        "id": "malzeme",
+        "title": "Material und Modell",
+        "items": [
+          {
+            "id": "mermer-mi-granit-mi",
+            "q": "Was ist haltbarer, Marmor oder Granit?",
+            "a": [
+              "Granit ist haltbarer. Er ist härter als Marmor, daher kratzfester, wird von Regen und Reinigungsmitteln weniger angegriffen und behält seinen Glanz länger.",
+              "Marmor ist ein weicherer Stein; im Freien kann er mit der Zeit matt werden und vergilben, hält bei regelmäßiger Reinigung aber viele Jahre. Viele Gräber verbinden beide Steine, zum Beispiel ein Körper aus weißem Marmor mit Einfassung und Grabstein aus Granit."
+            ]
+          },
+          {
+            "id": "renkler",
+            "q": "Welche Steine und Farben gibt es?",
+            "a": "Am häufigsten verwenden wir weißen Marmor, schwarzen Granit und grauen Granit. Gräber, die weißen Marmor mit schwarzem Granit kombinieren, sind ebenfalls häufig. Senden Sie uns einfach die Nummer eines Modells aus der [Galerie](@gallery), das Ihnen gefällt."
+          },
+          {
+            "id": "aile-mezari",
+            "q": "Bauen Sie auch Familiengräber?",
+            "a": "Ja. Bei Familiengräbern können mehrere Namen auf einem Grabstein oder auf getrennten Steinen stehen, und im Grab kann eine mehrstöckige Grabkammer gebaut werden. Die Größe richtet sich nach der Grabstelle und den Regeln des Friedhofs. Beispiele für Familiengräber finden Sie in der [Galerie](@gallery)."
+          }
+        ]
+      },
+      {
+        "id": "yazi",
+        "title": "Inschrift und Verzierung",
+        "items": [
+          {
+            "id": "neler-yazilir",
+            "q": "Was kann auf einem Grabstein stehen?",
+            "a": "Üblich sind der vollständige Name, Geburts- und Sterbedatum und ein kurzes Gebet wie „Ruhuna Fatiha“ (eine Fatiha für die Seele des Verstorbenen). Auf Wunsch kommen Verse, arabische Kalligrafie, ein Familienname, Symbole und ein Foto hinzu. Die Gestaltung wird vor der Ausführung mit Ihnen abgestimmt."
+          },
+          {
+            "id": "yaldiz",
+            "q": "Wie wird die Schrift ausgeführt, und verblasst die Vergoldung?",
+            "a": "Die Buchstaben werden in den Stein vertieft oder erhaben gearbeitet und auf Wunsch vergoldet (goldfarben ausgemalt). Im Freien kann die Vergoldung über die Jahre verblassen oder abblättern. Verblasste Schrift lässt sich neu ausmalen; auch dafür können Sie uns ansprechen."
+          },
+          {
+            "id": "fotograf",
+            "q": "Kann ein Foto auf dem Grabstein angebracht werden?",
+            "a": "Ja, ein Foto kann am Grabstein angebracht werden. Entscheidend für das Ergebnis ist vor allem die Schärfe des Fotos. Senden Sie uns das Foto per WhatsApp, dann sagen wir Ihnen, ob es geeignet ist."
+          }
+        ]
+      },
+      {
+        "id": "bakim",
+        "title": "Pflege, Reparatur und Reinigung",
+        "items": [
+          {
+            "id": "mezar-bakimi",
+            "q": "Was umfasst die Grabpflege?",
+            "a": "Zur Grabpflege gehören die Reinigung des Steins, das Entfernen von Moos, Flecken und Kalkspuren, das Säubern der Fugen von Schmutz und Unkraut und das Herrichten der Erdfläche. Bei Bedarf wird Marmor geschliffen und poliert und verblasste Schrift neu ausgemalt; gebrochene, gerissene oder abgesackte Teile werden repariert. Mehr dazu unter [Grabreinigung und Grabpflege](@svc-temizlik) und [Grabreparatur](@svc-onarim)."
+          },
+          {
+            "id": "eski-mezar-onarim",
+            "q": "Kann ein altes, abgesacktes oder gerissenes Grab repariert werden?",
+            "a": "In den meisten Fällen ja. Gebrochene oder gerissene Teile werden ersetzt, verschobene oder abgesackte Steine abgenommen und neu gesetzt, die Fugen gefüllt und die Oberfläche gereinigt. Bei großen Schäden kann ein Neubau die bessere Lösung sein. Senden Sie uns ein Foto des Grabes, dann sagen wir Ihnen, was sinnvoll ist. Mehr dazu unter [Grabreparatur](@svc-onarim)."
+          },
+          {
+            "id": "temizlik-sikligi",
+            "q": "Wie oft sollte ein Grab gereinigt werden?",
+            "a": "Für die meisten Gräber reicht eine Reinigung ein- bis zweimal im Jahr; Gräber unter Bäumen und Gräber aus weißem Marmor verschmutzen schneller. Auf Marmor dürfen keine säurehaltigen Reiniger wie Salzsäure (tuz ruhu) verwendet werden, weil sie die Oberfläche angreifen. Mehr dazu unter [Grabreinigung](@svc-temizlik)."
+          }
+        ]
+      },
+      {
+        "id": "lahit-cesme",
+        "title": "Grabkammern und Gedenkbrunnen",
+        "items": [
+          {
+            "id": "lahit-nedir",
+            "q": "Was ist eine Grabkammer (Lahit) und wozu dient sie?",
+            "a": "Eine Grabkammer ist ein geschlossener Raum im Grab, in den der Verstorbene gelegt wird; die Seiten werden gemauert und mit Platten abgedeckt. Sie verhindert, dass die Erde direkt auf den Leichnam drückt, und hilft, das Grab eben zu halten. In Istanbul können einfache und doppelte Grabkammern gebaut werden; eine doppelte Grabkammer ermöglicht später die Bestattung eines zweiten Familienmitglieds in derselben Grabstelle. Mehr dazu unter [Grabkammern](@svc-lahit)."
+          },
+          {
+            "id": "hayrat-cesme",
+            "q": "Kann man einen gestifteten Brunnen (Hayrat-Brunnen) bauen lassen?",
+            "a": "Ja. Wir bauen gestiftete Brunnen aus Marmor und Granit; auf der Inschrifttafel steht, in wessen Namen der Brunnen errichtet wurde. Für den Standort ist eine Erlaubnis der zuständigen Stelle nötig (etwa Friedhofsverwaltung, Gemeinde oder Moscheeverein), und der Wasseranschluss muss vorher geplant werden. Mehr dazu unter [Gedenkbrunnen](@svc-cesme)."
+          }
+        ]
+      },
+      {
+        "id": "bolge",
+        "title": "Gebiet, Anfahrt und Abwicklung aus der Ferne",
+        "items": [
+          {
+            "id": "hangi-mezarliklar",
+            "q": "Auf welchen Friedhöfen arbeiten Sie?",
+            "a": "Wir arbeiten auf Friedhöfen in ganz Istanbul. Da unser Sitz in Karacaahmet ist, sind wir am häufigsten auf dem Karacaahmet-Friedhof und anderen Friedhöfen in Üsküdar tätig; für jeden anderen Friedhof nennen Sie uns einfach dessen Namen. Zu Karacaahmet siehe [Grabbau auf dem Karacaahmet-Friedhof](@karacaahmet)."
+          },
+          {
+            "id": "uzaktan",
+            "q": "Ich lebe im Ausland oder in einer anderen Stadt. Kann ich alles aus der Ferne erledigen?",
+            "a": "Der größte Teil der Abstimmung ist per Telefon und WhatsApp möglich. Senden Sie uns den Ort des Grabes (Friedhof, Block und Parzelle) und, falls vorhanden, ein Foto; Modell, Stein und Inschrift können wir schriftlich abstimmen. Die Baugenehmigung wird auf den Namen der Person ausgestellt, die die Nutzungsbescheinigung für die Grabstelle besitzt; wir erklären Ihnen, wie der Antrag gestellt wird."
+          },
+          {
+            "id": "mezar-yeri-bulma",
+            "q": "Ich weiß nicht, wo das Grab liegt. Wie finde ich es?",
+            "a": "Block und Parzelle des Grabes stehen auf der Nutzungsbescheinigung für die Grabstelle. Wenn Sie sie nicht haben, erfahren Sie die Angaben bei der zuständigen Friedhofsverwaltung mit den Daten der verstorbenen Person."
+          },
+          {
+            "id": "calisma-saatleri",
+            "q": "Wann haben Sie geöffnet, und wo finde ich Sie?",
+            "a": "Wir haben täglich von 08:00 bis 18:00 Uhr geöffnet. Unsere Adresse: Zeynep Kamil Mah., Nuhkuyusu Cad. No:25, Karacaahmet, Üsküdar / Istanbul. Rufen Sie vor Ihrem Besuch unter [+90 542 695 21 50](tel:+905426952150) an oder schreiben Sie uns per WhatsApp. Karte und Anfahrt finden Sie auf der [Kontaktseite](@contact)."
+          }
+        ]
+      }
+    ]
+  },
+  "pricePage": {
+    "meta": {
+      "title": "Was kostet ein Grab in Istanbul? Preisfaktoren | Uğur Mermer",
+      "description": "Wovon der Preis eines Grabes abhängt: Stein, Größe, Modell, Inschrift und Grabkammer. Dazu amtliche Gebühren und wie Sie ein Angebot erhalten."
+    },
+    "crumb": "Grabkosten",
+    "title": "Wovon hängt der Preis eines Grabes ab?",
+    "lead": "Der Preis für den Bau eines Grabes hängt von der Steinart, von Größe und Modell des Grabes sowie von Inschrift und Verzierung ab. Senden Sie uns ein Foto des Grabes und das gewünschte Modell per WhatsApp, dann nennen wir Ihnen einen Preis.",
+    "sections": [
+      {
+        "id": "etkenler",
+        "h": "Was den Preis eines Grabes beeinflusst",
+        "p": "Die Tabelle zeigt, wie sich die einzelnen Entscheidungen auf den Preis eines Grabes auswirken.",
+        "table": {
+          "caption": "Faktoren, die den Preis eines Grabes beeinflussen",
+          "head": [
+            "Faktor",
+            "Wirkung auf den Preis"
+          ],
+          "rows": [
+            [
+              "Steinart",
+              "Bei gleicher Größe ist Granit meist teurer als Marmor. Bei kombinierten Gräbern hängt der Preis davon ab, welche Teile aus Granit sind."
+            ],
+            [
+              "Stärke des Steins",
+              "Dickerer Stein ist teurer und hält länger."
+            ],
+            [
+              "Größe",
+              "Je größer das Grab, desto mehr Stein und Arbeit. Familiengräber sind teurer als Einzelgräber."
+            ],
+            [
+              "Modell",
+              "Ein offenes Grab mit Pflanzfläche braucht weniger Stein als ein geschlossenes. Ornamente, Reliefs und Säulen erhöhen den Preis."
+            ],
+            [
+              "Inschrift und Verzierung",
+              "Länge des Textes, Kalligrafie, Vergoldung, Symbole und Fotos wirken sich auf den Preis aus."
+            ],
+            [
+              "Grabkammer",
+              "Eine Grabkammer (Lahit) im Grab wird gesondert berechnet; eine doppelte ist teurer als eine einfache."
+            ],
+            [
+              "Entfernen eines alten Grabes",
+              "Steht auf der Grabstelle ein altes Grab, sind Abbau und Abtransport zusätzliche Arbeit."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "resmi-ucretler",
+        "h": "Amtliche Gebühren, die nicht im Preis enthalten sind",
+        "p": [
+          "Grabstellen und die Nutzungsbescheinigung für die Grabstelle sind Sache der Großstadtverwaltung Istanbul (İBB). Von der İBB für eine reguläre Bestattung zugewiesene Grabstellen sind kostenlos; die Gebühren für von der Familie gewählte oder im Voraus erworbene Grabstellen legt der Rat der İBB jedes Jahr fest.",
+          "Auch für die Baugenehmigung des Grabes wird eine Gebühr an die Stadt gezahlt. Diese Kosten kommen zum Preis für den Bau des Grabes hinzu."
+        ]
+      },
+      {
+        "id": "mermer-granit",
+        "h": "Ist ein Marmorgrab oder ein Granitgrab günstiger?",
+        "p": [
+          "Bei gleicher Größe und gleichem Modell ist ein Marmorgrab meist günstiger. Granit ist härter, die Bearbeitung dauert länger und der Preis ist höher; dafür braucht Granit weniger Pflege und behält sein Aussehen länger.",
+          "Um das Budget auszugleichen, wählen viele Familien kombinierte Modelle mit einem Körper aus weißem Marmor und Grabstein und Einfassung aus Granit. Die Unterschiede der Steine erklärt die Frage [Marmor oder Granit](@faq#mermer-mi-granit-mi)."
+        ]
+      },
+      {
+        "id": "fiyat-almak",
+        "h": "Was sollten Sie für ein Angebot schicken?",
+        "ol": [
+          "Name des Friedhofs und Lage des Grabes (Block, Parzelle)",
+          "Ein Foto des jetzigen Zustands (falls vorhanden)",
+          "Die Nummer des gewünschten Modells aus der [Galerie](@gallery) oder ein Beispielfoto",
+          "Den gewünschten Stein: Marmor, Granit oder kombiniert",
+          "Den Text der Inschrift"
+        ],
+        "after": "Diese Angaben können Sie per [WhatsApp](https://wa.me/905426952150) schicken oder Sie rufen uns unter [+90 542 695 21 50](tel:+905426952150) an. Bei Bedarf messen wir am Grab nach und bestätigen dann den Preis."
+      },
+      {
+        "id": "sabit-liste",
+        "h": "Warum gibt es keine feste Preisliste?",
+        "p": "Jede Grabstelle hat ihre eigene Größe und ihren eigenen Untergrund, und Familien wählen unterschiedliche Modelle, Steine und Inschriften. Selbst dasselbe Modell kostet je nach Stein und Schrift unterschiedlich viel. Deshalb berechnen wir den Preis nach Ihrer Grabstelle und Ihrer Auswahl statt nach einer allgemeinen Liste."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Muss ich für ein Angebot in Ihre Werkstatt kommen?",
+        "a": "Nein. Sie erhalten einen Preis, wenn Sie uns Fotos und Angaben per WhatsApp schicken. Gern können Sie uns aber auch täglich zwischen 08:00 und 18:00 Uhr in unserer Werkstatt in Karacaahmet besuchen."
+      },
+      {
+        "q": "Kann ich nur einen Grabstein bestellen?",
+        "a": "Ja. Ist der Rest des Grabes in gutem Zustand, können Sie nur den Grabstein erneuern lassen; das kostet weniger als eine komplette Grabanlage. Mehr dazu unter [Grabsteine](@svc-mezar-tasi)."
+      },
+      {
+        "q": "Ist es günstiger, ein altes Grab zu reparieren oder neu zu bauen?",
+        "a": "Sind die meisten Steine intakt, ist die Reparatur günstiger. Sind die meisten Steine gebrochen oder ist der Boden stark abgesackt, kann ein Neubau die bessere Wahl sein. Mehr dazu unter [Grabreparatur](@svc-onarim)."
+      }
+    ]
+  },
+  "karacaahmetPage": {
+    "meta": {
+      "title": "Grabbau auf dem Karacaahmet-Friedhof | Uğur Mermer",
+      "description": "Genehmigungen, Unterlagen und Ablauf für den Bau eines Grabes auf dem Karacaahmet-Friedhof in Üsküdar, Istanbul, mit den Gebühren 2026. Uğur Mermer, Nuhkuyusu Cad. 25."
+    },
+    "crumb": "Grabbau in Karacaahmet",
+    "title": "Grabbau auf dem Karacaahmet-Friedhof",
+    "lead": "Uğur Mermer baut seit 1969 Gräber; unsere Werkstatt liegt in Karacaahmet, Nuhkuyusu Caddesi Nr. 25. Auf dieser Seite fassen wir zusammen, welche Genehmigungen und Unterlagen für ein Grab auf dem Karacaahmet-Friedhof nötig sind und wie der Ablauf ist.",
+    "sections": [
+      {
+        "id": "nerede",
+        "h": "Wo liegt der Karacaahmet-Friedhof?",
+        "p": [
+          "Der Karacaahmet-Friedhof liegt im Bezirk Üsküdar auf der asiatischen Seite Istanbuls. Er ist einer der ältesten und größten Friedhöfe der Stadt und blickt auf rund 700 Jahre Geschichte zurück. Der Friedhof gehört der Großstadtverwaltung Istanbul (İBB) und wird von deren Friedhofsabteilung verwaltet.",
+          "Die Werkstatt von Uğur Mermer liegt in der Nähe des Friedhofs, im Viertel Zeynep Kamil, Nuhkuyusu Caddesi Nr. 25."
+        ]
+      },
+      {
+        "id": "izin",
+        "h": "Welche Genehmigungen braucht ein Grab in Karacaahmet?",
+        "p": "Karacaahmet ist ein Friedhof der İBB, daher gelten für den Grabbau die Regeln der İBB. Der Ablauf ist in der Regel so:",
+        "ol": [
+          "**Nutzungsbescheinigung für die Grabstelle:** zeigt, wer die Grabstelle nutzen darf. Fehlt sie, wird sie zuerst beantragt.",
+          "**Vertrag:** Mit dem Steinmetz, der das Grab baut, wird ein schriftlicher Vertrag geschlossen.",
+          "**Baugenehmigung für das Grab:** Mit Bescheinigung, Vertrag und Ausweis wird der Antrag bei der Friedhofsverwaltung gestellt, die Gebühr bezahlt und die Genehmigung ausgestellt.",
+          "**Bau:** Der Steinmetz baut das Grab mit der Genehmigung und setzt es vor Ort."
+        ],
+        "after": "Da sich Unterlagen und Gebühren ändern können, empfehlen wir, sie vor dem Antrag bei der Friedhofsverwaltung zu bestätigen. Mehr zu den Unterlagen in den [häufigen Fragen](@faq#izin)."
+      },
+      {
+        "id": "mezar-yeri-ucreti",
+        "h": "Was kostet eine Grabstelle in Karacaahmet?",
+        "p": [
+          "Die Gebühren für Grabstellen legt der Rat der İBB jedes Jahr fest. Von der İBB für eine reguläre Bestattung zugewiesene Grabstellen sind kostenlos; von der Familie gewählte oder im Voraus erworbene Grabstellen sind gebührenpflichtig.",
+          "Karacaahmet gehört im Tarif der İBB zur ersten Friedhofsgruppe. Im Tarif 2026 wurde die Gebühr für eine leere Grabstelle in dieser Gruppe auf 334.896 Türkische Lira festgelegt. Sie wird an die İBB gezahlt und kommt zum Preis für den Bau des Grabes hinzu."
+        ]
+      },
+      {
+        "id": "isler",
+        "h": "Welche Arbeiten übernehmen wir in Karacaahmet?",
+        "ul": [
+          "[Grabsteine](@svc-mezar-tasi): Grabsteine aus Marmor und Granit, Schrift, Vergoldung und Fotos",
+          "[Komplette Grabanlagen](@svc-komple-mezar): Marmor, Granit und kombiniert; Einzel- und Familiengräber",
+          "[Grabreparatur](@svc-onarim): Reparatur abgesackter, gebrochener und verschobener Gräber",
+          "[Grabreinigung](@svc-temizlik): Reinigung nachgedunkelter und bemooster Gräber",
+          "[Grabkammern](@svc-lahit): einfache und doppelte Grabkammern",
+          "[Gedenkbrunnen](@svc-cesme): Brunnen aus Marmor und Granit mit Inschrifttafel"
+        ]
+      },
+      {
+        "id": "ulasim",
+        "h": "So erreichen Sie Uğur Mermer",
+        "p": "Unsere Adresse: Zeynep Kamil Mah., Nuhkuyusu Cad. No:25, Üsküdar / Istanbul. Wir haben täglich von 08:00 bis 18:00 Uhr geöffnet. Vor Ihrem Besuch können Sie uns unter [+90 542 695 21 50](tel:+905426952150) anrufen oder per [WhatsApp](https://wa.me/905426952150) schreiben. Karte und Anfahrt finden Sie auf der Seite [Kontakt](@contact)."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kann ich ein altes Familiengrab in Karacaahmet erneuern lassen?",
+        "a": "Ja. Wenn Sie oder Ihre Familie die Nutzungsbescheinigung für die Grabstelle besitzen, kann das alte Grab repariert oder neu gebaut werden. Senden Sie uns ein Foto des Grabes, dann sagen wir Ihnen, was sinnvoll ist."
+      },
+      {
+        "q": "Wie finde ich die Lage eines Grabes in Karacaahmet?",
+        "a": "Block und Parzelle stehen auf der Nutzungsbescheinigung für die Grabstelle. Wenn Sie sie nicht haben, erfahren Sie die Angaben bei der Friedhofsverwaltung mit den Daten der verstorbenen Person."
+      },
+      {
+        "q": "Bekomme ich einen Preis, ohne in Ihre Werkstatt zu kommen?",
+        "a": "Ja. Senden Sie uns Lage, Foto und gewünschtes Modell des Grabes per WhatsApp, dann nennen wir Ihnen einen Preis. Wie der Preis zustande kommt, erklärt die Seite [Grabkosten](@prices)."
+      }
+    ],
+    "photosTitle": "Beispiele unserer Arbeit"
+  },
+  "servicePages": {
+    "mezar-tasi": {
+      "meta": {
+        "title": "Grabsteine aus Marmor und Granit in Istanbul | Uğur Mermer",
+        "description": "Grabsteine aus Marmor und Granit mit Namen, Daten, Gebeten, arabischer Kalligrafie, Vergoldung und Foto. Gefertigt von Uğur Mermer in Istanbul, seit 1969."
+      },
+      "crumb": "Grabsteine",
+      "title": "Grabsteine aus Marmor und Granit",
+      "lead": "Uğur Mermer fertigt seit 1969 Grabsteine aus Marmor und Granit; unser Sitz ist in Karacaahmet. Namen, Geburts- und Sterbedatum, Gebete, Kalligrafie, Symbole und Fotos können in den Stein gearbeitet werden; die Gestaltung legen wir vorher gemeinsam mit Ihnen fest.",
+      "sections": [
+        {
+          "id": "nedir",
+          "h": "Was ist ein Grabstein?",
+          "p": "Der Grabstein steht am Kopfende des Grabes und trägt die Angaben zur verstorbenen Person; auf Türkisch heißt er auch „baş taşı“ oder „kitabe“. Manche Gräber haben am Fußende einen zweiten, kleineren Stein. Ein Grabstein kann einzeln oder als Teil einer [kompletten Grabanlage](@svc-komple-mezar) gefertigt werden."
+        },
+        {
+          "id": "tas",
+          "h": "Aus welchem Stein werden Grabsteine gefertigt?",
+          "p": "Am häufigsten aus weißem Marmor sowie schwarzem und grauem Granit.",
+          "ul": [
+            "**Weißer Marmor:** klassisch und hell. Eignet sich für Ornamente und Reliefs. Im Freien kann er mit der Zeit matt werden und braucht regelmäßige Reinigung.",
+            "**Schwarzer Granit:** hart und widerstandsfähig, behält seine Politur lange. Vergoldete Schrift und Fotos heben sich vom dunklen Grund deutlich ab.",
+            "**Grauer Granit:** die Haltbarkeit von Granit in hellerem Ton; wird oft mit weißem Marmor kombiniert."
+          ]
+        },
+        {
+          "id": "yazi",
+          "h": "Was steht auf einem Grabstein?",
+          "p": "Den Text bestimmen Sie. Häufig sind:",
+          "ul": [
+            "Vor- und Nachname",
+            "Geburts- und Sterbedatum (Tag, Monat und Jahr oder nur das Jahr)",
+            "Ein kurzes Gebet wie „Ruhuna Fatiha“ (eine Fatiha für die Seele)",
+            "Verse und Gebete, auf Wunsch in arabischer Kalligrafie",
+            "Ein Familienname oder ein kurzer Satz wie „Unsere geliebte Mutter“",
+            "Symbole, Verzierungen und ein Foto"
+          ],
+          "after": "Schriftart, Größe und Zeilenaufteilung legen wir vor der Ausführung gemeinsam fest. Damit keine Schreibfehler entstehen, schicken Sie uns Namen und Daten am besten schriftlich per WhatsApp."
+        },
+        {
+          "id": "isleme",
+          "h": "Wie wird die Schrift in den Stein gearbeitet?",
+          "p": "Die Buchstaben werden vertieft oder erhaben gearbeitet und auf Wunsch vergoldet (goldfarben ausgemalt). Auf weißem Marmor ist schwarze oder vergoldete Schrift üblich, auf schwarzem Granit meist vergoldete oder weiße. Im Freien kann die Vergoldung über die Jahre verblassen; verblasste Schrift lässt sich neu ausmalen."
+        },
+        {
+          "id": "surec",
+          "h": "Wie läuft die Bestellung eines Grabsteins ab?",
+          "ol": [
+            "Senden Sie uns den Namen des Friedhofs und, falls vorhanden, ein Foto des Grabes.",
+            "Wir wählen gemeinsam Stein, Modell und Größe und nennen Ihnen den Preis für diese Auswahl.",
+            "Sie geben Text und Gestaltung der Inschrift frei.",
+            "Falls nötig, wird bei der Friedhofsverwaltung eine Baugenehmigung eingeholt; wir sagen Ihnen, welche Unterlagen gebraucht werden.",
+            "Der Stein wird gefertigt und am Kopfende des Grabes gesetzt."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Können Sie einen alten Grabstein durch einen neuen ersetzen?",
+          "a": "Ja. Gebrochene, verwitterte oder unleserlich gewordene Grabsteine können entfernt und durch einen neuen Stein ersetzt werden. Ist der Rest des Grabes in gutem Zustand, genügt es oft, nur den Grabstein zu tauschen."
+        },
+        {
+          "q": "Kann arabische Kalligrafie auf den Grabstein?",
+          "a": "Ja. Verse, Gebete und Namen können in Kalligrafie gearbeitet werden. Grabsteine aus Marmor mit Kalligrafie sehen Sie in der [Galerie](@gallery)."
+        },
+        {
+          "q": "Kann der Name des Ehepartners schon jetzt auf ein Familiengrab?",
+          "a": "Ja, das ist bei Familiengräbern üblich. Name und Geburtsjahr werden eingearbeitet und für das zweite Datum wird Platz gelassen, das später ergänzt wird."
+        }
+      ]
+    },
+    "komple-mezar": {
+      "meta": {
+        "title": "Komplette Grabanlagen aus Marmor und Granit | Uğur Mermer",
+        "description": "Komplette Grabanlagen aus Marmor, Granit oder beidem: Sockel und Einfassung, Grabstein, Pflanzfläche oder Abdeckplatte und Grabkammer. Anfragen per WhatsApp."
+      },
+      "crumb": "Komplette Grabanlagen",
+      "title": "Komplette Grabanlagen aus Marmor, Granit oder beidem",
+      "lead": "Bei einer kompletten Grabanlage werden Einfassung, Grabstein und Oberteil des Grabes gemeinsam geplant und gebaut. Uğur Mermer baut seit 1969 Gräber aus Marmor, aus Granit und aus beiden Steinen kombiniert.",
+      "sections": [
+        {
+          "id": "parcalar",
+          "h": "Woraus besteht eine komplette Grabanlage?",
+          "ul": [
+            "**Sockel und Einfassung:** der auf dem Boden aufliegende untere Teil und die vier Seiten des Grabes.",
+            "**Grabstein (Kitabe):** der Stein mit Namen, Daten und Gebet.",
+            "**Oberteil:** entweder offen für Erde und Blumen (Pflanzfläche) oder mit einer Steinplatte abgedeckt.",
+            "**Optionale Teile:** ein Fußstein und eine Grabkammer im Grab."
+          ]
+        },
+        {
+          "id": "acik-kapali",
+          "h": "Offenes oder geschlossenes Grab?",
+          "p": "Beim **offenen Grab** wird das Oberteil mit Erde gefüllt; Blumen und Pflanzen können gesetzt werden. Beim **geschlossenen Grab** deckt eine Steinplatte das Oberteil ab; da keine Erde und kein Unkraut zu pflegen sind, ist es pflegeleichter. Halb geschlossene Modelle verbinden beides."
+        },
+        {
+          "id": "karsilastirma",
+          "h": "Worin unterscheiden sich Marmor-, Granit- und kombinierte Gräber?",
+          "table": {
+            "caption": "Marmor-, Granit- und kombinierte Gräber im Vergleich",
+            "head": [
+              "",
+              "Marmorgrab",
+              "Granitgrab",
+              "Kombiniert (Marmor und Granit)"
+            ],
+            "rows": [
+              [
+                "Aussehen",
+                "Weiß, hell, klassisch",
+                "Schwarz oder grau, glänzend",
+                "Weißer Körper, dunkle Einfassung und Grabstein"
+              ],
+              [
+                "Haltbarkeit",
+                "Gut; kann mit der Zeit matt werden",
+                "Sehr gut; behält die Politur lange",
+                "Granitteile sind haltbarer"
+              ],
+              [
+                "Pflege",
+                "Braucht regelmäßige Reinigung",
+                "Braucht wenig Pflege",
+                "Marmorteile brauchen Reinigung"
+              ],
+              [
+                "Preis",
+                "Meist günstiger",
+                "Meist höher",
+                "Hängt davon ab, welche Teile aus Granit sind"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "olcu",
+          "h": "Wie wird die Größe des Grabes bestimmt?",
+          "p": "Die Größe richtet sich nach der Grabstelle und den Regeln des Friedhofs; das Grab darf nicht auf Nachbargräber oder Wege ragen. Wir messen vor Ort und planen das Modell danach. Bei Familiengräbern können mehrere Grabstellen in einer gemeinsamen Einfassung angelegt werden; dafür ist die Genehmigung der Friedhofsverwaltung nötig."
+        },
+        {
+          "id": "surec",
+          "h": "Wie läuft der Bau einer kompletten Grabanlage ab?",
+          "ol": [
+            "Senden Sie uns den Namen des Friedhofs, die Lage des Grabes und, falls vorhanden, ein Foto.",
+            "Wählen Sie ein Modell aus der [Galerie](@gallery) oder unseren Beispielen; Stein und Maße legen wir gemeinsam fest.",
+            "Wir bestätigen Preis und Liefertermin, Sie geben die Inschrift frei.",
+            "Mit der Nutzungsbescheinigung für die Grabstelle und dem Vertrag wird bei der Friedhofsverwaltung die Baugenehmigung eingeholt.",
+            "Die Steine werden gefertigt, das Grab vor Ort gesetzt und mit gereinigter Umgebung übergeben."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Kann ich genau das gleiche Modell wie in der Galerie bekommen?",
+          "a": "Ja. Jedes Foto in der Galerie hat eine Modellnummer. Schicken Sie uns die Nummer per WhatsApp; wir können das gleiche oder ein ähnliches Modell passend zur Grabstelle bauen."
+        },
+        {
+          "q": "Kann man auf dem Grab Blumen pflanzen?",
+          "a": "Ja. Bei offenen Gräbern mit Pflanzfläche wird das Oberteil mit Erde gefüllt, und es können Blumen gepflanzt werden. Auch halb geschlossene Modelle lassen Platz für Blumen."
+        },
+        {
+          "q": "Was verhindert, dass das Grab mit der Zeit absackt?",
+          "a": "Die Steine müssen auf festem Grund stehen. Nach einer frischen Bestattung warten wir, bis sich der Boden gesetzt hat, und setzen das Grab erst nach der Vorbereitung des Untergrunds. Auch eine [Grabkammer](@svc-lahit) im Grab verhindert, dass die Erde absackt."
+        }
+      ]
+    },
+    "onarim": {
+      "meta": {
+        "title": "Grabreparatur und Grabsanierung in Istanbul | Uğur Mermer",
+        "description": "Reparatur abgesackter, gebrochener oder gerissener Gräber: Grabstein tauschen, Steine neu setzen, Schrift erneuern, Marmor polieren. Senden Sie uns ein Foto."
+      },
+      "crumb": "Grabreparatur",
+      "title": "Grabreparatur und Grabsanierung",
+      "lead": "Wir reparieren Gräber, die mit der Zeit gebrochen, gerissen, verschoben oder abgesackt sind. Senden Sie uns ein Foto des Grabes per WhatsApp, dann sagen wir Ihnen, ob eine Reparatur oder ein Neubau sinnvoller ist.",
+      "sections": [
+        {
+          "id": "hasarlar",
+          "h": "Welche Schäden lassen sich reparieren?",
+          "ul": [
+            "Gebrochene oder gerissene Einfassungssteine und Abdeckplatten",
+            "Ein verschobener oder nach vorn geneigter Grabstein",
+            "Eine Einfassung, die abgesackt ist oder sich geöffnet hat, weil sich der Boden gesetzt hat",
+            "Steine mit offenen Fugen",
+            "Verblasste, abgeblätterte oder unleserliche Schrift",
+            "Nachgedunkelte, fleckige oder matt gewordene Steinoberflächen"
+          ]
+        },
+        {
+          "id": "nasil",
+          "h": "Wie wird ein Grab repariert?",
+          "p": "Zuerst sehen wir uns das Grab an und legen fest, welche Steine weiterverwendet werden können. Intakte Steine werden abgenommen und gereinigt, der Untergrund wird bei Bedarf ausgeglichen, und die Steine werden neu gesetzt. Gebrochene Teile ersetzen wir durch den gleichen oder einen passenden Stein. Zum Schluss werden die Fugen gefüllt, die Schrift aufgefrischt und die Oberfläche gereinigt oder geschliffen und poliert."
+        },
+        {
+          "id": "onarim-mi-yeniden-mi",
+          "h": "Reparatur oder Neubau?",
+          "p": "Sind die meisten Steine intakt, ist eine Reparatur günstiger. Sind die meisten Steine gebrochen, ist der Boden stark abgesackt oder das Grab insgesamt verbraucht, kann ein Neubau die bessere Wahl sein. Diese Entscheidung treffen wir gemeinsam mit Ihnen nach dem Zustand des Grabes."
+        },
+        {
+          "id": "izin",
+          "h": "Braucht eine Reparatur eine Genehmigung?",
+          "p": "Das hängt vom Umfang der Arbeit ab. Wird das Grab abgebaut und neu aufgebaut, kann die Friedhofsverwaltung eine Genehmigung verlangen. Vor Beginn sagen wir Ihnen, was nötig ist."
+        },
+        {
+          "id": "ornekler",
+          "h": "Vorher-nachher-Beispiele",
+          "p": "Fotos von Gräbern, die wir repariert und saniert haben, vorher und nachher, finden Sie [in der Galerie unter „Sanierung“](@gallery#renovation)."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Warum sacken Gräber ab?",
+          "a": "Der häufigste Grund ist, dass sich der Boden nach der Bestattung mit der Zeit setzt. Auch eindringendes Regenwasser, Baumwurzeln und ein schwacher Untergrund können Steine verschieben und absacken lassen."
+        },
+        {
+          "q": "Kann nur der Grabstein ausgetauscht werden?",
+          "a": "Ja. Ist der Rest des Grabes in gutem Zustand, kann nur der Grabstein erneuert werden. Der neue Stein wird passend zu den übrigen Steinen gewählt. Mehr dazu unter [Grabsteine](@svc-mezar-tasi)."
+        },
+        {
+          "q": "Lässt sich ein matt gewordenes Marmorgrab wieder polieren?",
+          "a": "Ja. Matte Marmoroberflächen können geschliffen und wieder auf Glanz poliert werden. Flecken und Vergilbung, die in den Stein eingezogen sind, gehen nicht immer ganz heraus; wie viel sich verbessern lässt, sagen wir Ihnen, wenn wir das Grab gesehen haben."
+        }
+      ],
+      "photosTitle": "Vorher und nachher: sanierte Gräber"
+    },
+    "temizlik": {
+      "meta": {
+        "title": "Grabreinigung und Grabpflege: Marmor & Granit | Uğur Mermer",
+        "description": "Reinigung nachgedunkelter, bemooster und fleckiger Gräber, Marmor schleifen und polieren, Schrift erneuern – plus Tipps für die eigene Grabreinigung."
+      },
+      "crumb": "Grabreinigung",
+      "title": "Grabreinigung und Grabpflege",
+      "lead": "Wir reinigen nachgedunkelte, bemooste und fleckige Gräber mit steingerechten Methoden. Bei Gräbern aus Marmor und Granit reinigen wir die Oberfläche, schleifen und polieren sie bei Bedarf und frischen die Schrift auf.",
+      "sections": [
+        {
+          "id": "neden",
+          "h": "Warum verschmutzen und dunkeln Gräber nach?",
+          "p": "Stein im Freien dunkelt durch Regen, Staub, Moos, Baumharz und Vogelkot mit der Zeit nach. Unter Bäumen und im Schatten wächst Moos schneller. Auf weißem Marmor fallen Nachdunkeln und Vergilben stärker auf; Granit nimmt weniger Schmutz an."
+        },
+        {
+          "id": "neler",
+          "h": "Was gehört zur Grabreinigung?",
+          "ul": [
+            "Reinigung des Steins mit Wasser und steingerechten Reinigungsmitteln",
+            "Entfernen von Moos, Flecken und Kalkspuren",
+            "Säubern der Fugen von Schmutz und Unkraut",
+            "Herrichten der Erdfläche",
+            "Bei Bedarf Schleifen und Polieren der Marmoroberfläche",
+            "Neues Ausmalen verblasster Schrift"
+          ]
+        },
+        {
+          "id": "siklik",
+          "h": "Wie oft sollte ein Grab gereinigt werden?",
+          "p": "Für die meisten Gräber reicht eine Reinigung ein- bis zweimal im Jahr. Gräber unter Bäumen und Gräber aus weißem Marmor brauchen eventuell öfter eine Reinigung. Vor religiösen Feiertagen und besonderen Tagen ist die Nachfrage groß; planen Sie die Reinigung deshalb am besten rechtzeitig."
+        },
+        {
+          "id": "dikkat",
+          "h": "Worauf sollten Sie achten, wenn Sie das Grab selbst reinigen?",
+          "ul": [
+            "Verwenden Sie auf Marmor keine säurehaltigen oder scharfen Mittel wie Salzsäure (tuz ruhu), Entkalker oder Bleichmittel; sie greifen die Oberfläche an und können Flecken hinterlassen.",
+            "Nehmen Sie eine weiche Bürste statt Drahtbürste oder Scheuerschwamm.",
+            "Spülen Sie den Stein nach der Reinigung mit viel Wasser ab.",
+            "Schrubben Sie vergoldete Schrift nicht kräftig; die Vergoldung kann abgehen."
+          ]
+        },
+        {
+          "id": "uzaktan",
+          "h": "Wenn Sie weit entfernt wohnen",
+          "p": "Wohnen Sie in einer anderen Stadt oder im Ausland, schicken Sie uns per WhatsApp die Lage des Grabes (Friedhof, Block und Parzelle) und, falls vorhanden, ein Foto. Reinigung und Pflege können wir telefonisch und per WhatsApp planen."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Wird ein Granitgrab anders gereinigt als ein Marmorgrab?",
+          "a": "Ja. Granit ist härter und nimmt weniger Schmutz an, deshalb lässt er sich leichter reinigen. Marmor ist empfindlicher und darf nicht mit säurehaltigen Mitteln gereinigt werden."
+        },
+        {
+          "q": "Wird vergilbter Marmor wieder wie neu?",
+          "a": "Schmutz und Flecken an der Oberfläche gehen meist durch Reinigung und Schleifen heraus. In den Stein eingezogene Vergilbung verschwindet nicht immer ganz. Senden Sie uns ein Foto des Grabes, dann sagen wir Ihnen, wie viel sich verbessern lässt."
+        },
+        {
+          "q": "Kann die Schrift bei der Reinigung gleich erneuert werden?",
+          "a": "Ja. Verblasste oder abgeblätterte vergoldete Schrift kann nach der Reinigung neu ausgemalt werden."
+        }
+      ],
+      "photosTitle": "Vorher und nachher: Reinigung und Sanierung"
+    },
+    "lahit": {
+      "meta": {
+        "title": "Grabkammer (Lahit): einfach und doppelt | Uğur Mermer",
+        "description": "Was ist eine Grabkammer (Lahit) und wann wird sie gebaut? Einfache und doppelte Grabkammern, Genehmigung und Ablauf in Istanbul. Uğur Mermer: +90 542 695 21 50."
+      },
+      "crumb": "Grabkammern",
+      "title": "Grabkammern (Lahit) im Grab",
+      "lead": "Eine Grabkammer (Lahit) ist ein geschlossener Raum im Grab, in den der Verstorbene gelegt wird. Sie verhindert, dass die Erde direkt auf den Leichnam drückt, und hilft, dass das Grab lange eben bleibt.",
+      "sections": [
+        {
+          "id": "nedir",
+          "h": "Was ist eine Grabkammer?",
+          "p": "Eine Grabkammer ist ein Teil des Grabes mit gemauerten Seiten und einer Abdeckung aus Platten. Sie liegt unter der Erde und ist von außen nicht zu sehen. Auf ihr wird der Steinteil des Grabes gebaut (Einfassung, Grabstein, Abdeckplatte oder Pflanzfläche).",
+          "figure": "vault",
+          "figcaption": "Schnittzeichnung: oben der Steinteil des Grabes, darunter die Grabkammer unter der Erde."
+        },
+        {
+          "id": "ne-zaman",
+          "h": "Wann wird eine Grabkammer gebaut?",
+          "ul": [
+            "Wenn verhindert werden soll, dass die Erde absackt und das Grab mit der Zeit Schaden nimmt",
+            "Wenn später ein weiteres Familienmitglied in derselben Grabstelle bestattet werden soll (doppelte Grabkammer)"
+          ],
+          "after": "Am einfachsten wird die Grabkammer gebaut, solange die Grabstelle leer ist oder bei der Bestattung. In einem Grab mit bereits erfolgter Bestattung ist eine nachträgliche Grabkammer nicht immer möglich. Wenn Sie ein Familiengrab planen, denken Sie die Grabkammer am besten von Anfang an mit."
+        },
+        {
+          "id": "tek-cift",
+          "h": "Was ist der Unterschied zwischen einfacher und doppelter Grabkammer?",
+          "p": "Eine **einfache Grabkammer** ist für eine Bestattung. Bei einer **doppelten Grabkammer** liegen zwei Kammern übereinander, getrennt durch Platten und eine Erdschicht. So können zu verschiedenen Zeiten zwei Familienmitglieder in derselben Grabstelle bestattet werden. In Istanbul sind einfache und doppelte Grabkammern im Tarif der İBB getrennt aufgeführt."
+        },
+        {
+          "id": "izin",
+          "h": "Braucht eine Grabkammer eine Genehmigung?",
+          "p": "Ja. Die Grabkammer gehört zum Aufbau des Grabes und braucht daher die Genehmigung der Friedhofsverwaltung; für mehrstöckige Grabkammern verlangt die Stadt eine zusätzliche Gebühr. Den Antrag stellt die Person, die die Nutzungsbescheinigung für die Grabstelle besitzt. Die nötigen Unterlagen stehen in den [häufigen Fragen](@faq#hangi-belgeler)."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Sieht man die Grabkammer von außen?",
+          "a": "Nein. Die Grabkammer liegt unter der Erde; darauf wird der Steinteil des Grabes gebaut."
+        },
+        {
+          "q": "Woraus wird eine Grabkammer gebaut?",
+          "a": "Die Seiten werden meist aus Beton oder Betonsteinen gemauert und mit Beton- oder Steinplatten abgedeckt. Der sichtbare Steinteil des Grabes ist aus Marmor oder Granit."
+        },
+        {
+          "q": "Wie wird die Größe der Grabkammer bestimmt?",
+          "a": "Die Größe richtet sich nach der Grabstelle und der Zahl der Ebenen; sie muss den Regeln des Friedhofs entsprechen."
+        }
+      ]
+    },
+    "cesme": {
+      "meta": {
+        "title": "Gedenkbrunnen (Hayrat) aus Marmor und Granit | Uğur Mermer",
+        "description": "Gestiftete Brunnen (Hayrat) aus Marmor und Granit mit Inschrifttafel, schlicht oder verziert – mit Infos zu Standortgenehmigung, Inschrift und Wasseranschluss."
+      },
+      "crumb": "Gedenkbrunnen",
+      "title": "Gedenkbrunnen und gestiftete Brunnen (Hayrat)",
+      "lead": "Ein Hayrat-Brunnen wird im Namen eines Menschen gestiftet und steht allen offen. Uğur Mermer baut schlichte und verzierte gestiftete Brunnen aus Marmor und Granit.",
+      "sections": [
+        {
+          "id": "nedir",
+          "h": "Was ist ein Hayrat-Brunnen?",
+          "p": "„Hayrat“ bedeutet ein Werk, das aus Wohltätigkeit errichtet wird. Hayrat-Brunnen werden meist im Namen eines verstorbenen Angehörigen gestiftet und an Orten wie Friedhöfen, Moscheehöfen, Dorfplätzen oder am Wegesrand aufgestellt. Auf der Inschrifttafel steht, in wessen Namen der Brunnen errichtet wurde."
+        },
+        {
+          "id": "modeller",
+          "h": "Welche Modelle gibt es?",
+          "ul": [
+            "**Marmorbrunnen:** aus weißem Marmor, mit Bögen, Säulen oder Ornamenten.",
+            "**Granitbrunnen:** aus schwarzem oder grauem Granit; schlicht und widerstandsfähig.",
+            "**Kombinierter Brunnen:** Modelle aus beiden Steinen, etwa ein Körper aus Marmor mit einer Inschrifttafel aus Granit."
+          ]
+        },
+        {
+          "id": "kitabe",
+          "h": "Was steht auf der Inschrifttafel?",
+          "p": "Meist steht dort, in wessen Namen der Brunnen gestiftet wurde, mit einem Gebet wie „Ruhuna Fatiha“ (eine Fatiha für die Seele). Zum Beispiel: „Dieser Brunnen ist eine Stiftung (Hayrat) des verstorbenen … Ruhuna Fatiha.“ Auf Wunsch kommen Verse, ein Datum und Kalligrafie hinzu."
+        },
+        {
+          "id": "dikkat",
+          "h": "Was ist vor dem Bau eines Brunnens zu beachten?",
+          "ul": [
+            "**Standortgenehmigung:** Die zuständige Stelle für den Ort (etwa Friedhofsverwaltung, Gemeinde oder Moscheeverein) muss zustimmen.",
+            "**Wasseranschluss:** Woher das Wasser kommt und wohin das Abwasser fließt, muss vorher geplant werden.",
+            "**Größe:** Die Größe des Brunnens richtet sich nach dem Ort, an dem er stehen soll."
+          ]
+        },
+        {
+          "id": "mezarlik",
+          "h": "Kann ein Brunnen auf einem Friedhof gebaut werden?",
+          "p": "Ja, für Brunnen auf Friedhöfen ist jedoch die Genehmigung der Friedhofsverwaltung nötig. Liegt sie vor, fertigen wir den Brunnen aus Marmor oder Granit und setzen ihn vor Ort."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Kann ich eines der Brunnenmodelle aus der Galerie bauen lassen?",
+          "a": "Ja. Schicken Sie uns per WhatsApp die Nummer eines Modells [aus der Galerie unter „Brunnen“](@gallery#fountain); wir können das gleiche oder ein ähnliches Modell passend zum Standort bauen."
+        },
+        {
+          "q": "In wessen Namen kann ein Hayrat-Brunnen gestiftet werden?",
+          "a": "Im Namen eines verstorbenen Angehörigen, aber auch im Namen eines lebenden Menschen oder einer Familie. Den Text der Inschrift bestimmen Sie."
+        }
+      ],
+      "photosTitle": "Beispiele unserer Brunnen"
+    }
+  },
+  "gallery": {
+    "title": "Grabmodelle und ausgeführte Arbeiten",
+    "lead": "Sehen Sie sich unsere Gräber, Grabsteine und Gedenkbrunnen aus Marmor und Granit an. Zu jedem Modell können Sie per WhatsApp mit der Nummer auf dem Foto anfragen.",
+    "filterLabel": "Fotos filtern",
+    "filters": {
+      "all": "Alle",
+      "grave": "Gräber",
+      "headstone": "Grabsteine",
+      "renovation": "Sanierung",
+      "fountain": "Brunnen"
+    },
+    "loadMore": "Mehr anzeigen",
+    "shown": "{shown} von {total} Fotos",
+    "model": "Modell {id}",
+    "open": "Vergrößern: {caption}, Modell {id}",
+    "lightbox": {
+      "label": "Fotoansicht",
+      "close": "Schließen",
+      "prev": "Vorheriges Foto",
+      "next": "Nächstes Foto",
+      "ask": "Zu diesem Modell per WhatsApp anfragen",
+      "askText": "Guten Tag, ich hätte gern Informationen zu Modell {id} aus der Galerie auf Ihrer Website.",
+      "counter": "{i} / {n}"
+    },
+    "about": [
+      "Die Galerie zeigt {n} Fotos: Gräber aus Marmor, Granit und beiden Steinen, Grabsteine, Gedenkbrunnen und Vorher-nachher-Sanierungen. Jedes Foto hat eine Modellnummer, mit der Sie nach dem Modell fragen können.",
+      "Mehr zu Modellen und Möglichkeiten finden Sie unter [Komplette Grabanlagen](@svc-komple-mezar), [Grabsteine](@svc-mezar-tasi) und [Gedenkbrunnen](@svc-cesme)."
+    ]
+  },
+  "captions": {
+    "grave": {
+      "marble": "Grab aus Marmor",
+      "granite": "Grab aus Granit",
+      "mixed": "Grab aus Marmor und Granit"
+    },
+    "headstone": {
+      "marble": "Grabstein aus Marmor",
+      "granite": "Grabstein aus Granit",
+      "mixed": "Grabsteine"
+    },
+    "fountain": {
+      "marble": "Brunnen aus Marmor",
+      "granite": "Brunnen aus Granit",
+      "mixed": "Brunnen aus Marmor und Granit"
+    },
+    "renovation": {
+      "marble": "Grabsanierung: vorher und nachher",
+      "granite": "Grabsanierung: vorher und nachher",
+      "mixed": "Grabsanierung: vorher und nachher"
+    }
+  },
+  "contact": {
+    "title": "Kontakt und Anfahrt",
+    "lead": "Wählen Sie eine der folgenden Möglichkeiten, um Informationen oder einen Preis zu erfragen oder uns zu besuchen.",
+    "phone": {
+      "label": "Telefon",
+      "action": "Jetzt anrufen"
+    },
+    "whatsapp": {
+      "label": "WhatsApp",
+      "action": "Nachricht senden"
+    },
+    "composer": {
+      "title": "Ihre WhatsApp-Nachricht vorbereiten",
+      "text": "Füllen Sie die Felder aus – Ihre Nachricht öffnet sich fertig in WhatsApp. Nichts wird gesendet, bevor Sie selbst auf Senden tippen.",
+      "name": "Ihr Name",
+      "optional": "optional",
+      "topic": "Betreff",
+      "topicOther": "Sonstiges",
+      "cemetery": "Friedhof",
+      "cemeteryPlaceholder": "z. B. Karacaahmet-Friedhof",
+      "message": "Ihre Nachricht",
+      "messagePlaceholder": "Beschreiben Sie kurz Maße, Modell, Inschrift oder den Zustand des Grabes.",
+      "submit": "In WhatsApp öffnen",
+      "greeting": "Guten Tag,",
+      "nameLine": "mein Name ist {name}.",
+      "topicLine": "Ich hätte gern Informationen zu: {topic}.",
+      "cemeteryLine": "Friedhof: {cemetery}"
+    },
+    "map": {
+      "title": "Standort",
+      "text": "Sie finden uns in Karacaahmet, an der Nuhkuyusu Caddesi. Wie der Grabbau auf dem Karacaahmet-Friedhof abläuft, lesen Sie unter [Grabbau auf dem Karacaahmet-Friedhof](@karacaahmet).",
+      "load": "Karte anzeigen",
+      "note": "Die Karte wird von Google Maps geladen.",
+      "frameTitle": "Standort von Uğur Mermer auf Google Maps"
+    }
+  },
+  "footer": {
+    "tagline": "Grabanlagen, Grabsteine und Marmorarbeiten seit 1969.",
+    "pages": "Seiten",
+    "services": "Leistungen",
+    "contact": "Kontakt",
+    "languages": "Sprachen",
+    "rights": "Alle Rechte vorbehalten."
+  },
+  "notFound": {
+    "title": "Diese Seite wurde nicht gefunden",
+    "text": "Die gesuchte Seite wurde möglicherweise verschoben oder entfernt.",
+    "home": "Zur Startseite",
+    "gallery": "Zur Galerie",
+    "contact": "Kontakt aufnehmen"
+  }
+}
