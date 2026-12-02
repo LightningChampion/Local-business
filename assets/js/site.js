@@ -195,13 +195,15 @@
         opener = linkOf(li);
         if (push) history.pushState({ lb: true }, '', `#m${linkOf(li).dataset.id}`);
         show(list.indexOf(li));
-        if (!dlg.open) { dlg.showModal(); dlg.focus(); }
+        // açıkken arkadaki sayfa parmakla kaydırılamaz (dialog bunu kendisi engellemiyor)
+        if (!dlg.open) { root.classList.add('lb-open'); dlg.showModal(); dlg.focus(); }
       };
       const close = () => {
         if (!dlg.open) return;
         dlg.close();
       };
       dlg.addEventListener('close', () => {
+        root.classList.remove('lb-open');
         if (history.state && history.state.lb) history.back();
         else if (/^#m\d+$/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search);
         // en son bakılan fotoğrafın küçük resmine dön (gerekirse görünür yap)
