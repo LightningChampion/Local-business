@@ -1,6 +1,11 @@
 # Uğur Mermer – tools/build.mjs tarafından üretilir
 User-agent: *
 Allow: /
+Disallow: /src/
+Disallow: /tools/
+Disallow: /README.md
+Disallow: /package.json
+Disallow: /yayinla.sh
 
 # Yapay zekâ arama ve asistan botları (ChatGPT, Claude, Perplexity, Gemini, Apple, Copilot vb.)
 User-agent: OAI-SearchBot
@@ -17,6 +22,16 @@ User-agent: Amazonbot
 User-agent: DuckAssistBot
 User-agent: meta-externalagent
 User-agent: MistralAI-User
+User-agent: Applebot
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: cohere-ai
+User-agent: YouBot
 Allow: /
+Disallow: /src/
+Disallow: /tools/
+Disallow: /README.md
+Disallow: /package.json
+Disallow: /yayinla.sh
 
 Sitemap: https://mermerugur.com.tr/sitemap.xml

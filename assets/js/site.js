@@ -288,6 +288,25 @@
     });
   }
 
+  /* ---------- WhatsApp: her mesaj aynı cümleyle başlar ---------- */
+  // Bütün WhatsApp bağlantıları "Merhaba, websitenizden size ulaşıyorum." (<html data-wa-first>) cümlesiyle üretilir.
+  // Bu kod bir güvenlik ağıdır: sonradan eklenen bir bağlantıda cümle unutulursa, tıklanınca mesajın başına ekler.
+  const waFirst = root.dataset.waFirst;
+  if (waFirst) {
+    document.addEventListener('click', (e) => {
+      const a = e.target instanceof Element ? e.target.closest('a[href]') : null;
+      if (!a || !/^https:\/\/(wa\.me|api\.whatsapp\.com)\//.test(a.href)) return;
+      try {
+        const url = new URL(a.href);
+        const text = (url.searchParams.get('text') || '').trim();
+        if (text.startsWith(waFirst)) return;
+        const params = [...url.searchParams].filter(([k]) => k !== 'text').map(([k, v]) => `${encodeURIComponent(k)}=${encodeURIComponent(v)}`);
+        params.push(`text=${encodeURIComponent(text ? `${waFirst}\n${text}` : waFirst)}`);
+        a.href = `${url.origin}${url.pathname}?${params.join('&')}`;
+      } catch (err) { /* geçersiz adres: olduğu gibi bırak */ }
+    }, true);
+  }
+
   /* ---------- Harita: tıklanınca yüklenir ---------- */
   const map = $('[data-map]');
   if (map) {

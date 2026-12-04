@@ -23,8 +23,8 @@
   ],
   "meta": {
     "home": {
-      "title": "Grabsteine & Grabanlagen in Istanbul | Uğur Mermer",
-      "description": "Seit 1969: Grabsteine aus Marmor und Granit, komplette Grabanlagen, Grabkammern, Grabpflege, Reparatur und Reinigung. Sitz in Karacaahmet, Üsküdar, Istanbul."
+      "title": "Grabsteine & Grabanlagen in Istanbul, Türkei | Uğur Mermer",
+      "description": "Seit 1969: Grabsteine aus Marmor und Granit, komplette Grabanlagen, Grabkammern, Grabpflege, Reparatur und Reinigung. Sitz in Karacaahmet, Istanbul, Türkei."
     },
     "gallery": {
       "title": "Grabmodelle und ausgeführte Arbeiten | Galerie | Uğur Mermer",
@@ -322,7 +322,7 @@
           },
           {
             "id": "defin-sonrasi",
-            "q": "Wann kann das Grab nach der Bestattung gebaut werden?",
+            "q": "Wann können Grab und Grabstein nach der Bestattung gemacht werden?",
             "a": "Zuerst müssen die Nutzungsbescheinigung für die Grabstelle vorliegen und die Baugenehmigung der Friedhofsverwaltung erteilt sein. Nach einer frischen Bestattung muss sich außerdem der Boden setzen; wie lange das dauert, hängt vom Boden und von der Jahreszeit ab. Wir sehen uns das Grab an und sagen Ihnen, wann wir beginnen können."
           }
         ]
@@ -377,6 +377,16 @@
             "id": "aile-mezari",
             "q": "Bauen Sie auch Familiengräber?",
             "a": "Ja. Bei Familiengräbern können mehrere Namen auf einem Grabstein oder auf getrennten Steinen stehen, und im Grab kann eine mehrstöckige Grabkammer gebaut werden. Die Größe richtet sich nach der Grabstelle und den Regeln des Friedhofs. Beispiele für Familiengräber finden Sie in der [Galerie](@gallery)."
+          },
+          {
+            "id": "acik-kapali",
+            "q": "Offenes oder geschlossenes Grab – was passt besser?",
+            "a": "Beides ist üblich; entscheidend sind Pflegeaufwand und Aussehen. Beim **offenen Grab** (mit Pflanzfläche) wird die Oberseite mit Erde gefüllt, sodass Blumen und Pflanzen wachsen können – Erde und Unkraut brauchen aber regelmäßige Pflege. Beim **geschlossenen Grab** deckt eine Steinplatte die Oberseite ab; es lässt sich leichter reinigen und braucht weniger Pflege. Es gibt auch halb geschlossene Modelle mit einer kleinen Pflanzfläche. Beispiele finden Sie in der [Galerie](@gallery)."
+          },
+          {
+            "id": "mezar-omru",
+            "q": "Wie lange hält ein Grab aus Marmor oder Granit?",
+            "a": "Fachgerecht auf festem Untergrund gebaute Gräber aus Marmor und Granit halten Jahrzehnte. Granit ist härter, nutzt sich weniger ab und behält seine Politur lange; Marmor kann mit der Zeit matt werden, sieht aber mit regelmäßiger Reinigung und gelegentlichem Nachschleifen viele Jahre gut aus. Die Lebensdauer hängt vor allem vom Unterbau, von der Steinstärke und von der Pflege ab."
           }
         ]
       },
@@ -543,7 +553,7 @@
           "Den gewünschten Stein: Marmor, Granit oder kombiniert",
           "Den Text der Inschrift"
         ],
-        "after": "Diese Angaben können Sie per [WhatsApp](https://wa.me/905426952150) schicken oder Sie rufen uns unter [+90 542 695 21 50](tel:+905426952150) an. Bei Bedarf messen wir am Grab nach und bestätigen dann den Preis."
+        "after": "Diese Angaben können Sie per [WhatsApp](@whatsapp) schicken oder Sie rufen uns unter [+90 542 695 21 50](tel:+905426952150) an. Bei Bedarf messen wir am Grab nach und bestätigen dann den Preis."
       },
       {
         "id": "sabit-liste",
@@ -618,7 +628,7 @@
       {
         "id": "ulasim",
         "h": "So erreichen Sie Uğur Mermer",
-        "p": "Unsere Adresse: Zeynep Kamil Mah., Nuhkuyusu Cad. No:25, Üsküdar / Istanbul. Wir haben täglich von 08:00 bis 18:00 Uhr geöffnet. Vor Ihrem Besuch können Sie uns unter [+90 542 695 21 50](tel:+905426952150) anrufen oder per [WhatsApp](https://wa.me/905426952150) schreiben. Karte und Anfahrt finden Sie auf der Seite [Kontakt](@contact)."
+        "p": "Unsere Adresse: Zeynep Kamil Mah., Nuhkuyusu Cad. No:25, Üsküdar / Istanbul. Wir haben täglich von 08:00 bis 18:00 Uhr geöffnet. Vor Ihrem Besuch können Sie uns unter [+90 542 695 21 50](tel:+905426952150) anrufen oder per [WhatsApp](@whatsapp) schreiben. Karte und Anfahrt finden Sie auf der Seite [Kontakt](@contact)."
       }
     ],
     "faq": [
@@ -863,7 +873,7 @@
     },
     "temizlik": {
       "meta": {
-        "title": "Grabreinigung und Grabpflege: Marmor & Granit | Uğur Mermer",
+        "title": "Grabpflege und Grabreinigung in Istanbul | Uğur Mermer",
         "description": "Reinigung nachgedunkelter, bemooster und fleckiger Gräber, Marmor schleifen und polieren, Schrift erneuern – plus Tipps für die eigene Grabreinigung."
       },
       "crumb": "Grabreinigung",
@@ -1057,6 +1067,7 @@
     },
     "about": [
       "Die Galerie zeigt {n} Fotos: Gräber aus Marmor, Granit und beiden Steinen, Grabsteine, Gedenkbrunnen und Vorher-nachher-Sanierungen. Jedes Foto hat eine Modellnummer, mit der Sie nach dem Modell fragen können.",
+      "Grabmodelle unterscheiden sich vor allem in der Oberseite: **offenes Grab** mit Pflanzfläche aus Erde, **geschlossenes Grab** mit Abdeckplatte und **halb geschlossenes Grab** als Mischform. Je nach Größe gibt es Einzel-, Doppel- und Familiengräber, je nach Stein Modelle aus Marmor, Granit oder einer Kombination aus beidem.",
       "Mehr zu Modellen und Möglichkeiten finden Sie unter [Komplette Grabanlagen](@svc-komple-mezar), [Grabsteine](@svc-mezar-tasi) und [Gedenkbrunnen](@svc-cesme)."
     ]
   },
@@ -1105,8 +1116,8 @@
       "message": "Ihre Nachricht",
       "messagePlaceholder": "Beschreiben Sie kurz Maße, Modell, Inschrift oder den Zustand des Grabes.",
       "submit": "In WhatsApp öffnen",
-      "greeting": "Guten Tag,",
-      "nameLine": "mein Name ist {name}.",
+      "greeting": "Guten Tag, ich schreibe Ihnen über Ihre Website.",
+      "nameLine": "Mein Name ist {name}.",
       "topicLine": "Ich hätte gern Informationen zu: {topic}.",
       "cemeteryLine": "Friedhof: {cemetery}"
     },

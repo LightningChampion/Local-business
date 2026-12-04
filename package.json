@@ -1,13 +1,14 @@
 {
   "name": "ugur-mermer-site",
-  "version": "4.0.0",
+  "version": "5.0.0",
   "private": true,
   "type": "module",
   "description": "Uğur Mermer web sitesi: 6 dilde statik sayfalar (GitHub Pages)",
   "scripts": {
     "build": "node tools/build.mjs",
     "images": "node tools/images.mjs",
-    "serve": "python3 -m http.server 8080"
+    "serve": "python3 -m http.server 8080",
+    "indexnow": "node tools/indexnow.mjs"
   },
   "devDependencies": {
     "sharp": "^0.34.0"

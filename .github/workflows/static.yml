@@ -31,6 +31,14 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      # Sayfalar her yayında src/ klasöründen yeniden üretilir (src/i18n/*.json veya src/site.json
+      # GitHub'da düzenlendiğinde .html dosyaları da güncellenmiş olur). Ek paket gerekmez.
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build pages from src/
+        run: node tools/build.mjs
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
@@ -41,3 +49,8 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+      # Yeni ve güncellenen sayfaları Bing, Yandex ve diğer IndexNow arama motorlarına bildirir.
+      # Başarısız olursa yayın etkilenmez.
+      - name: Notify search engines (IndexNow)
+        continue-on-error: true
+        run: node tools/indexnow.mjs

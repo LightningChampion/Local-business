@@ -11,8 +11,8 @@
 // sitemap.xml, robots.txt, llms.txt ve site.webmanifest. Bu dosyaları elle düzenlemeyin.
 //
 // Ana sayfa, galeri, hizmetler ve iletişim her dilde üretilir. Bilgi sayfaları (SSS, fiyat,
-// Karacaahmet) ve hizmet sayfaları, metni o dilin dosyasında varsa üretilir (faqPage, pricePage,
-// karacaahmetPage, servicePages). Metni olmayan dillerde bağlantılar en yakın sayfaya gider.
+// Karacaahmet, mezar taşı yazıları) ve hizmet sayfaları, metni o dilin dosyasında varsa üretilir (faqPage, pricePage,
+// karacaahmetPage, inscriptionPage, servicePages). Metni olmayan dillerde bağlantılar en yakın sayfaya gider.
 import fs from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
@@ -70,10 +70,11 @@ const PAGES = {
   faq: { slug: site.pages.faq.slug, key: 'faqPage', fallback: 'services' },
   prices: { slug: site.pages.prices.slug, key: 'pricePage', fallback: 'services' },
   karacaahmet: { slug: site.pages.karacaahmet.slug, key: 'karacaahmetPage', fallback: 'contact' },
+  inscriptions: { slug: site.pages.inscriptions.slug, key: 'inscriptionPage', fallback: 'svc-mezar-tasi' },
 };
 const SERVICE_IDS = Object.keys(site.services);
 for (const id of SERVICE_IDS) PAGES[`svc-${id}`] = { slug: site.services[id].slug, service: id, fallback: 'services' };
-const GUIDES = ['faq', 'prices', 'karacaahmet'];
+const GUIDES = ['faq', 'prices', 'karacaahmet', 'inscriptions'];
 const NAV = ['home', 'gallery', 'services', 'faq', 'contact'];
 
 // Adres: tüm dillerde aynı ("services.html") ya da dile göre ({ "tr": "sss.html", "de": "...", "*": "faq.html" });
@@ -113,7 +114,36 @@ const link = (ctx, page) => {
 const svcLink = (ctx, id) => (has(ctx.lang, `svc-${id}`) ? link(ctx, `svc-${id}`) : `${link(ctx, 'services')}#${id}`);
 const svcUrl = (lang, id) => (has(lang, `svc-${id}`) ? absUrl(lang, `svc-${id}`) : `${absUrl(lang, 'services')}#${id}`);
 const tel = `tel:${site.phoneE164}`;
+
+/* ---------- WhatsApp ---------- */
+// Sitedeki bütün WhatsApp mesajları, her dilde ve her sayfada, src/site.json içindeki "whatsappFirstLine"
+// cümlesiyle başlar ("Merhaba, websitenizden size ulaşıyorum."). Böylece gelen mesajın web sitesinden geldiği anlaşılır.
+// Türkçede mesajın devamı aynı satırda gelir; diğer dillerde ilk satır bu cümle, ikinci satır o dildeki metindir.
+// Yeni bir WhatsApp bağlantısı eklerken her zaman wa() kullanın; metin içinde [WhatsApp](@whatsapp) yazın.
+const WA_FIRST = String(site.whatsappFirstLine || '').trim();
+if (!WA_FIRST) throw new Error('src/site.json içinde "whatsappFirstLine" (WhatsApp mesajlarının ilk cümlesi) yok.');
+const waMessage = (lang, text = '') => {
+  const rest = String(text || '').trim();
+  if (!rest) return WA_FIRST;
+  if (rest.startsWith(WA_FIRST)) return rest;
+  return `${WA_FIRST}${lang === DEFAULT ? ' ' : '\n'}${rest}`;
+};
 const waUrl = (text) => `https://wa.me/${site.whatsapp}${text ? `?text=${encodeURIComponent(text)}` : ''}`;
+// wa(t): genel mesaj (t.waText), wa(t, metin): konuya özel mesaj. İkisi de WA_FIRST ile başlar.
+const wa = (t, text = t.waText) => waUrl(waMessage(t.lang, text));
+// Metin içindeki WhatsApp bağlantısı: @whatsapp ya da wa.me adresi (adresteki ?text= korunur, başına WA_FIRST eklenir)
+const waFromHref = (t, href) => {
+  if (href === '@whatsapp') return wa(t);
+  try {
+    const own = new URL(href.replace(/&amp;/g, '&')).searchParams.get('text');
+    return wa(t, own || t.waText);
+  } catch (e) {
+    return wa(t);
+  }
+};
+const isWaHref = (h) => h === '@whatsapp' || /^https?:\/\/(wa\.me|api\.whatsapp\.com)\//.test(h);
+// data-* özniteliklerinde satır sonu korunsun (JS mesajı bu metinle başlatır)
+const attrText = (s) => raw(esc(s).replace(/\n/g, '&#10;'));
 const mapsEmbed = (lang) => site.maps.embed.replace('!1str!2str', `!1s${lang === 'zh' ? 'zh-CN' : lang}!2str`);
 
 // Metin içi işaretler: [yazı](adres), [yazı](@sayfa#bölüm) ve **kalın**
@@ -121,7 +151,9 @@ function rich(ctx, s) {
   return raw(esc(s)
     .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, txt, href) => {
       let h = href;
-      if (h.startsWith('@')) {
+      if (isWaHref(h)) {
+        h = esc(waFromHref(ctx.t, h));
+      } else if (h.startsWith('@')) {
         const [page, frag] = h.slice(1).split('#');
         h = link(ctx, page) + (frag ? `#${frag}` : '');
       }
@@ -198,7 +230,7 @@ function header(ctx) {
 <nav class="primary-nav" id="site-nav" aria-label="${t.ui.mainNav}">
 <ul>${navOf(lang).map((p) => html`<li><a href="${link(ctx, p)}"${raw(current(p))}>${t.nav[p]}</a></li>`)}</ul>
 <div class="nav-extra">
-<a class="btn btn--gilt" href="${waUrl(t.waText)}" target="_blank" rel="noopener">${waIcon()}${t.ui.writeWhatsapp}</a>
+<a class="btn btn--gilt" href="${wa(t)}" target="_blank" rel="noopener">${waIcon()}${t.ui.writeWhatsapp}</a>
 <a class="btn btn--ghost" href="${tel}">${icon('phone')}${ltr(t.phone)}</a>
 <p>${t.facts.hours}</p>
 </div>
@@ -229,7 +261,7 @@ function contactBand(ctx) {
 <p class="intro">${cb.text}</p>
 <dl class="contact-grid">
 <div><dt>${icon('phone')}${cb.phoneLabel}</dt><dd><a class="big" href="${tel}">${ltr(t.phone)}</a></dd></div>
-<div><dt>${waIcon('icon icon--fill')}${cb.waLabel}</dt><dd><a class="big" href="${waUrl(t.waText)}" target="_blank" rel="noopener">${cb.waAction}</a></dd></div>
+<div><dt>${waIcon('icon icon--fill')}${cb.waLabel}</dt><dd><a class="big" href="${wa(t)}" target="_blank" rel="noopener">${cb.waAction}</a></dd></div>
 <div><dt>${icon('pin')}${t.address.label}</dt><dd><address>${addressLines(t)}</address><div class="acts"><a class="link" href="${site.maps.directions}" target="_blank" rel="noopener">${t.ui.directions}</a><a class="link" href="${site.maps.place}" target="_blank" rel="noopener">${t.ui.openMaps}</a></div></dd></div>
 <div><dt>${icon('clock')}${t.hours.label}</dt><dd>${t.hours.value}<br>${hoursStatus(t)}</dd></div>
 </dl>
@@ -247,7 +279,7 @@ function footer(ctx) {
 <div class="footer-brand">${logo(t.brand)}<p>${t.footer.tagline}</p></div>
 <nav aria-labelledby="ft-pages"><h2 id="ft-pages">${t.footer.pages}</h2><ul>${pages.map((p) => html`<li><a href="${link(ctx, p)}">${p === 'faq' ? labelOf(t, p) : t.nav[p] || labelOf(t, p)}</a></li>`)}</ul></nav>
 ${svc.length ? html`<nav aria-labelledby="ft-svc"><h2 id="ft-svc">${t.footer.services}</h2><ul>${svc.map((id) => html`<li><a href="${link(ctx, `svc-${id}`)}">${serviceOf(t, id).title}</a></li>`)}</ul></nav>` : ''}
-<div><h2>${t.footer.contact}</h2><address><a href="${tel}">${ltr(t.phone)}</a><br><a href="${waUrl(t.waText)}" target="_blank" rel="noopener">WhatsApp</a><br>${addressLines(t)}<br>${t.hours.value}</address></div>
+<div><h2>${t.footer.contact}</h2><address><a href="${tel}">${ltr(t.phone)}</a><br><a href="${wa(t)}" target="_blank" rel="noopener">WhatsApp</a><br>${addressLines(t)}<br>${t.hours.value}</address></div>
 <nav class="footer-langs" aria-labelledby="ft-langs"><h2 id="ft-langs">${t.footer.languages}</h2><ul>${LANGS.map((l) => html`<li><a href="${hrefTo(lang, l, page)}" hreflang="${T[l].hreflang}" lang="${T[l].hreflang}" data-lang="${l}"${raw(l === lang ? ' aria-current="true"' : '')}>${T[l].name}</a></li>`)}</ul></nav>
 </div>
 <div class="footer-bottom"><p>© <span data-year>${YEAR}</span> ${t.brand}. ${t.footer.rights}</p></div>
@@ -260,9 +292,9 @@ function chrome(ctx) {
   return html`<aside aria-label="${t.ui.quickContact}">
 <div class="action-bar" data-action-bar>
 <a class="btn btn--ghost" href="${tel}">${icon('phone')}${t.ui.call}</a>
-<a class="btn btn--gilt" href="${waUrl(t.waText)}" target="_blank" rel="noopener">${waIcon()}${t.ui.whatsapp}</a>
+<a class="btn btn--gilt" href="${wa(t)}" target="_blank" rel="noopener">${waIcon()}${t.ui.whatsapp}</a>
 </div>
-<a class="wa-float" data-wa-float href="${waUrl(t.waText)}" target="_blank" rel="noopener" aria-label="${t.ui.whatsappFloat}">${waIcon()}</a>
+<a class="wa-float" data-wa-float href="${wa(t)}" target="_blank" rel="noopener" aria-label="${t.ui.whatsappFloat}">${waIcon()}</a>
 </aside>`;
 }
 
@@ -293,7 +325,7 @@ ${extra}
 }
 
 const contactActions = (t) => html`<div class="hero-actions page-actions">
-<a class="btn btn--gilt" href="${waUrl(t.waText)}" target="_blank" rel="noopener">${waIcon()}${t.ui.writeWhatsapp}</a>
+<a class="btn btn--gilt" href="${wa(t)}" target="_blank" rel="noopener">${waIcon()}${t.ui.writeWhatsapp}</a>
 <a class="btn btn--ghost" href="${tel}">${icon('phone')}<span>${t.ui.call}</span> <span class="num">${ltr(t.phone)}</span></a>
 </div>`;
 
@@ -323,6 +355,21 @@ ${guides.length ? html`<ul class="guide-links">${guides.map((g) => html`<li><a c
 </section>`;
 }
 
+/* ---------- konum ve doğrulama etiketleri ---------- */
+// Konum etiketleri (Bing ve bazı yerel arama araçları kullanır)
+const GEO_META = [
+  `<meta name="geo.region" content="${site.address.country}-34">`,
+  `<meta name="geo.placename" content="${esc(`${site.address.district}, ${site.address.city}`)}">`,
+  `<meta name="geo.position" content="${site.geo.lat};${site.geo.lng}">`,
+  `<meta name="ICBM" content="${site.geo.lat}, ${site.geo.lng}">`,
+].join('\n');
+// Arama motoru doğrulama kodları: src/site.json → verification (boş olanlar yazılmaz)
+const VERIFY_TAGS = { google: 'google-site-verification', bing: 'msvalidate.01', yandex: 'yandex-verification', baidu: 'baidu-site-verification' };
+const VERIFY_META = Object.entries(VERIFY_TAGS)
+  .filter(([k]) => site.verification && String(site.verification[k] || '').trim())
+  .map(([k, name]) => `<meta name="${name}" content="${esc(String(site.verification[k]).trim())}">`)
+  .join('\n');
+
 /* ---------- yapılandırılmış veri ---------- */
 function jsonLd(ctx) {
   const { t, lang, page } = ctx;
@@ -343,7 +390,9 @@ function jsonLd(ctx) {
     '@type': ['LocalBusiness', 'Organization'],
     '@id': id('business'),
     name: site.name,
-    ...(t.brand !== site.name ? { alternateName: t.brand } : {}),
+    // Aramalarda Türkçe karakter olmadan da yazılır ("Ugur Mermer"); Arapçada marka adı Arap harfleriyle
+    alternateName: [...new Set([...list(site.alternateNames), t.brand].filter((n) => n && n !== site.name))],
+    additionalType: ['http://www.productontology.org/id/Headstone', 'http://www.productontology.org/id/Stonemasonry'],
     description: plain(t.summary || t.meta.home.description),
     slogan: t.home.hero.title,
     url: `${site.domain}/`,
@@ -351,7 +400,7 @@ function jsonLd(ctx) {
     image: [`${site.domain}/assets/img/og-image.jpg`, imageUrl(41), imageUrl(7)],
     logo: { '@type': 'ImageObject', '@id': id('logo'), url: `${site.domain}/assets/icons/icon-512.png`, width: 512, height: 512 },
     foundingDate: String(site.founded),
-    contactPoint: { '@type': 'ContactPoint', telephone: site.phoneE164, contactType: 'customer service', url: waUrl('') },
+    contactPoint: { '@type': 'ContactPoint', telephone: site.phoneE164, contactType: 'customer service', url: wa(t) },
     address: {
       '@type': 'PostalAddress',
       streetAddress: site.address.street,
@@ -386,6 +435,7 @@ function jsonLd(ctx) {
     '@id': id('website'),
     url: `${site.domain}/`,
     name: site.name,
+    alternateName: [...list(site.alternateNames), site.domain.replace(/^https?:\/\//, '')],
     description: t.footer.tagline,
     inLanguage: LANGS.map((l) => T[l].hreflang),
     publisher: { '@id': id('business') },
@@ -430,6 +480,20 @@ function jsonLd(ctx) {
   const question = (q) => ({ '@type': 'Question', name: q.q, acceptedAnswer: { '@type': 'Answer', text: list(q.a).map(plain).join(' ') } });
   if (page === 'services' && !has(lang, 'faq') && t.services.faq) webpage.mainEntity = t.services.faq.items.map(question);
   if (page === 'faq') webpage.mainEntity = allQuestions(t).map(question);
+  // Hizmet ve rehber sayfalarının altındaki "Sık sorulanlar" bölümü (yalnızca o sayfaya özgü sorular)
+  const pageData = dataOf(t, page);
+  if (page !== 'faq' && pageData && Array.isArray(pageData.faq) && pageData.faq.length) {
+    graph.push({
+      '@type': 'FAQPage',
+      '@id': `${pageUrl}#sorular`,
+      url: pageUrl,
+      name: pageData.faqTitle || t.ui.questions,
+      inLanguage: t.hreflang,
+      isPartOf: { '@id': `${pageUrl}#webpage` },
+      about: { '@id': id('business') },
+      mainEntity: pageData.faq.map(question),
+    });
+  }
   if (page === 'karacaahmet') webpage.about = [{ '@id': id('business') }, { '@id': id('karacaahmet') }];
   const svcId = PAGES[page].service;
   if (svcId) {
@@ -464,21 +528,23 @@ function layout(ctx, body, { extraEnd = '' } = {}) {
   if (lang === 'ru') preloads.push('commissioner-cyrillic.woff2');
   const alts = langsOf(page);
   const ogLocales = alts.filter((l) => l !== lang).map((l) => T[l].locale);
-  const bodyClass = PAGES[page].service ? `page-${page} page-article` : ['prices', 'karacaahmet'].includes(page) ? `page-${page} page-article` : `page-${page}`;
+  const bodyClass = PAGES[page].service || (GUIDES.includes(page) && page !== 'faq') ? `page-${page} page-article` : `page-${page}`;
   return `<!doctype html>
 <!-- Website designed by Burak Efe & burakefecontact@gmail.com -->
-<html lang="${t.hreflang}" dir="${t.dir}" data-lang="${lang}" class="no-js">
+<html lang="${t.hreflang}" dir="${t.dir}" data-lang="${lang}" data-wa-first="${esc(WA_FIRST)}" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="${CSP}">
 <title>${esc(meta.title)}</title>
 <meta name="description" content="${esc(meta.description)}">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <link rel="canonical" href="${canonical}">
 ${alts.length > 1 ? alts.map((l) => `<link rel="alternate" hreflang="${T[l].hreflang}" data-lang="${l}" href="${absUrl(l, page)}">`).join('\n') : `<link rel="alternate" hreflang="${t.hreflang}" data-lang="${lang}" href="${canonical}">`}
 ${alts.includes(DEFAULT) ? `<link rel="alternate" hreflang="x-default" href="${absUrl(DEFAULT, page)}">` : ''}
 <meta name="theme-color" content="#17191b">
+${GEO_META}
+${VERIFY_META}
 <script>${INLINE}</script>
 ${preloads.map((f) => `<link rel="preload" href="${asset}assets/fonts/${f}" as="font" type="font/woff2" crossorigin>`).join('\n')}
 <link rel="stylesheet" href="${asset}assets/css/site.css?v=${V.css}">
@@ -538,7 +604,7 @@ function homePage(ctx) {
 <h1 id="hero-title" class="hero-title display">${h.hero.title}</h1>
 <div class="hero-lead">${list(h.hero.lead).map((p) => html`<p>${rich(ctx, p)}</p>`)}</div>
 <div class="hero-actions">
-<a class="btn btn--gilt" href="${waUrl(t.waText)}" target="_blank" rel="noopener">${waIcon()}${t.ui.writeWhatsapp}</a>
+<a class="btn btn--gilt" href="${wa(t)}" target="_blank" rel="noopener">${waIcon()}${t.ui.writeWhatsapp}</a>
 <a class="btn btn--ghost" href="${tel}">${icon('phone')}<span>${t.ui.call}</span> <span class="num">${ltr(t.phone)}</span></a>
 </div>
 <ul class="hero-facts">
@@ -629,7 +695,7 @@ ${media(x, i)}
 <h2 id="${x.id}-title" class="display">${x.title}</h2>
 <p>${x.text}</p>
 <ul class="ticks">${x.points.map((p) => html`<li>${p}</li>`)}</ul>
-<div class="svc-links">${has(lang, `svc-${x.id}`) ? html`<a class="link" href="${link(ctx, `svc-${x.id}`)}">${fmt(t.ui.detailsFor, { service: x.title })}</a>` : ''}<a class="link" href="${waUrl(fmt(s.askText, { service: x.title }))}" target="_blank" rel="noopener">${waIcon()}${s.ask}</a></div>
+<div class="svc-links">${has(lang, `svc-${x.id}`) ? html`<a class="link" href="${link(ctx, `svc-${x.id}`)}">${fmt(t.ui.detailsFor, { service: x.title })}</a>` : ''}<a class="link" href="${wa(t, fmt(s.askText, { service: x.title }))}" target="_blank" rel="noopener">${waIcon()}${s.ask}</a></div>
 </div>
 </article>`)}
 </div>
@@ -654,14 +720,14 @@ function galleryPage(ctx) {
   const filters = ['all', 'grave', 'headstone', 'renovation', 'fountain'];
   const count = (f) => (f === 'all' ? gallery.items.length : gallery.items.filter((i) => i.cat === f).length);
   const lb = g.lightbox;
-  const lightbox = html`<dialog class="lightbox" data-lightbox tabindex="-1" aria-label="${lb.label}" data-counter="${lb.counter}" data-model="${g.model}" data-ask="${waUrl('')}" data-ask-text="${lb.askText}">
+  const lightbox = html`<dialog class="lightbox" data-lightbox tabindex="-1" aria-label="${lb.label}" data-counter="${lb.counter}" data-model="${g.model}" data-ask="${waUrl('')}" data-ask-text="${attrText(waMessage(t.lang, lb.askText))}">
 <div class="lb-top"><span class="lb-counter" data-lb-counter></span><button class="lb-btn" type="button" data-lb-close aria-label="${lb.close}">${icon('close')}</button></div>
 <div class="lb-stage" data-lb-stage>
 <picture><source type="image/avif" data-lb-avif sizes="100vw"><source type="image/webp" data-lb-webp sizes="100vw"><img data-lb-img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt=""></picture>
 <button class="lb-btn lb-prev" type="button" data-lb-prev aria-label="${lb.prev}">${icon('chevL')}</button>
 <button class="lb-btn lb-next" type="button" data-lb-next aria-label="${lb.next}">${icon('chevR')}</button>
 </div>
-<div class="lb-bottom"><p class="lb-caption"><strong data-lb-caption></strong><span data-lb-model></span></p><a class="btn btn--gilt" data-lb-ask href="${waUrl(t.waText)}" target="_blank" rel="noopener">${waIcon()}${lb.ask}</a></div>
+<div class="lb-bottom"><p class="lb-caption"><strong data-lb-caption></strong><span data-lb-model></span></p><a class="btn btn--gilt" data-lb-ask href="${wa(t)}" target="_blank" rel="noopener">${waIcon()}${lb.ask}</a></div>
 </dialog>`;
   const body = html`${pageHero(ctx, { title: g.title, lead: g.lead })}
 
@@ -700,12 +766,12 @@ function contactPage(ctx) {
 <div class="contact-layout">
 <dl class="contact-list">
 <div><dt>${icon('phone')}${c.phone.label}</dt><dd><a class="big" href="${tel}">${ltr(t.phone)}</a></dd><dd><a class="link" href="${tel}">${c.phone.action}</a></dd></div>
-<div><dt>${waIcon()}${c.whatsapp.label}</dt><dd><a class="big" href="${waUrl(t.waText)}" target="_blank" rel="noopener">${ltr(site.phoneIntl)}</a></dd><dd><a class="link" href="${waUrl(t.waText)}" target="_blank" rel="noopener">${c.whatsapp.action}</a></dd></div>
+<div><dt>${waIcon()}${c.whatsapp.label}</dt><dd><a class="big" href="${wa(t)}" target="_blank" rel="noopener">${ltr(site.phoneIntl)}</a></dd><dd><a class="link" href="${wa(t)}" target="_blank" rel="noopener">${c.whatsapp.action}</a></dd></div>
 <div><dt>${icon('pin')}${t.address.label}</dt><dd><address>${addressLines(t)}</address><div class="acts"><a class="link" href="${site.maps.directions}" target="_blank" rel="noopener">${t.ui.directions}</a><a class="link" href="${site.maps.place}" target="_blank" rel="noopener">${t.ui.openMaps}</a></div></dd></div>
 <div><dt>${icon('clock')}${t.hours.label}</dt><dd class="value">${t.hours.value}</dd><dd>${hoursStatus(t)}</dd></div>
 </dl>
 
-<form class="composer" action="https://wa.me/${site.whatsapp}" method="get" target="_blank" data-composer data-wa="https://wa.me/${site.whatsapp}" data-greeting="${cp.greeting}" data-name-line="${cp.nameLine}" data-topic-line="${cp.topicLine}" data-cemetery-line="${cp.cemeteryLine}">
+<form class="composer" action="https://wa.me/${site.whatsapp}" method="get" target="_blank" data-composer data-wa="https://wa.me/${site.whatsapp}" data-greeting="${attrText(waMessage(lang, cp.greeting))}" data-name-line="${cp.nameLine}" data-topic-line="${cp.topicLine}" data-cemetery-line="${cp.cemeteryLine}">
 <h2 class="display">${cp.title}</h2>
 <p>${cp.text}</p>
 <div class="field-row">
@@ -813,7 +879,7 @@ ${d.faq ? html`<section class="prose-block" id="sorular" aria-labelledby="sorula
 </article>
 <aside class="article-aside" aria-label="${t.ui.onThisPage}">
 <nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">${t.ui.onThisPage}</h2><ol>${toc.map((x) => html`<li><a href="#${x.id}">${x.h}</a></li>`)}</ol></nav>
-<div class="aside-card"><p><strong>${t.brand}</strong><br>${t.facts.place} · ${t.facts.hours}</p><a class="btn btn--wa" href="${waUrl(svcId ? fmt(t.services.askText, { service: serviceOf(t, svcId).title }) : t.waText)}" target="_blank" rel="noopener">${waIcon()}${t.ui.writeWhatsapp}</a><a class="btn btn--line" href="${tel}">${icon('phone')}${ltr(t.phone)}</a></div>
+<div class="aside-card"><p><strong>${t.brand}</strong><br>${t.facts.place} · ${t.facts.hours}</p><a class="btn btn--wa" href="${wa(t, svcId ? fmt(t.services.askText, { service: serviceOf(t, svcId).title }) : t.waText)}" target="_blank" rel="noopener">${waIcon()}${t.ui.writeWhatsapp}</a><a class="btn btn--line" href="${tel}">${icon('phone')}${ltr(t.phone)}</a></div>
 </aside>
 </div>
 </div>
@@ -862,39 +928,53 @@ ${sprite(['phone', 'menu', 'close', 'globe', 'chevD'])}
 `;
 }
 
-/* ---------- llms.txt: yapay zekâ araçları için işletme özeti ---------- */
+/* ---------- llms.txt ve llms-full.txt: yapay zekâ araçları için işletme bilgisi ---------- */
+// llms.txt: kısa özet (Türkçe ayrıntılı, diğer dillerde kısa bölüm). llms-full.txt: bütün dillerde hizmetler,
+// bilgi sayfaları ve sık sorulan soruların tamamı. Yapay zekâ asistanları (ChatGPT, Claude, Perplexity, Gemini vb.)
+// soruları bu dosyalardan ve sayfalardan cevaplar; WhatsApp bağlantıları burada da ilk cümleyle başlar.
+const addressText = () => `${site.address.street}, ${site.address.postalCode} ${site.address.district} / ${site.address.city} (Karacaahmet)`;
+const factLines = (l) => {
+  const t = T[l];
+  return [
+    `- ${t.address.label}: ${addressText()}`,
+    `- ${t.contact.phone.label}: ${site.phoneIntl}`,
+    `- ${t.contact.whatsapp.label}: ${wa(t)}`,
+    `- ${t.hours.label}: ${t.hours.value}`,
+    ...(t.llms?.area ? [`- ${t.llms.areaLabel || (l === DEFAULT ? 'Hizmet bölgesi' : 'Service area')}: ${t.llms.area}`] : []),
+    `- ${t.ui.openMaps}: ${site.maps.place}`,
+    `- ${t.nav.home}: ${absUrl(l, 'home')}`,
+  ];
+};
+const serviceLines = (l) => T[l].serviceList.map((s) => `- [${s.title}](${svcUrl(l, s.id)}): ${s.short}`);
+const guideLines = (l) => GUIDES.filter((g) => has(l, g)).map((g) => `- [${labelOf(T[l], g)}](${absUrl(l, g)}): ${metaOf(T[l], g).description}`);
+
 function llmsTxt() {
   const t = T[DEFAULT];
   const url = (page) => absUrl(DEFAULT, page);
-  const svc = t.serviceList.map((s) => `- [${s.title}](${svcUrl(DEFAULT, s.id)}): ${s.short}`);
-  const guides = GUIDES.filter((g) => has(DEFAULT, g)).map((g) => `- [${labelOf(t, g)}](${url(g)}): ${metaOf(t, g).description}`);
-  const other = LANGS.filter((l) => l !== DEFAULT).map((l) => `- ${T[l].name}: ${absUrl(l, 'home')}`);
-  // İngilizce özet: yapay zekâ araçlarının çoğu İngilizce sorulara da bu dosyadan cevap üretir
-  const en = T.en;
-  const english = en && en.summary ? [
-    '',
-    '## English summary',
-    '',
-    `> ${plain(en.summary)}`,
-    '',
-    `- Address: ${site.address.street}, ${site.address.postalCode} ${site.address.district}, Istanbul, Türkiye (Karacaahmet)`,
-    `- Phone and WhatsApp: ${site.phoneIntl}`,
-    `- Opening hours: ${en.hours.value}`,
-    ...(en.llms?.area ? [`- Service area: ${en.llms.area}`] : []),
-    '',
-    ...en.serviceList.map((s) => `- [${s.title}](${svcUrl('en', s.id)}): ${s.short}`),
-    ...GUIDES.filter((g) => has('en', g)).map((g) => `- [${labelOf(en, g)}](${absUrl('en', g)}): ${metaOf(en, g).description}`),
-  ] : [];
+  const others = LANGS.filter((l) => l !== DEFAULT).flatMap((l) => {
+    const o = T[l];
+    return [
+      '',
+      `## ${o.name}`,
+      '',
+      ...(o.summary ? [`> ${plain(o.summary)}`, ''] : []),
+      ...factLines(l),
+      '',
+      ...serviceLines(l),
+      ...guideLines(l),
+    ];
+  });
   return [
     `# ${site.name}`,
     '',
     `> ${plain(t.summary || t.home.hero.lead)}`,
     '',
     '## İşletme bilgileri',
-    `- Ad: ${site.name}`,
+    `- Ad: ${site.name} (${list(site.alternateNames).join(', ')})`,
     `- Kuruluş yılı: ${site.founded}`,
-    `- Adres: ${site.address.street}, ${site.address.postalCode} ${site.address.district} / ${site.address.city} (Karacaahmet)`,
-    `- Telefon ve WhatsApp: ${site.phoneIntl}`,
+    `- Adres: ${addressText()}`,
+    `- Telefon: ${site.phoneIntl}`,
+    `- WhatsApp: ${wa(t)}`,
     `- Çalışma saatleri: ${t.hours.value}`,
     `- Malzeme: ${t.facts.stone.toLowerCase()}`,
     `- Hizmet bölgesi: ${t.llms.area}`,
@@ -902,20 +982,51 @@ function llmsTxt() {
     `- Web sitesi: ${site.domain}/`,
     '',
     '## Hizmetler',
-    ...svc,
+    ...serviceLines(DEFAULT),
     '',
     '## Bilgi sayfaları',
-    ...guides,
+    ...guideLines(DEFAULT),
     `- [${t.nav.gallery}](${url('gallery')}): ${metaOf(t, 'gallery').description}`,
     `- [${t.nav.contact}](${url('contact')}): ${metaOf(t, 'contact').description}`,
     '',
-    '## Diğer diller',
-    ...other,
-    ...english,
+    '## Diğer diller / Other languages',
+    ...LANGS.filter((l) => l !== DEFAULT).map((l) => `- ${T[l].name}: ${absUrl(l, 'home')}`),
+    ...others,
+    '',
+    `Tüm hizmetler ve sık sorulan sorular, bütün dillerde / Full content in all languages: ${site.domain}/llms-full.txt`,
     '',
     `Son güncelleme / Last updated: ${UPDATED}`,
     '',
   ].join('\n');
+}
+
+function llmsFullTxt() {
+  const blocks = LANGS.map((l) => {
+    const t = T[l];
+    const lines = [`# ${site.name} – ${t.name}`, ''];
+    if (t.summary) lines.push(`> ${plain(t.summary)}`, '');
+    lines.push(...factLines(l), '', `## ${t.footer.services}`, '');
+    for (const s of t.serviceList) {
+      lines.push(`### ${s.title}`, '', s.text, ...s.points.map((p) => `- ${plain(p)}`), `- ${svcUrl(l, s.id)}`, '');
+    }
+    const guides = GUIDES.filter((g) => g !== 'faq' && has(l, g));
+    if (guides.length) {
+      lines.push(`## ${t.footer.pages}`, '');
+      for (const g of guides) {
+        const d = dataOf(t, g);
+        lines.push(`### ${d.title}`, '', plain(d.lead), `- ${absUrl(l, g)}`, '');
+      }
+    }
+    if (t.faqPage) {
+      lines.push(`## ${t.faqPage.title}`, '', `${absUrl(l, 'faq')}`, '');
+      for (const g of t.faqPage.groups) {
+        lines.push(`### ${g.title}`, '');
+        for (const q of g.items) lines.push(`**${q.q}**`, list(q.a).map(plain).join(' '), '');
+      }
+    }
+    return lines.join('\n');
+  });
+  return [...blocks, `Son güncelleme / Last updated: ${UPDATED}`, ''].join('\n\n');
 }
 
 /* ---------- yazma ---------- */
@@ -969,21 +1080,29 @@ for (const page of Object.keys(PAGES)) {
 sm.push('</urlset>', '');
 await write('sitemap.xml', sm.join('\n'));
 
-// robots.txt – arama motorları ve yapay zekâ botları açıkça serbest
+// robots.txt – arama motorları ve yapay zekâ botları açıkça serbest; yalnızca kaynak dosyalar (src/, tools/ vb.) taranmaz
+const ROBOTS_RULES = ['Allow: /', ...list(site.robotsDisallow).map((p) => `Disallow: ${p}`)];
 await write('robots.txt', [
   '# Uğur Mermer – tools/build.mjs tarafından üretilir',
   'User-agent: *',
-  'Allow: /',
+  ...ROBOTS_RULES,
   '',
   '# Yapay zekâ arama ve asistan botları (ChatGPT, Claude, Perplexity, Gemini, Apple, Copilot vb.)',
   ...site.aiBots.map((b) => `User-agent: ${b}`),
-  'Allow: /',
+  ...ROBOTS_RULES,
   '',
   `Sitemap: ${site.domain}/sitemap.xml`,
   '',
 ].join('\n'));
 
 await write('llms.txt', llmsTxt());
+await write('llms-full.txt', llmsFullTxt());
+
+// IndexNow anahtar dosyası (Bing, Yandex vb. yeni ve güncellenen sayfaları hızlı öğrenir; bkz. tools/indexnow.mjs)
+if (site.indexNowKey) {
+  if (!/^[A-Za-z0-9-]{8,128}$/.test(site.indexNowKey)) throw new Error('src/site.json: indexNowKey 8–128 harf, rakam ya da tire olmalı.');
+  await write(`${site.indexNowKey}.txt`, site.indexNowKey);
+}
 
 await write('site.webmanifest', JSON.stringify({
   name: site.name,

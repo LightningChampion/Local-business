@@ -1,12 +1,16 @@
 {
-  "_info": "İşletme bilgileri. Telefon, adres, saat veya harita değişirse yalnızca burayı güncelleyip 'npm run build' çalıştırın. Metinlerde önemli bir değişiklik yaptığınızda 'updated' tarihini de güncelleyin (site haritası ve 'Son güncelleme' satırları bunu kullanır). Sayfa adresleri (slug) dile göre verilebilir: { \"tr\": \"...\", \"de\": \"...\", \"*\": \"diğer diller\" }. Yayındaki bir adresi değiştirmeyin; eski bağlantılar kırılır.",
+  "_info": "İşletme bilgileri. Telefon, adres, saat veya harita değişirse yalnızca burayı güncelleyip 'npm run build' çalıştırın. Metinlerde önemli bir değişiklik yaptığınızda 'updated' tarihini de güncelleyin (site haritası ve 'Son güncelleme' satırları bunu kullanır). Sayfa adresleri (slug) dile göre verilebilir: { \"tr\": \"...\", \"de\": \"...\", \"*\": \"diğer diller\" }. Yayındaki bir adresi değiştirmeyin; eski bağlantılar kırılır. \"whatsappFirstLine\": sitedeki bütün WhatsApp mesajları (her dilde, her sayfada) bu cümleyle başlar; mesajın web sitesinden geldiği böyle anlaşılır.",
   "domain": "https://mermerugur.com.tr",
   "name": "Uğur Mermer",
+  "alternateNames": [
+    "Ugur Mermer"
+  ],
   "founded": 1969,
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "phoneE164": "+905426952150",
   "phoneIntl": "+90 542 695 21 50",
   "whatsapp": "905426952150",
+  "whatsappFirstLine": "Merhaba, websitenizden size ulaşıyorum.",
   "address": {
     "street": "Zeynep Kamil Mah., Nuhkuyusu Cad. No:25",
     "district": "Üsküdar",
@@ -75,6 +79,21 @@
         75,
         19,
         122
+      ]
+    },
+    "inscriptions": {
+      "slug": {
+        "tr": "mezar-tasi-yazilari.html",
+        "de": "grabinschriften.html",
+        "*": "headstone-inscriptions.html"
+      },
+      "photos": [
+        97,
+        63,
+        53,
+        61,
+        65,
+        92
       ]
     }
   },
@@ -185,6 +204,26 @@
     "Amazonbot",
     "DuckAssistBot",
     "meta-externalagent",
-    "MistralAI-User"
-  ]
+    "MistralAI-User",
+    "Applebot",
+    "CCBot",
+    "Bytespider",
+    "cohere-ai",
+    "YouBot"
+  ],
+  "robotsDisallow": [
+    "/src/",
+    "/tools/",
+    "/README.md",
+    "/package.json",
+    "/yayinla.sh"
+  ],
+  "verification": {
+    "_info": "Arama motoru doğrulama kodları. Bing Webmaster Tools (msvalidate.01), Yandex Webmaster (yandex-verification) ya da Baidu (baidu-site-verification) size bir meta etiketi verdiğinde yalnızca content=\"...\" içindeki değeri buraya yazın ve npm run build çalıştırın. Google doğrulaması googleb79c9e8686ce4cd4.html dosyasıyla yapılıyor; o dosyayı silmeyin.",
+    "google": "",
+    "bing": "",
+    "yandex": "",
+    "baidu": ""
+  },
+  "indexNowKey": "c8d9c5ee577095d8e5872b8403f6d6ca"
 }

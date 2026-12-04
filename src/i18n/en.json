@@ -26,8 +26,8 @@
   },
   "meta": {
     "home": {
-      "title": "Grave Construction & Headstones in Istanbul | Uğur Mermer",
-      "description": "Since 1969: marble and granite headstones, complete graves, burial vaults, grave maintenance, repair and cleaning. Based in Karacaahmet, Üsküdar, Istanbul."
+      "title": "Headstones & Grave Construction in Istanbul | Uğur Mermer",
+      "description": "Since 1969: marble and granite headstones, complete graves, burial vaults, grave care, repair and cleaning in Istanbul. Based in Karacaahmet, Üsküdar."
     },
     "gallery": {
       "title": "Grave Designs and Completed Work | Gallery | Uğur Mermer",
@@ -325,7 +325,7 @@
           },
           {
             "id": "defin-sonrasi",
-            "q": "How soon after a burial can the grave be built?",
+            "q": "How soon after a burial can the grave and headstone be made?",
             "a": "First, the plot usage certificate must be obtained and a construction permit issued by the cemetery directorate. After a recent burial, the soil also needs time to settle; how long depends on the ground and the season. We check the grave and tell you when work can start."
           }
         ]
@@ -380,6 +380,16 @@
             "id": "aile-mezari",
             "q": "Do you build family graves?",
             "a": "Yes. On family graves, several names can be engraved on one headstone or on separate stones, and a multi-level burial vault can be built inside. The size depends on the plot and the cemetery's rules. You can see family graves in the [gallery](@gallery)."
+          },
+          {
+            "id": "acik-kapali",
+            "q": "Should I choose an open or a closed grave?",
+            "a": "Both are common; the choice comes down to upkeep and appearance. On an **open grave** (with a planting bed) the top is filled with soil so flowers and plants can grow, but the soil and weeds need regular care. On a **closed grave** the top is covered with a stone slab, which is easier to clean and needs less upkeep. Semi-closed designs that leave a small bed for flowers are also made. You can see examples in the [gallery](@gallery)."
+          },
+          {
+            "id": "mezar-omru",
+            "q": "How long do marble and granite graves last?",
+            "a": "Marble and granite graves built properly on firm ground last for decades. Granite is harder, so it resists wear better and keeps its polish for a long time; marble can turn dull over time but stays in good condition for many years with regular cleaning and occasional re-polishing. A grave’s lifespan depends most on the groundwork, the thickness of the stone and maintenance."
           }
         ]
       },
@@ -546,7 +556,7 @@
           "The stone you prefer: marble, granite or both",
           "The text to be engraved"
         ],
-        "after": "You can send this information on [WhatsApp](https://wa.me/905426952150) or call [+90 542 695 21 50](tel:+905426952150). If needed, we take measurements at the grave to confirm the price."
+        "after": "You can send this information on [WhatsApp](@whatsapp) or call [+90 542 695 21 50](tel:+905426952150). If needed, we take measurements at the grave to confirm the price."
       },
       {
         "id": "sabit-liste",
@@ -621,7 +631,7 @@
       {
         "id": "ulasim",
         "h": "How to reach Uğur Mermer",
-        "p": "Our address is Zeynep Kamil Mah., Nuhkuyusu Cad. No:25, Üsküdar / Istanbul. We are open every day from 08:00 to 18:00. Before visiting, you can call [+90 542 695 21 50](tel:+905426952150) or message us on [WhatsApp](https://wa.me/905426952150). A map and directions are on the [contact](@contact) page."
+        "p": "Our address is Zeynep Kamil Mah., Nuhkuyusu Cad. No:25, Üsküdar / Istanbul. We are open every day from 08:00 to 18:00. Before visiting, you can call [+90 542 695 21 50](tel:+905426952150) or message us on [WhatsApp](@whatsapp). A map and directions are on the [contact](@contact) page."
       }
     ],
     "faq": [
@@ -866,7 +876,7 @@
     },
     "temizlik": {
       "meta": {
-        "title": "Grave Cleaning & Maintenance: Marble and Granite | Uğur Mermer",
+        "title": "Grave Cleaning & Maintenance in Istanbul | Uğur Mermer",
         "description": "Cleaning of darkened, mossy and stained graves; marble polishing and lettering renewal. Plus what to avoid when you clean a grave yourself."
       },
       "crumb": "Grave cleaning",
@@ -1060,6 +1070,7 @@
     },
     "about": [
       "The gallery has {n} photos: marble, granite and combined graves, headstones, memorial fountains and before-and-after restorations. Every photo has a design number, so you can ask about a design by its number.",
+      "Grave designs differ mainly in the top: an **open grave** whose top is filled with soil for flowers, a **closed grave** covered with a stone slab, and a **semi-closed grave** that combines the two. By size there are single, double and family graves; by stone, marble, granite and combined (marble with granite) designs.",
       "For more about designs and options, see [complete graves](@svc-komple-mezar), [headstones](@svc-mezar-tasi) and [memorial fountains](@svc-cesme)."
     ]
   },
@@ -1108,7 +1119,7 @@
       "message": "Your message",
       "messagePlaceholder": "Briefly describe the size, design, inscription or the condition of the grave.",
       "submit": "Open in WhatsApp",
-      "greeting": "Hello,",
+      "greeting": "Hello, I am contacting you through your website.",
       "nameLine": "My name is {name}.",
       "topicLine": "I would like information about: {topic}.",
       "cemeteryLine": "Cemetery: {cemetery}"

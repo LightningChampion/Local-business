@@ -12,12 +12,12 @@ Sayfalar `src/` klasöründeki içerikten küçük bir Node betiğiyle üretilir
 | Yol | Ne işe yarar |
 | --- | --- |
 | `index.html`, `gallery.html`, `services.html`, `contact.html` | Türkçe ana sayfalar (**otomatik üretilir**) |
-| `sss.html`, `mezar-fiyatlari.html`, `karacaahmet-mezar-yapimi.html` | Türkçe bilgi sayfaları: SSS, fiyat rehberi, Karacaahmet rehberi (**otomatik üretilir**) |
+| `sss.html`, `mezar-fiyatlari.html`, `karacaahmet-mezar-yapimi.html`, `mezar-tasi-yazilari.html` | Türkçe bilgi sayfaları: SSS, fiyat rehberi, Karacaahmet rehberi, mezar taşı yazıları rehberi (**otomatik üretilir**) |
 | `mezar-tasi-yapimi.html`, `komple-mezar-yapimi.html`, `mezar-onarimi.html`, `mezar-temizligi.html`, `lahit-yapimi.html`, `hayrat-cesme-yapimi.html` | Hizmet başına ayrı sayfalar (**otomatik üretilir**) |
 | `en/`, `ar/`, `de/`, `ru/`, `zh/` | Diğer dillerdeki sayfalar: ana sayfa, galeri, hizmetler, iletişim, SSS (`faq.html`), fiyat ve Karacaahmet rehberleri ve 6 hizmet sayfası (**otomatik üretilir**) |
-| `404.html`, `sitemap.xml`, `robots.txt`, `llms.txt`, `site.webmanifest` | **Otomatik üretilir** |
+| `404.html`, `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt`, `site.webmanifest`, `<IndexNow anahtarı>.txt` | **Otomatik üretilir** |
 | `src/i18n/*.json` | Bütün metinler, her dil için ayrı dosya |
-| `src/site.json` | Telefon, WhatsApp, adres, konum, çalışma saatleri, harita, dile göre sayfa adresleri (slug), hizmet fotoğrafları, **güncelleme tarihi** (`updated`) |
+| `src/site.json` | Telefon, WhatsApp ve **WhatsApp mesajlarının ilk cümlesi** (`whatsappFirstLine`), adres, konum, çalışma saatleri, harita, dile göre sayfa adresleri (slug), hizmet fotoğrafları, arama motoru doğrulama kodları (`verification`), IndexNow anahtarı, **güncelleme tarihi** (`updated`) |
 | `src/gallery.json` | Galeri sırası, kategoriler, ana sayfada öne çıkan işler |
 | `src/images.json` | Görsel ölçüleri (`npm run images` yazar, elle düzenlemeyin) |
 | `assets/css/site.css` | Tüm stiller |
@@ -25,7 +25,8 @@ Sayfalar `src/` klasöründeki içerikten küçük bir Node betiğiyle üretilir
 | `assets/img/` | Web için üretilmiş görseller (AVIF + WebP), logo, paylaşım görseli |
 | `assets/fonts/` | Yazı tipleri: Commissioner ve Noto Naskh Arabic (SIL OFL lisansı) |
 | `images/` | Orijinal fotoğraflar. Kaynak olarak ve eski bağlantılar bozulmasın diye yerinde duruyor |
-| `tools/` | `build.mjs` sayfaları, `images.mjs` görselleri üretir |
+| `tools/` | `build.mjs` sayfaları, `images.mjs` görselleri üretir; `indexnow.mjs` yayından sonra sayfaları Bing ve Yandex'e bildirir |
+| `yayinla.sh` | Klasörün tamamını GitHub'a gönderir: `sh yayinla.sh` (bkz. "Yayınlama") |
 
 > Kökteki ve dil klasörlerindeki `.html` dosyalarını elle düzenlemeyin. Her yayında `src/` klasöründen yeniden üretilirler.
 
@@ -38,9 +39,24 @@ Bilgisayarınızda [Node.js](https://nodejs.org) (18 veya üstü) kurulu olmalı
 ### Bir metni değiştirmek
 1. `src/i18n/tr.json` dosyasında metni bulun ve değiştirin (gerekirse diğer dillerde de).
 2. `npm run build`
-3. Değişiklikleri GitHub'a gönderin (push). Yayın birkaç dakika içinde güncellenir.
+3. `sh yayinla.sh` ile GitHub'a gönderin. Yayın birkaç dakika içinde güncellenir.
 
 > GitHub'ın web arayüzünden yalnızca `src/` içindeki bir JSON dosyasını düzenlemek de yeterlidir: yayın sırasında sayfalar otomatik olarak yeniden üretilir.
+
+### WhatsApp mesajları
+Sitedeki **bütün** WhatsApp bağlantıları (üst menü, alt bilgi, mobil çubuk, yeşil düğme, hizmet ve rehber sayfaları, galerideki "Bu modeli sorun", iletişim formu, metin içindeki bağlantılar, yapılandırılmış veri ve `llms.txt`) her dilde aynı cümleyle başlayan bir mesaj açar:
+
+> Merhaba, websitenizden size ulaşıyorum.
+
+Böylece gelen mesajın web sitesinden geldiği hemen anlaşılır. Türkçe sayfalarda mesajın devamı aynı satırda gelir (ör. "… ulaşıyorum. Mezar onarımı hakkında bilgi almak istiyorum."); diğer dillerde ilk satır bu Türkçe cümle, ikinci satır ziyaretçinin dilindeki metindir.
+- Cümleyi değiştirmek için `src/site.json` → `whatsappFirstLine`.
+- Mesajların devamı her dil dosyasında: `waText` (genel), `services.askText` (hizmete özel), `gallery.lightbox.askText` (galerideki model), `contact.composer` (iletişim formu). Bu metinlere ilk cümleyi yazmayın; otomatik eklenir.
+- Metin içinde WhatsApp bağlantısı için `[WhatsApp'tan](@whatsapp)` yazın.
+- `assets/js/site.js` ayrıca bir güvenlik ağı içerir: ileride ilk cümlesi unutulmuş bir WhatsApp bağlantısı eklenirse, tıklanınca cümleyi mesajın başına ekler.
+
+### Arama motoru doğrulama (Bing, Yandex, Baidu)
+Bing Webmaster Tools, Yandex Webmaster ya da Baidu size `<meta name="…" content="KOD">` biçiminde bir doğrulama etiketi verdiğinde yalnızca `KOD` değerini `src/site.json` → `verification` altındaki ilgili alana (`bing`, `yandex`, `baidu`) yazın ve `npm run build` çalıştırın. Etiket bütün sayfalara eklenir.
+Google doğrulaması `googleb79c9e8686ce4cd4.html` dosyasıyla yapılıyor.
 
 ### SSS'ye soru eklemek
 `src/i18n/tr.json` içinde `faqPage.groups` altındaki ilgili konuya bir satır ekleyin:
@@ -83,11 +99,22 @@ python3 -m http.server 8080
 ```
 Ardından tarayıcıda `http://localhost:8080` adresini açın. Dosyalara çift tıklayarak açmak yerine bu yolu kullanın.
 
-### Yayınlama
-`main` dalına yapılan her push, `.github/workflows/static.yml` ile sayfaları `src/` klasöründen yeniden üretir ve GitHub Pages'e yayınlar.
-Yayına yalnızca site dosyaları gider; `src/`, `tools/`, `README.md` ve `package.json` yayınlanmaz.
+### Yayınlama (siteyi GitHub'a göndermek)
+Klasörün tamamını tek komutla gönderin. Terminal'de site klasöründeyken:
+```bash
+sh yayinla.sh
+```
+Betik GitHub'daki son durumu alır, **neyin değişeceğini listeler** (değişen / yeni / silinecek dosyalar) ve onayınızı ister; "e" yazınca gönderir. Dosya sayısı sınırı yoktur (GitHub web sitesinden yükleme bir seferde en fazla 100 dosya kabul eder; bu yüzden web'den yükleme yerine bunu kullanın). GitHub Desktop gerekmez.
+
+**İlk seferde bir kez (giriş için token):** GitHub artık terminalde normal şifreyi kabul etmez.
+1. github.com → sağ üstte profil fotoğrafı → **Settings** → sol menünün en altında **Developer settings** → **Personal access tokens** → **Tokens (classic)** → **Generate new token (classic)**.
+2. Note: `Mac`, Expiration: istediğiniz süre (ör. *No expiration*), kutulardan **repo** ve **workflow** işaretli olsun → **Generate token** → çıkan `ghp_…` kodunu kopyalayın.
+3. `sh yayinla.sh` kullanıcı adı sorunca GitHub kullanıcı adınızı, şifre sorunca bu kodu yapıştırıp Enter'a basın (yapıştırırken ekranda bir şey görünmez, bu normaldir). Mac kodu hatırlar; sonraki gönderimlerde sormaz.
+
+`main` dalına yapılan her push, `.github/workflows/static.yml` ile sayfaları `src/` klasöründen yeniden üretir (`node tools/build.mjs`) ve GitHub Pages'e yayınlar. Yayından sonra `tools/indexnow.mjs` güncel sayfa listesini IndexNow ile Bing, Yandex ve diğer katılımcı arama motorlarına bildirir (başarısız olursa yayın etkilenmez).
+İş akışı depoyu olduğu gibi yayınlar; `src/`, `tools/`, `README.md` ve `package.json` arama motorlarına `robots.txt` ile kapatılmıştır.
 Depo ayarlarında **Settings → Pages → Source: GitHub Actions** seçili olmalıdır.
-`CNAME` ve `googleb79c9e8686ce4cd4.html` (Google Search Console doğrulaması) dosyalarını silmeyin.
+`CNAME`, `googleb79c9e8686ce4cd4.html` (Google Search Console doğrulaması) ve kökteki IndexNow anahtar dosyasını (`src/site.json` → `indexNowKey` + `.txt`) silmeyin.
 
 ---
 
@@ -127,3 +154,19 @@ Depo ayarlarında **Settings → Pages → Source: GitHub Actions** seçili olma
 - **Yapılandırılmış veri:** İşletme `LocalBusiness` + `Organization`, `logo` ve `contactPoint`; hizmet ve rehber sayfalarında sayfanın kendi fotoğrafı ana görsel. `llms.txt` içinde İngilizce özet.
 - **Düzeltmeler:** Arapça metinde telefon numarası ve Latin harfli terimlerin yönü; tablet ve küçük dizüstü ekranlarda giriş metninin fotoğraf üzerinde okunurluğu; 404 sayfasına dil bağlantıları; kullanılmayan metin anahtarları ve stil kaldırıldı.
 - **Yayın:** GitHub Actions artık sayfaları gerçekten `src/` klasöründen üretiyor ve yalnızca site dosyalarını yayınlıyor (önceki iş akışı depoyu olduğu gibi yayınlıyordu). `.gitignore` eklendi.
+
+---
+
+## Sürüm 5: WhatsApp kaynağı, Türkçe SEO, AEO / GEO (4 Aralık 2026)
+
+- **WhatsApp:** Sitedeki bütün WhatsApp mesajları, 6 dilde ve her sayfada (SSS ve rehberlerdeki metin içi bağlantılar dahil) "Merhaba, websitenizden size ulaşıyorum." cümlesiyle başlıyor. Önceden bazı bağlantılar (fiyat ve Karacaahmet rehberlerindeki, iletişim formu ve galerideki) bu cümle olmadan açılıyordu.
+- **Yeni Türkçe rehber:** "Mezar taşı yazıları ve örnekleri" (`mezar-tasi-yazilari.html`): yazı sırası, örnek yazılar tablosu, sık kullanılan dua ve ifadelerin anlamı, şiir/söz, yazı uzunluğu, dikkat edilecekler ve 4 soru. Alt bilgide, SSS bölümlerinde, mezar taşı sayfasında ve site haritasında.
+- **Türkçe başlık ve açıklamalar:** "mezar modelleri", "mezar taşı fiyatları", "mezar tamiri", "mezar bakımı", "aile mezarı", "mezar çeşmesi", "Karacaahmet mermerci" gibi aramalar için yeniden yazıldı (ana sayfanın üst bölümü değişmedi).
+- **İçerik:** Galeriye mezar modeli türleri (açık, kapalı, yarı kapalı; tek, çift, aile; mermer, granit, karma) 6 dilde; SSS'ye 6 dilde 2 yeni soru ("Açık mezar mı, kapalı mezar mı?", "Mermer ve granit mezar kaç yıl dayanır?"); "Defin sonrası mezar ve mezar taşı ne zaman yapılır?"; Karacaahmet rehberine mermerci/mezarcı bilgisi ve yeni soru.
+- **Diğer diller:** Ana sayfa başlıklarına ülke (Türkei / Турция / تركيا / 土耳其), Almanca ve Rusça bakım sayfalarına "Grabpflege" ve "Уход за могилами".
+- **Yapılandırılmış veri:** Hizmet ve rehber sayfalarındaki sorular `FAQPage` olarak; işletme ve site için `alternateName` ("Ugur Mermer"); `additionalType`.
+- **Etiketler:** Konum (`geo.region`, `geo.position`, `ICBM`), isteğe bağlı Bing / Yandex / Baidu doğrulama etiketleri (`src/site.json` → `verification`).
+- **Yapay zekâ ve arama botları:** `llms.txt` artık her dilde kısa özet içeriyor; yeni `llms-full.txt` 6 dilde bütün hizmetleri ve soruları içeriyor. `robots.txt` içine Applebot, CCBot, Bytespider, cohere-ai, YouBot eklendi; kaynak klasörler taramaya kapatıldı.
+- **IndexNow:** Anahtar dosyası ve yayın sonrası bildirim (`tools/indexnow.mjs`): Bing (ChatGPT arama ve Copilot da Bing dizinini kullanır) ve Yandex (Rusça aramalar) yeni sayfaları hızlı öğrenir.
+- **Yayın:** GitHub Actions sayfaları her yayında `src/` klasöründen yeniden üretiyor. Klasörün tamamını tek komutla göndermek için `yayinla.sh` eklendi.
+- **Not (Çince / Baidu):** GitHub, Baidu'nun tarayıcısını engellediği için site GitHub Pages'te durdukça Çin'deki Baidu aramalarında görünmez. Çince sayfalar Google ve Bing (Çin'de de çalışır) üzerinden bulunur.
